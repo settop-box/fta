@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>SET TOP BOX FTV - M3U + EPG Player</title>
+<title>SET TOP BOX FTA</title>
 <script src="https://cdn.jsdelivr.net/npm/hls.js@latest"></script>
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
@@ -11,18 +11,17 @@ body{background:#000;color:#fff}
 header{text-align:center;padding:14px;background:#0a0a0a;border-bottom:2px solid #ffcc00}
 header h1 span{color:#ffcc00}
 header p{color:#00e5ff;font-size:13px}
-#top{max-width:1000px;margin:10px auto;padding:0 10px;display:flex;gap:8px;flex-wrap:wrap}
-#top input{flex:1;min-width:220px;padding:12px;border-radius:20px;border:none}
-#top button{padding:12px 18px;border-radius:20px;border:none;background:#ffcc00;font-weight:bold;cursor:pointer}
 video{width:100%;max-width:1000px;display:block;margin:10px auto;aspect-ratio:16/9;background:#000;border-radius:12px}
 #now{max-width:1000px;margin:auto;padding:0 10px}
 #now b{color:#ffcc00}
 #epg{color:#00e5ff;font-size:14px;margin-top:4px}
-.controls{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin:12px}
-.controls button,.controls select{padding:10px 14px;border-radius:20px;border:none;font-weight:bold;cursor:pointer}
-.controls button{background:#222;color:#fff}
-.controls button.active{background:#ffcc00;color:#000}
-.controls select{background:#fff}
+
+/* ===== 3 IN ONE LINE - FIX ===== */
+.controls-row{display:flex;gap:8px;justify-content:center;align-items:center;max-width:1000px;margin:12px auto;padding:0 10px}
+.controls-row select{flex:1;min-width:0;padding:12px 8px;border-radius:20px;border:none;font-weight:bold;cursor:pointer;background:#222;color:#fff;font-size:13px;text-align:center;appearance:none;-webkit-appearance:none}
+.controls-row select:focus{outline:2px solid #ffcc00}
+.controls-row select option{background:#222;color:#fff}
+
 #search{width:95%;max-width:900px;display:block;margin:10px auto;padding:12px;border-radius:20px;border:none}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;max-width:1000px;margin:10px auto;padding:0 10px 30px}
 .card{background:#141414;border:1px solid #333;border-radius:12px;padding:10px;cursor:pointer;text-align:center}
@@ -33,25 +32,26 @@ video{width:100%;max-width:1000px;display:block;margin:10px auto;aspect-ratio:16
 </style>
 </head>
 <body>
-<header><h1>SET TOP BOX<span>FTV</span></h1><p>M3U + EPG | Auto Play | Auto Quality | All Categories | All Languages</p></header>
-
-<!-- M3U + EPG URL DALO -->
-<div id="top">
-<input id="m3uInput" placeholder="Paste M3U URL yahan... Ex: https://.../playlist.m3u">
-<button onclick="loadM3U(document.getElementById('m3uInput').value)">Load M3U ▶</button>
-<input id="epgInput" placeholder="Paste EPG XML URL yahan... Ex: https://.../epg.xml">
-<button onclick="loadEPG(document.getElementById('epgInput').value)">Load EPG 📺</button>
-</div>
+<header><h1>SET TOP BOX <span>FTA</span></h1></p></header>
 
 <video id="video" controls autoplay muted playsinline></video>
-<div id="now">▶ Now: <b id="nowName">Koi Channel Select Karo</b> | Quality: Auto
+<div id="now">▶ Now: <b id="nowName">Koi Channel Select Karo</b> | Quality: <b id="curQuality">Auto (Original)</b>
 <div id="epg">EPG: Load nahi hua - EPG URL dalo</div>
 </div>
 
-<div class="controls" id="catBtns"><button class="active" onclick="filterCat('All',this)">All</button></div>
-<div class="controls">
-<select id="lang" onchange="render()"><option value="All">All Languages</option></select>
-<select id="quality" onchange="setQuality(this.value)"><option value="-1">Quality: Auto</option><option value="0">Low</option><option value="1">Medium</option><option value="2">High / HD</option></select>
+<!-- 1.Categories | 2.Language | 3.Quality - TEENO EK LINE ME -->
+<div class="controls-row">
+  <select id="catSel" onchange="filterCat(this.value)">
+    <option value="All">All Categories ▼</option>
+  </select>
+
+  <select id="lang" onchange="render()">
+    <option value="All">All Languages ▼</option>
+  </select>
+
+  <select id="quality" onchange="setQuality(this.value)">
+    <option value="-1">Auto Quality ▼</option>
+  </select>
 </div>
 
 <input id="search" placeholder="🔍 Search Channel..." oninput="render()">
@@ -61,16 +61,15 @@ video{width:100%;max-width:1000px;display:block;margin:10px auto;aspect-ratio:16
 const video=document.getElementById('video');
 let hls=null, channels=[], epgData={}, curCat='All';
 
-// ===== 1. APNA DEFAULT M3U + EPG YAHAN DAL DO =====
-const DEFAULT_M3U = "https://settop-box.github.io/fta/index.m3u"; // Ex: https://example.com/playlist.m3u
-const DEFAULT_EPG = "https://settop-box.github.io/fta/epg.xml.gz"; // Ex: https://example.com/epg.xml
+const DEFAULT_M3U = "https://settop-box.github.io/fta/index.m3u";
+const DEFAULT_EPG = "https://settop-box.github.io/fta/epg.xml.gz";
 
 async function loadM3U(url){
   if(!url || url.includes("PASTE")){ alert("Pehle M3U URL dalo Sir!"); return; }
   try{
     const res=await fetch(url); const text=await res.text();
     channels=parseM3U(text); buildFilters(); render();
-    if(channels.length) play(channels[0]); // AUTO PLAY FIRST
+    if(channels.length) play(channels[0]);
     alert(channels.length+" Channels Load Ho Gaye! 🔥");
   }catch(e){ alert("M3U Load nahi hua, CORS issue ho sakta hai. Dusra URL try karo."); }
 }
@@ -130,33 +129,78 @@ function updateEPG(){
   const next=list[list.indexOf(prog)+1];
   document.getElementById('epg').innerText=`📺 Now: ${prog?prog.title:"-"} ${next?" | Next: "+next.title:""}`;
 }
-function parseEPGTime(t){ // 20261215100000 +0530
+function parseEPGTime(t){
   if(!t) return new Date();
   return new Date(t.slice(0,4)+"-"+t.slice(4,6)+"-"+t.slice(6,8)+"T"+t.slice(8,10)+":"+t.slice(10,12)+":00");
 }
 function play(ch){
   document.getElementById('nowName').innerText=ch.name;
+  document.getElementById('curQuality').innerText="Auto (Original)";
   updateEPG();
   if(hls){hls.destroy();hls=null;}
   if(Hls.isSupported()){
-    hls=new Hls({autoStartLoad:true, capLevelToPlayerSize:true});
+    hls=new Hls({ autoStartLoad:true, startLevel:-1, maxMaxBufferLength:30 });
     hls.loadSource(ch.url); hls.attachMedia(video);
-    hls.on(Hls.Events.MANIFEST_PARSED,()=>{ video.play().catch(()=>{}); video.muted=false; });
-    hls.config.autoLevelEnabled=true; // AUTO QUALITY
+    hls.on(Hls.Events.MANIFEST_PARSED,()=>{
+      video.play().catch(()=>{}); video.muted=false;
+      buildQualityMenu();
+      hls.currentLevel=-1;
+    });
+    hls.on(Hls.Events.LEVEL_SWITCHED,(e,data)=>{
+      const lvl=hls.levels[data.level];
+      if(lvl) document.getElementById('curQuality').innerText = lvl.height+"p ("+Math.round(lvl.bitrate/1000)+" kbps)";
+    });
   } else if(video.canPlayType('application/vnd.apple.mpegurl')){ video.src=ch.url; video.play().catch(()=>{}); }
 }
-function setQuality(v){ if(hls) hls.currentLevel=parseInt(v); } // -1 = Auto
+function buildQualityMenu(){
+  const sel=document.getElementById('quality');
+  if(!hls || !hls.levels.length){
+    sel.innerHTML='<option value="-1">Auto Quality ▼</option>';
+    return;
+  }
+  let levels=hls.levels.map((l,i)=>({i, h:l.height||0, b:l.bitrate||0}));
+  levels.sort((a,b)=>b.h-a.h);
+  let seen=new Set();
+  levels=levels.filter(l=>{ if(seen.has(l.h)) return false; seen.add(l.h); return true; });
+  sel.innerHTML='<option value="-1">Auto Quality ▼</option>';
+  levels.forEach(l=>{
+    const o=document.createElement('option');
+    o.value=l.i;
+    o.innerText = l.h+"p" + (l.h>=1080 ? " - Full HD" : l.h>=720 ? " - HD" : "");
+    sel.appendChild(o);
+  });
+}
+function setQuality(v){
+  if(!hls) return;
+  v=parseInt(v);
+  hls.currentLevel=v;
+  if(v===-1) document.getElementById('curQuality').innerText="Auto (Original)";
+  else {
+    const lvl=hls.levels[v];
+    if(lvl) document.getElementById('curQuality').innerText=lvl.height+"p";
+  }
+}
+
+// ===== CATEGORIES + LANGUAGES - CLICK PE LIST =====
 function buildFilters(){
   const cats=[...new Set(channels.map(c=>c.cat))];
   const langs=[...new Set(channels.map(c=>c.lang))];
-  const catBox=document.getElementById('catBtns');
-  catBox.innerHTML='<button class="active" onclick="filterCat(\'All\',this)">All</button>';
-  cats.forEach(c=>{ const b=document.createElement('button'); b.innerText=c; b.onclick=()=>filterCat(c,b); catBox.appendChild(b); });
+
+  const catSel=document.getElementById('catSel');
+  catSel.innerHTML='<option value="All">All Categories ▼</option>';
+  cats.forEach(c=>{
+    const o=document.createElement('option'); o.value=c; o.innerText=c;
+    catSel.appendChild(o);
+  });
+
   const langSel=document.getElementById('lang');
-  langSel.innerHTML='<option value="All">All Languages</option>';
-  langs.forEach(l=>{ const o=document.createElement('option'); o.value=l; o.innerText=l; langSel.appendChild(o); });
+  langSel.innerHTML='<option value="All">All Languages ▼</option>';
+  langs.forEach(l=>{
+    const o=document.createElement('option'); o.value=l; o.innerText=l;
+    langSel.appendChild(o);
+  });
 }
-function filterCat(c,btn){ curCat=c; document.querySelectorAll('#catBtns button').forEach(b=>b.classList.remove('active')); btn.classList.add('active'); render(); }
+function filterCat(c){ curCat=c; render(); }
 function render(){
   const lang=document.getElementById('lang').value;
   const q=document.getElementById('search').value.toLowerCase();
@@ -168,7 +212,6 @@ function render(){
   });
   if(!box.innerHTML) box.innerHTML='<p style="grid-column:1/-1;text-align:center;color:#888">Koi channel nahi mila</p>';
 }
-// Auto Load agar Default dala hai to
 if(!DEFAULT_M3U.includes("PASTE")) loadM3U(DEFAULT_M3U);
 if(!DEFAULT_EPG.includes("PASTE")) loadEPG(DEFAULT_EPG);
 </script>
