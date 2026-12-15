@@ -8,16 +8,9 @@ CHANNELS = [
     {
         "id": "aajtak.in",
         "name": "Aaj Tak",
-        "logo": "https://intvschedule.com",
+        "logo": "https://i.ibb.co/1t35k56t/Aaj-Tak.png",
         "url": "https://intvschedule.com/channel/aaj-tak/"
     },
-    # Naya channel add karne ke liye niche wala block copy karke uncomment (#) hatayein:
-    # {
-    #     "id": "zeenews.in",
-    #     "name": "Zee News",
-    #     "logo": "https://intvschedule.com",
-    #     "url": "https://intvschedule.com/channel/zee-news/"
-    # },
 ]
 
 headers = {"User-Agent": "Mozilla/5.0"}
