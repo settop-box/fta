@@ -12,13 +12,10 @@ header{text-align:center;padding:14px;background:#0a0a0a;border-bottom:2px solid
 header h1 span{color:#ffcc00}
 header p{color:#00e5ff;font-size:13px}
 .video-wrap{position:relative;max-width:1000px;margin:10px auto;padding:0 10px}
-
-/* ===== VIDEO SIZE - M3U ORIGINAL - 1 HI LINE ===== */
 video{width:100%;max-width:1000px;display:block;margin:10px auto;height:auto;aspect-ratio:auto;object-fit:contain;background:#000;border-radius:12px}
-
 #now{max-width:1000px;margin:auto;padding:0 10px}
 #now b{color:#ffcc00}
-#epg{color:#00e5ff;font-size:14px;margin-top:4px}
+#epg{color:#00e5ff;font-size:14px;margin-top:4px;line-height:1.6}
 .controls-row{display:flex;gap:8px;justify-content:center;align-items:center;max-width:1000px;margin:12px auto;padding:0 10px}
 .controls-row select{flex:1;min-width:0;padding:12px 8px;border-radius:20px;border:none;font-weight:bold;cursor:pointer;background:#222;color:#fff;font-size:13px;text-align:center;appearance:none;-webkit-appearance:none}
 .controls-row select:focus{outline:2px solid #ffcc00}
@@ -41,7 +38,7 @@ video{width:100%;max-width:1000px;display:block;margin:10px auto;height:auto;asp
 </div>
 
 <div id="now">▶ Now: <b id="nowName">Koi Channel Select Karo</b> | Quality: <b id="curQuality">Auto (Original)</b> | Size: <b id="videoSize">-</b>
-<div id="epg">EPG: Load nahi hua - EPG URL dalo</div>
+<div id="epg">EPG: EPG URL se load ho raha hai...</div>
 </div>
 
 <div class="controls-row">
@@ -78,7 +75,6 @@ function unlockSound(){
   document.addEventListener(ev, unlockSound, {passive:true});
 });
 
-// ===== VIDEO KA M3U ORIGINAL SIZE PAKDO =====
 video.addEventListener('loadedmetadata', ()=>{
   if(video.videoWidth && video.videoHeight){
     document.getElementById('videoSize').innerText = video.videoWidth + "x" + video.videoHeight;
@@ -144,36 +140,81 @@ function detectLang(name, grp, tvgLang){
   if(grp && grp!=="Live TV" && grp!=="Entertainment" && grp!=="Movies" && grp!=="News" && grp!=="Sports"){ return grp; }
   return "Hindi";
 }
+
+function cleanId(s){ return (s||"").toLowerCase().replace(/[^a-z0-9]/g,""); }
+
 async function loadEPG(url){
   if(!url || url.includes("PASTE")){ return; }
   try{
-    const res=await fetch(url); const text=await res.text();
+    const res=await fetch(url);
+    const text=await res.text();
     const xml=new DOMParser().parseFromString(text,"text/xml");
+    if(xml.querySelector("parsererror")){
+      document.getElementById('epg').innerText="EPG: File kharab hai - XML Error";
+      return;
+    }
     xml.querySelectorAll("programme").forEach(p=>{
       const ch=p.getAttribute("channel");
-      if(!epgData[ch]) epgData[ch]=[];
-      epgData[ch].push({start:p.getAttribute("start"), stop:p.getAttribute("stop"), title:p.querySelector("title")?.textContent||"Program"});
+      const key=cleanId(ch);
+      if(!epgData[key]) epgData[key]=[];
+      epgData[key].push({
+        start:p.getAttribute("start"),
+        stop:p.getAttribute("stop"),
+        title:p.querySelector("title")?.textContent||"",
+        desc:p.querySelector("desc")?.textContent||""
+      });
+    });
+    xml.querySelectorAll("channel").forEach(c=>{
+      const id=cleanId(c.getAttribute("id"));
+      const dname=c.querySelector("display-name")?.textContent||"";
+      if(dname && epgData[id] && !epgData[cleanId(dname)]) epgData[cleanId(dname)]=epgData[id];
     });
     updateEPG();
-  }catch(e){}
+  }catch(e){
+    document.getElementById('epg').innerText="EPG: Load nahi hua - "+e.message;
+  }
 }
+
 function updateEPG(){
   const cur=document.getElementById('nowName').textContent;
   const ch=channels.find(c=>c.name===cur);
   if(!ch) return;
-  const list=epgData[ch.tvgId]||epgData[ch.name]||[];
-  if(!list.length){ document.getElementById('epg').innerText="EPG: Is channel ka EPG nahi mila"; return; }
+  const list = epgData[cleanId(ch.tvgId)] || epgData[cleanId(ch.name)] || epgData[ch.tvgId] || epgData[ch.name] || [];
+  if(!list.length){
+    document.getElementById('epg').innerText="EPG: Is channel ka EPG nahi mila";
+    return;
+  }
+  list.sort((a,b)=>parseEPGTime(a.start)-parseEPGTime(b.start));
   const now=new Date();
-  const prog=list.find(p=>{
+  let curIdx = list.findIndex(p=>{
     const s=parseEPGTime(p.start), e=parseEPGTime(p.stop);
     return now>=s && now<=e;
-  }) || list[0];
-  const next=list[list.indexOf(prog)+1];
-  document.getElementById('epg').innerText=`📺 Now: ${prog?prog.title:"-"} ${next?" | Next: "+next.title:""}`;
+  });
+  if(curIdx===-1) curIdx=0;
+  const prog=list[curIdx];
+  const next=list[curIdx+1];
+  document.getElementById('epg').innerText=`📺 Now: ${formatTime(prog.start)} - ${formatTime(prog.stop)} ${prog.title} ${next?" | Next: "+formatTime(next.start)+" - "+formatTime(next.stop)+" "+next.title:""}`;
+}
+
+// ===== TIME 12 GHANTE WALA - 20 NAHI 8 PM =====
+function formatTime(t){
+  let d=parseEPGTime(t);
+  let h=d.getHours();
+  let m=d.getMinutes().toString().padStart(2,'0');
+  let ampm = h>=12 ? "PM" : "AM";
+  let h12 = h%12;
+  if(h12===0) h12=12;
+  return h12+":"+m+" "+ampm;
 }
 function parseEPGTime(t){
   if(!t) return new Date();
-  return new Date(t.slice(0,4)+"-"+t.slice(4,6)+"-"+t.slice(6,8)+"T"+t.slice(8,10)+":"+t.slice(10,12)+":00");
+  t=t.trim();
+  let m = t.match(/(\d{4})(\d{2})(\d{2})(\d{2})(\d{2})(\d{2})?\s*([+-]\d{4})?/);
+  if(!m) return new Date();
+  let y=m[1], mo=m[2], d=m[3], h=m[4], mi=m[5], s=m[6]||"00";
+  let tz=m[7]||"+0000";
+  let tzStr = tz.slice(0,3)+":"+tz.slice(3);
+  return new Date(`${y}-${mo}-${d}T${h}:${mi}:${s}${tzStr}`);
 }
 function play(ch){
   document.getElementById('nowName').innerText=ch.name;
