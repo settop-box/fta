@@ -131,7 +131,7 @@ Same thing, but split up into separate files:
 
 ---
 
-## 📺 Kaise Chalaye - Step By Step
+### 📺 Kaise Chalaye - Step By Step
 
 ### 1. VLC Player Me
 1. VLC kholo
