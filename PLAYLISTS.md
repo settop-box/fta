@@ -17,20 +17,20 @@ Same thing, but split up into separate files:
 <!-- prettier-ignore -->
 <table>
   <thead>
-    <tr><th align="left">Category</th><th align="left">Channels</th><th align="left">Playlist</th></tr>
+    <tr><th align="left">No</th><th align="left">Channels</th><th align="left">Category</th><th align="left">Playlist</th></tr>
   </thead>
   <tbody>
-    <tr><td>Entertainment</td><td align="right">0</td><td nowrap><code>https://settop-box.github.io/fta/categories/animation.m3u</code></td></tr>
-    <tr><td>Movies</td><td align="right">0</td><td nowrap><code>https://settop-box.github.io/fta/categories/auto.m3u</code></td></tr>
-    <tr><td>Music</td><td align="right">0</td><td nowrap><code>https://settop-box.github.io/fta/categories/business.m3u</code></td></tr>
-    <tr><td>Kids</td><td align="right">0</td><td nowrap><code>https://settop-box.github.io/fta/categories/classic.m3u</code></td></tr>
-    <tr><td>News</td><td align="right">4</td><td nowrap><code>https://setbox-box.github.io/fta/categories/News.m3u</code></td></tr>
-    <tr><td>Sports</td><td align="right">0</td><td nowrap><code>https://settop-box.github.io/fta/categories/Sports.m3u</code></td></tr>
-    <tr><td>Religious</td><td align="right">0</td><td nowrap><code>https://settop-box.github.io/fta/categories/religious.m3u</code></td></tr>
-    <tr><td>Infotainment</td><td align="right">0</td><td nowrap><code>https://settop-box.github.io/fta/categories/infotainment.m3u</code></td></tr>
-    <tr><td>Education</td><td align="right">0</td><td nowrap><code>https://settop-box.github.io/fta/categories/education.m3u</code></td></tr>
-    <tr><td>Lifestyle</td><td align="right">0</td><td nowrap><code>https://settop-box.github.io/fta/categories/lifestyle.m3u</code></td></tr>
-    <tr><td>Others</td><td align="right">0</td><td nowrap><code>https://settop-box.github.io/fta/categories/others.m3u</code></td></tr>
+    <tr><td align="left">1</td><td align="right">0</td><td align="left">Entertainment</td><td align="left" nowrap><code>https://settop-box.github.io/fta/categories/animation.m3u</code></td></tr>
+    <tr><td align="left">2</td><td align="right">0</td><td align="left">Movies</td><td align="left" nowrap><code>https://settop-box.github.io/fta/categories/auto.m3u</code></td></tr>
+    <tr><td align="left">3</td><td align="right">0</td><td align="left">Music</td><td align="left" nowrap><code>https://settop-box.github.io/fta/categories/business.m3u</code></td></tr>
+    <tr><td align="left">4</td><td align="right">0</td><td align="left">Kids</td><td align="left" nowrap><code>https://settop-box.github.io/fta/categories/classic.m3u</code></td></tr>
+    <tr><td align="left">5</td><td align="right">4</td><td align="left">News</td><td align="left" nowrap><code>https://settop-box.github.io/fta/categories/News.m3u</code></td></tr>
+    <tr><td align="left">6</td><td align="right">0</td><td align="left">Sports</td><td align="left" nowrap><code>https://settop-box.github.io/fta/categories/Sports.m3u</code></td></tr>
+    <tr><td align="left">7</td><td align="right">0</td><td align="left">Religious</td><td align="left" nowrap><code>https://settop-box.github.io/fta/categories/religious.m3u</code></td></tr>
+    <tr><td align="left">8</td><td align="right">0</td><td align="left">Infotainment</td><td align="left" nowrap><code>https://settop-box.github.io/fta/categories/infotainment.m3u</code></td></tr>
+    <tr><td align="left">9</td><td align="right">0</td><td align="left">Education</td><td align="left" nowrap><code>https://settop-box.github.io/fta/categories/education.m3u</code></td></tr>
+    <tr><td align="left">10</td><td align="right">0</td><td align="left">Lifestyle</td><td align="left" nowrap><code>https://settop-box.github.io/fta/categories/lifestyle.m3u</code></td></tr>
+    <tr><td align="left">11</td><td align="right">0</td><td align="left">Others</td><td align="left" nowrap><code>https://settop-box.github.io/fta/categories/others.m3u</code></td></tr>
   </tbody>
 </table>
 
