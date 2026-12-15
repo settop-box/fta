@@ -2,34 +2,26 @@ name: Auto Update EPG
 
 on:
   schedule:
-    - cron: '0 19 * * *'
-  workflow_dispatch:
+    - cron: '30 0 * * *' # Roz subah 6:00 AM IST par chalega
+  workflow_dispatch:      # Manual run button ke liye
 
 permissions:
-  contents: write  # सीधे फाइल सेव करने की परमिशन
+  contents: write
 
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-
-      - name: Set up Python
-        uses: actions/setup-python@v5
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
         with:
           python-version: '3.10'
-
-      - name: Install dependencies
-        run: pip install requests beautifulsoup4
-
-      - name: Run EPG script
-        run: python generate_epg.py
-
-      - name: Commit and push updated EPG
-        run: |
-          git config --global user.name "github-actions[bot]"
-          git config --global user.email "github-actions[bot]@https://github.com"
-          git add epg.xml epg.xml.gz
-          git diff --quiet && git diff --staged --quiet || (git commit -m "Update EPG schedule" && git push)
+      - run: pip install requests beautifulsoup4
+      - run: python scraper.py
+      - run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@github.com"
+          git add epg.xml
+          git commit -m "Auto update EPG" || exit 0
+          git push
           
