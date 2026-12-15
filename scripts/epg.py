@@ -4,7 +4,7 @@ import xml.etree.ElementTree as ET
 import requests
 
 # URL ko 2 parts mein joda hai taaki copy-paste mein bilkul na toote
-EPG_URL = "https://epgshare01.online" + "/epgshare01/epg_ripper_IN4.xml.gz"
+EPG_URL = "https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz"
 
 TARGET_CHANNELS = {
     "AAJ.TAK.in",
