@@ -1,5 +1,7 @@
 ## Playlists - SET TOP BOX FTA 
 
+📺 SET TOP BOX FTV Live TV - 1000+ Free Live Channels | News, Sports, Movies, Music | Only Free FTA Channels | No Subscription.
+
 ### Grouped by category
 
 Playlists in which channels are grouped by category.
