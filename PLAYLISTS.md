@@ -114,16 +114,16 @@ Same thing, but split up into separate files:
 <!-- prettier-ignore -->
 <table>
   <thead>
-    <tr><th align="left">No</th><th align="left">Flag</th><th align="left">Countries</th><th align="left">Playlist</th><th align="left">Link Copy</th></tr>
+    <tr><th align="left">No</th><th align="left">Flag</th><th align="left">Countries</th><th align="left">Playlist</th></tr>
   </thead>
   <tbody>
-    <tr><td align="left">1</td><td align="left">🇩🇪</td><td align="left">Germany</td><td align="left" nowrap><code>https://settop-box.github.io/fta/countries/de.m3u</code></td><td align="left"><a href="https://settop-box.github.io/fta/countries/de.m3u">Copy Link</a></td></tr>
-    <tr><td align="left">2</td><td align="left">🇭🇰</td><td align="left">Hong Kong</td><td align="left" nowrap><code>https://settop-box.github.io/fta/countries/hk.m3u</code></td><td align="left"><a href="https://settop-box.github.io/fta/countries/hk.m3u">Copy Link</a></td></tr>
-    <tr><td align="left">3</td><td align="left">🇮🇳</td><td align="left">India</td><td align="left" nowrap><code>https://settop-box.github.io/fta/countries/in.m3u</code></td><td align="left"><a href="https://settop-box.github.io/fta/countries/in.m3u">Copy Link</a></td></tr>
-    <tr><td align="left">4</td><td align="left">🇸🇬</td><td align="left">Singapore</td><td align="left" nowrap><code>https://settop-box.github.io/fta/countries/sg.m3u</code></td><td align="left"><a href="https://settop-box.github.io/fta/countries/sg.m3u">Copy Link</a></td></tr>
-    <tr><td align="left">5</td><td align="left">🇬🇧</td><td align="left">United Kingdom</td><td align="left" nowrap><code>https://settop-box.github.io/fta/countries/uk.m3u</code></td><td align="left"><a href="https://settop-box.github.io/fta/countries/uk.m3u">Copy Link</a></td></tr>
-    <tr><td align="left">6</td><td align="left">🏴󐁧󐁢󐁷󐁬󐁳󐁿</td><td align="left">Wales</td><td align="left" nowrap><code>https://settop-box.github.io/fta/subdivisions/gb-wls.m3u</code></td><td align="left"><a href="https://settop-box.github.io/fta/subdivisions/gb-wls.m3u">Copy Link</a></td></tr>
-    <tr><td align="left">7</td><td align="left">🇺🇸</td><td align="left">United States</td><td align="left" nowrap><code>https://settop-box.github.io/fta/countries/us.m3u</code></td><td align="left"><a href="https://settop-box.github.io/fta/countries/us.m3u">Copy Link</a></td></tr>
-    <tr><td align="left">8</td><td align="left">🇲🇾</td><td align="left">Malaysia</td><td align="left" nowrap><code>https://settop-box.github.io/fta/countries/my.m3u</code></td><td align="left"><a href="https://settop-box.github.io/fta/countries/my.m3u">Copy Link</a></td></tr>
+    <tr><td align="left">1</td><td align="left">🇩🇪</td><td align="left">Germany</td><td align="left" nowrap><code>https://settop-box.github.io/fta/countries/de.m3u</code></td></tr>
+    <tr><td align="left">2</td><td align="left">🇭🇰</td><td align="left">Hong Kong</td><td align="left" nowrap><code>https://settop-box.github.io/fta/countries/hk.m3u</code></td></tr>
+    <tr><td align="left">3</td><td align="left">🇮🇳</td><td align="left">India</td><td align="left" nowrap><code>https://settop-box.github.io/fta/countries/in.m3u</code></td></tr>
+    <tr><td align="left">4</td><td align="left">🇸🇬</td><td align="left">Singapore</td><td align="left" nowrap><code>https://settop-box.github.io/fta/countries/sg.m3u</code></td><td align="left"></td></tr>
+    <tr><td align="left">5</td><td align="left">🇬🇧</td><td align="left">United Kingdom</td><td align="left" nowrap><code>https://settop-box.github.io/fta/countries/uk.m3u</code></td></tr>
+    <tr><td align="left">6</td><td align="left">🏴󐁧󐁢󐁷󐁬󐁳󐁿</td><td align="left">Wales</td><td align="left" nowrap><code>https://settop-box.github.io/fta/subdivisions/gb-wls.m3u</code></td></tr>
+    <tr><td align="left">7</td><td align="left">🇺🇸</td><td align="left">United States</td><td align="left" nowrap><code>https://settop-box.github.io/fta/countries/us.m3u</code></td></tr>
+    <tr><td align="left">8</td><td align="left">🇲🇾</td><td align="left">Malaysia</td><td align="left" nowrap><code>https://settop-box.github.io/fta/countries/my.m3u</code></td></tr>
   </tbody>
 </table>
