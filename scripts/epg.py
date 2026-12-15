@@ -25,14 +25,12 @@ def main():
                 tree = ET.parse(gz)
                 root = tree.getroot()
 
-                # 1. Saare channels copy karna (duplicate IDs skip karke)
                 for ch in root.findall("channel"):
                     ch_id = ch.get("id")
                     if ch_id and ch_id not in added_channels:
                         master_tv.append(ch)
                         added_channels.add(ch_id)
 
-                # 2. Saare programmes copy karna
                 for prog in root.findall("programme"):
                     master_tv.append(prog)
                     prog_count += 1
@@ -45,15 +43,11 @@ def main():
     output_tree = ET.ElementTree(master_tv)
     ET.indent(output_tree, space="  ", level=0)
 
-    # 1. Plain epg.xml save karna
-    output_tree.write("epg.xml", encoding="utf-8", xml_declaration=True)
-
-    # 2. Compressed epg.xml.gz save karna
+    # Sirf epg.xml.gz save karna taaki GitHub ki 100MB limit cross na ho
     with gzip.open("epg.xml.gz", "wb") as f_gz:
         output_tree.write(f_gz, encoding="utf-8", xml_declaration=True)
 
-    print("Done! epg.xml aur epg.xml.gz generate ho gayi hain.")
+    print("Done! epg.xml.gz successfully generate ho gayi hai.")
 
 if __name__ == "__main__":
     main()
-
