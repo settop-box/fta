@@ -1,0 +1,13 @@
+#EXTM3U x-tvg-url="https://xyz-fta.github.io/live-tv/epg.xml.gz"
+#EXTINF:-1 tvg-id="AajTakHD.in" tvg-name="Aaj Tak HD" tvg-logo="https://imgur.com" tvg-country="IN" tvg-language="Hindi" group-title="News",Aaj Tak HD
+https://feeds.intoday.in/aajtak/api/aajtakhd/master.m3u8
+#EXTINF:-1 tvg-id="AajTak.in" tvg-name="Aaj Tak" tvg-logo="https://imgur.com" tvg-country="IN" tvg-language="Hindi" group-title="News",Aaj Tak
+https://feeds.intoday.in/aajtak/api/master.m3u8
+#EXTINF:-1 tvg-id="GoodNewsToday.in" tvg-name="Good News Today" tvg-logo="https://imgur.com" tvg-country="IN" tvg-language="Hindi" group-title="News",Good News Today
+https://feeds.intoday.in/gnt/api/master.m3u8
+#EXTINF:-1 tvg-id="IndiaToday.in" tvg-name="India Today" tvg-logo="https://imgur.com" tvg-country="IN" tvg-language="English" group-title="News",India Today
+https://indiatodaylive.akamaized.net/hls/live/2014320/indiatoday/indiatodaylive/playlist.m3u8
+
+
+
+
