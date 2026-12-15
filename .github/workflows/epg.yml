@@ -1,16 +1,21 @@
-name: Auto Update EPG
+name: Update Filtered EPG
 
 on:
   schedule:
-    # Roz subah 06:30 AM IST (01:00 UTC) par auto-run hoga
-    - cron: '0 1 * * *'
-  workflow_dispatch: # Isse Actions tab mein manual update button aayega
+    - cron: '0 */6 * * *' # Har 6 ghante mein EPG update karega
+  push:
+    branches:
+      - main
+    paths:
+      - 'custom.m3u'
+      - 'scripts/epg.py'
+  workflow_dispatch:
 
 permissions:
   contents: write
 
 jobs:
-  build:
+  epg-build:
     runs-on: ubuntu-latest
 
     steps:
@@ -20,17 +25,19 @@ jobs:
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
-          python-version: '3.11'
+          python-version: '3.x'
 
       - name: Install dependencies
-        run: pip install -r requirements.txt
+        run: pip install requests
 
-      - name: Run EPG updater
-        run: python update_epg.py
+      - name: Generate Filtered EPG
+        run: python scripts/epg.py
 
-      - name: Commit and push updated EPG
+      - name: Commit and push EPG files
         run: |
           git config --local user.email "github-actions[bot]@https://github.com"
           git config --local user.name "github-actions[bot]"
-          git add epg.xml
+          git pull --rebase
+          git add epg.xml epg.xml.gz
           git diff --quiet && git diff --staged --quiet || (git commit -m "Auto-update EPG" && git push)
+          
