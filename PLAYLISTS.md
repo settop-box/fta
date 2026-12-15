@@ -20,10 +20,10 @@ Same thing, but split up into separate files:
     <tr><th align="left">No</th><th align="left">Channels</th><th align="left">Category</th><th align="left">Playlist</th></tr>
   </thead>
   <tbody>
-    <tr><td align="left">1</td><td align="right">0</td><td align="left">Entertainment</td><td align="left" nowrap><code>https://settop-box.github.io/fta/categories/animation.m3u</code></td></tr>
-    <tr><td align="left">2</td><td align="right">0</td><td align="left">Movies</td><td align="left" nowrap><code>https://settop-box.github.io/fta/categories/auto.m3u</code></td></tr>
-    <tr><td align="left">3</td><td align="right">0</td><td align="left">Music</td><td align="left" nowrap><code>https://settop-box.github.io/fta/categories/business.m3u</code></td></tr>
-    <tr><td align="left">4</td><td align="right">0</td><td align="left">Kids</td><td align="left" nowrap><code>https://settop-box.github.io/fta/categories/classic.m3u</code></td></tr>
+    <tr><td align="left">1</td><td align="right">0</td><td align="left">Entertainment</td><td align="left" nowrap><code>https://settop-box.github.io/fta/categories/entertainment.m3u</code></td></tr>
+    <tr><td align="left">2</td><td align="right">0</td><td align="left">Movies</td><td align="left" nowrap><code>https://settop-box.github.io/fta/categories/movies.m3u</code></td></tr>
+    <tr><td align="left">3</td><td align="right">0</td><td align="left">Music</td><td align="left" nowrap><code>https://settop-box.github.io/fta/categories/music.m3u</code></td></tr>
+    <tr><td align="left">4</td><td align="right">0</td><td align="left">Kids</td><td align="left" nowrap><code>https://settop-box.github.io/fta/categories/kids.m3u</code></td></tr>
     <tr><td align="left">5</td><td align="right">4</td><td align="left">News</td><td align="left" nowrap><code>https://settop-box.github.io/fta/categories/News.m3u</code></td></tr>
     <tr><td align="left">6</td><td align="right">0</td><td align="left">Sports</td><td align="left" nowrap><code>https://settop-box.github.io/fta/categories/Sports.m3u</code></td></tr>
     <tr><td align="left">7</td><td align="right">0</td><td align="left">Religious</td><td align="left" nowrap><code>https://settop-box.github.io/fta/categories/religious.m3u</code></td></tr>
