@@ -1,10 +1,10 @@
 ## Playlists - SET TOP BOX FTA 
 
+📺 SET TOP BOX FTV Live TV - 1000+ Free Live Channels | News, Sports, Movies, Music | Only Free FTA Channels | No Subscription.
+
 ```
 https://settop-box.github.io/fta/index.m3u
 ```
-
-📺 SET TOP BOX FTV Live TV - 1000+ Free Live Channels | News, Sports, Movies, Music | Only Free FTA Channels | No Subscription.
 
 ### Grouped by category
 
