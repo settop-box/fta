@@ -80,14 +80,12 @@ Same thing, but split up into separate files:
 
 </details>
 
-### Grouped by broadcast area
+### Grouped by Countries
 
 Playlists in which channels are grouped by broadcast area.
 
 <details>
 <summary>Expand</summary>
-
-#### Countries
 
 ```
 https://settop-box.github.io/fta/index.country.m3u
@@ -96,6 +94,13 @@ https://settop-box.github.io/fta/index.country.m3u
 Same thing, but split up into separate files:
 
 <!-- prettier-ignore -->
+<table>
+  <thead>
+    <tr><th align="left">Countries</th><th align="left">Flag</th><th align="left">Playlist</th></tr>
+  </thead>
+  <tbody>
+    <tr><td align="left">Germany</td><td align="right">🇩🇪</td><td align="left" nowrap><code>https://settop-box.github.io/fta/countries/de.m3u</code></td></tr>
+    
 - 🇩🇪 Germany <code>https://settop-box.github.io/fta/countries/de.m3u</code>
 - 🇭🇰 Hong Kong <code>https://settop-box.github.io/fta/countries/hk.m3u</code>
 - 🇮🇳 India <code>https://settop-box.github.io/fta/countries/in.m3u</code>
