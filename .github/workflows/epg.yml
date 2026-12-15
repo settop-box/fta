@@ -1,13 +1,12 @@
-name: Update Filtered EPG
+name: Update Merged EPG
 
 on:
   schedule:
-    - cron: '0 */6 * * *' # Har 6 ghante mein EPG update karega
+    - cron: '0 */6 * * *'
   push:
     branches:
       - main
     paths:
-      - 'custom.m3u'
       - 'scripts/epg.py'
   workflow_dispatch:
 
@@ -30,7 +29,7 @@ jobs:
       - name: Install dependencies
         run: pip install requests
 
-      - name: Generate Filtered EPG
+      - name: Generate Merged EPG
         run: python scripts/epg.py
 
       - name: Commit and push EPG files
