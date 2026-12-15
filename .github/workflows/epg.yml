@@ -29,14 +29,14 @@ jobs:
       - name: Install dependencies
         run: pip install requests
 
-      - name: Generate Merged EPG
+      - name: Generate Filtered EPG
         run: python scripts/epg.py
 
-      - name: Commit and push EPG file
+      - name: Commit and push EPG files
         run: |
-          git config --local user.email "github-actions[bot]@https://github.com"
-          git config --local user.name "github-actions[bot]"
+          git config --local user.email "action@github.com"
+          git config --local user.name "GitHub Action"
           git pull --rebase
-          git add epg.xml.gz
+          git add epg.xml epg.xml.gz
           git diff --quiet && git diff --staged --quiet || (git commit -m "Auto-update EPG" && git push)
           
