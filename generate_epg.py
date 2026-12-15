@@ -5,12 +5,12 @@ import xml.etree.ElementTree as ET
 from bs4 import BeautifulSoup
 import requests
 
+# पूरा और सही URL
 URL = "https://intvschedule.com/channel/aaj-tak/"
 CHANNEL_ID = "AajTak.in"
 CHANNEL_NAME = "Aaj Tak"
 
 def fetch_and_generate():
-  # असली ब्राउज़र जैसा हेडर ताकि वेबसाइट ब्लॉक न करे
   headers = {
       "User-Agent": (
           "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
@@ -20,38 +20,46 @@ def fetch_and_generate():
   }
 
   response = requests.get(URL, headers=headers, timeout=15)
-  response.raise_for_status()  # अगर साइट ब्लॉक करे तो साफ एरर दिखाएगा
+  response.raise_for_status()
   soup = BeautifulSoup(response.text, "html.parser")
 
   tv = ET.Element("tv", {"generator-info-name": "CustomEPG"})
   channel = ET.SubElement(tv, "channel", {"id": CHANNEL_ID})
   ET.SubElement(channel, "display-name").text = CHANNEL_NAME
 
-  # IST (भारतीय समय) के हिसाब से आज की तारीख
+  # भारतीय समय (IST) के हिसाब से आज की तारीख
   ist_now = datetime.utcnow() + timedelta(hours=5, minutes=30)
   today_str = ist_now.strftime("%Y%m%d")
 
-  headings = soup.find_all("h3")
+  # पूरे पेज का टेक्स्ट लाइनों में निकालें
+  lines = [
+      line.strip()
+      for line in soup.get_text("\n").split("\n")
+      if line.strip()
+  ]
+
+  # समय का पैटर्न (जैसे 12:00 AM - 12:10 AM)
+  time_pattern = re.compile(
+      r"^(\d{1,2}:\d{2}\s*[AP]M)\s*-\s*(\d{1,2}:\d{2}\s*[AP]M)$", re.IGNORECASE
+  )
+
   count = 0
+  i = 0
+  while i < len(lines):
+    match = time_pattern.match(lines[i])
+    if match:
+      start_str, stop_str = match.groups()
 
-  for h3 in headings:
-    title = h3.get_text(strip=True)
-    if title in ["Explore", "Legal", "Frequently Asked Questions", "Aaj Tak"]:
-      continue
+      # समय के ठीक अगली लाइन में प्रोग्राम का नाम होता है
+      title = lines[i + 1] if i + 1 < len(lines) else "News"
 
-    parent = h3.find_parent()
-    if not parent:
-      continue
+      # डिस्क्रिप्शन ढूंढें (UPCOMING और कैटेगरी के बाद वाली लाइन)
+      desc = title
+      if i + 4 < len(lines) and not time_pattern.match(lines[i + 4]):
+        # चेक करें कि अगली लाइन कोई नया समय या 'UPCOMING' तो नहीं है
+        if lines[i + 4] not in ["UPCOMING", "LIVE", "ENDED"]:
+          desc = lines[i + 4]
 
-    text_block = parent.get_text(" ", strip=True)
-    time_match = re.search(
-        r"(\d{1,2}:\d{2}\s*[AP]M)\s*-\s*(\d{1,2}:\d{2}\s*[AP]M)",
-        text_block,
-        re.IGNORECASE,
-    )
-
-    if time_match:
-      start_str, stop_str = time_match.groups()
       start_dt = datetime.strptime(
           f"{today_str} {start_str.replace(' ', '').upper()}", "%Y%m%d%I:%M%p"
       )
@@ -65,9 +73,6 @@ def fetch_and_generate():
       start_xml = start_dt.strftime("%Y%m%d%H%M%S +0530")
       stop_xml = stop_dt.strftime("%Y%m%d%H%M%S +0530")
 
-      desc_p = parent.find("p")
-      desc = desc_p.get_text(strip=True) if desc_p else title
-
       prog = ET.SubElement(
           tv,
           "programme",
@@ -76,6 +81,7 @@ def fetch_and_generate():
       ET.SubElement(prog, "title", {"lang": "en"}).text = title
       ET.SubElement(prog, "desc", {"lang": "en"}).text = desc
       count += 1
+    i += 1
 
   print(f"Total programs added: {count}")
 
