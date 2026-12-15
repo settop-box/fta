@@ -80,7 +80,7 @@ Same thing, but split up into separate files:
 
 </details>
 
-### Grouped by Countries
+### Grouped by countries
 
 Playlists in which channels are grouped by broadcast area.
 
@@ -100,6 +100,10 @@ Same thing, but split up into separate files:
   </thead>
   <tbody>
     <tr><td align="left">Germany</td><td align="right">🇩🇪</td><td align="left" nowrap><code>https://settop-box.github.io/fta/countries/de.m3u</code></td></tr>
+  </tbody>
+</table>
+
+</details>
     
 - 🇩🇪 Germany <code>https://settop-box.github.io/fta/countries/de.m3u</code>
 - 🇭🇰 Hong Kong <code>https://settop-box.github.io/fta/countries/hk.m3u</code>
