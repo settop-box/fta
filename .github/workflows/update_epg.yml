@@ -2,9 +2,11 @@ name: Auto Update EPG
 
 on:
   schedule:
-    # रोज़ाना सुबह 12:30 AM IST (19:00 UTC) पर चलेगा
     - cron: '0 19 * * *'
-  workflow_dispatch: # मैन्युअल रूप से चलाने के लिए बटन
+  workflow_dispatch:
+
+permissions:
+  contents: write  # सीधे फाइल सेव करने की परमिशन
 
 jobs:
   build:
@@ -29,6 +31,5 @@ jobs:
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@https://github.com"
           git add epg.xml epg.xml.gz
-          git commit -m "Update EPG schedule" || exit 0
-          git push
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Update EPG schedule" && git push)
           
