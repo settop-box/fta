@@ -1,5 +1,5 @@
 ![SET-TOP-BOX-FTA Banner]()
-# 📺 XYZ-FTA - 2026 NEW FREE SET TOP BOX
+# 📺 SET-TOP-BOX-FTA - 2026 NEW FREE SET TOP BOX
 
 **1000+ Free Live Channels | News | Sports | Movies | Music | Kids**
 **No Subscription | No Paisa | Only Free FTA**
