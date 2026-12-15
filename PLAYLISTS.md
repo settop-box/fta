@@ -54,27 +54,27 @@ Same thing, but split up into separate files:
 <!-- prettier-ignore -->
 <table>
   <thead>
-    <tr><th align="left">Language</th><th align="left">Channels</th><th align="left">Playlist</th></tr>
+    <tr><th align="left">No</th><th align="left">Channels</th><th align="left">Language</th><th align="left">Playlist</th></tr>
   </thead>
   <tbody>
-    <tr><td align="left">Assamese</td><td align="right">0</td><td align="left" nowrap><code>https://settop-box.github.io/fta/languages/asm.m3u</code></td></tr>
-    <tr><td align="left">Bengali</td><td align="right">0</td><td align="left" nowrap><code>https://settop-box.github.io/fta/languages/ben.m3u</code></td></tr>
-    <tr><td align="left">Bhojpuri</td><td align="right">0</td><td align="left" nowrap><code>https://settop-box.github.io/fta/languages/bho.m3u</code></td></tr>
-    <tr><td align="left">English</td><td align="right">1</td><td align="left" nowrap><code>https://settop-box.github.io/fta/languages/eng.m3u</code></td></tr>
-    <tr><td align="left">Gujarati</td><td align="right">0</td><td align="left" nowrap><code>https://settop-box.github.io/fta/languages/guj.m3u</code></td></tr>
-    <tr><td align="left">Haryanvi</td><td align="right">0</td><td align="left" nowrap><code>https://settop-box.github.io/fta/languages/har.m3u</code></td></tr>
-    <tr><td align="left">Hindi</td><td align="right">3</td><td align="left" nowrap><code>https://settop-box.github.io/fta/languages/hin.m3u</code></td></tr>
-    <tr><td align="left">Kannada</td><td align="right">0</td><td align="left" nowrap><code>https://settop-box.github.io/fta/languages/kan.m3u</code></td></tr>
-    <tr><td align="left">Malayalam</td><td align="right">0</td><td align="left" nowrap><code>https://settop-box.github.io/fta/languages/mal.m3u</code></td></tr>
-    <tr><td align="left">Marathi</td><td align="right">0</td><td align="left" nowrap><code>https://settop-box.github.io/fta/languages/mar.m3u</code></td></tr>
-    <tr><td align="left">Nepali</td><td align="right">0</td><td align="left" nowrap><code>https://settop-box.github.io/fta/languages/nep.m3u</code></td></tr>
-    <tr><td align="left">Odia</td><td align="right">0</td><td align="left" nowrap><code>https://settop-box.github.io/fta/languages/odi.m3u</code></td></tr>
-    <tr><td align="left">Panjabi</td><td align="right">0</td><td align="left" nowrap><code>https://settop-box.github.io/fta/languages/pan.m3u</code></td></tr>
-    <tr><td align="left">Rajasthani</td><td align="right">0</td><td align="left" nowrap><code>https://settop-box.github.io/fta/languages/raj.m3u</code></td></tr>
-    <tr><td align="left">Tamil</td><td align="right">0</td><td align="left" nowrap><code>https://settop-box.github.io/fta/languages/tam.m3u</code></td></tr>
-    <tr><td align="left">Telugu</td><td align="right">0</td><td align="left" nowrap><code>https://settop-box.github.io/fta/languages/tel.m3u</code></td></tr>
-    <tr><td align="left">Urdu</td><td align="right">0</td><td align="left" nowrap><code>https://settop-box.github.io/fta/languages/urd.m3u</code></td></tr>
-    <tr><td align="left">Others</td><td align="right">0</td><td align="left" nowrap><code>https://settop-box.github.io/fta/languages/oth.m3u</code></td></tr>
+    <tr><td align="left">1</td><td align="right">0</td><td align="left">Assamese</td><td align="left" nowrap><code>https://settop-box.github.io/fta/languages/asm.m3u</code></td></tr>
+    <tr><td align="left">2</td><td align="right">0</td><td align="left">Bengali</td><td align="left" nowrap><code>https://settop-box.github.io/fta/languages/ben.m3u</code></td></tr>
+    <tr><td align="left">3</td><td align="right">0</td><td align="left">Bhojpuri</td><td align="left" nowrap><code>https://settop-box.github.io/fta/languages/bho.m3u</code></td></tr>
+    <tr><td align="left">4</td><td align="right">1</td><td align="left">English</td><td align="left" nowrap><code>https://settop-box.github.io/fta/languages/eng.m3u</code></td></tr>
+    <tr><td align="left">5</td><td align="right">0</td><td align="left">Gujarati</td><td align="left" nowrap><code>https://settop-box.github.io/fta/languages/guj.m3u</code></td></tr>
+    <tr><td align="left">6</td><td align="right">0</td><td align="left">Haryanvi</td><td align="left" nowrap><code>https://settop-box.github.io/fta/languages/har.m3u</code></td></tr>
+    <tr><td align="left">7</td><td align="right">3</td><td align="left">Hindi</td><td align="left" nowrap><code>https://settop-box.github.io/fta/languages/hin.m3u</code></td></tr>
+    <tr><td align="left">8</td><td align="right">0</td><td align="left">Kannada</td><td align="left" nowrap><code>https://settop-box.github.io/fta/languages/kan.m3u</code></td></tr>
+    <tr><td align="left">9</td><td align="right">0</td><td align="left">Malayalam</td><td align="left" nowrap><code>https://settop-box.github.io/fta/languages/mal.m3u</code></td></tr>
+    <tr><td align="left">10</td><td align="right">0</td><td align="left">Marathi</td><td align="left" nowrap><code>https://settop-box.github.io/fta/languages/mar.m3u</code></td></tr>
+    <tr><td align="left">11</td><td align="right">0</td><td align="left">Nepali</td><td align="left" nowrap><code>https://settop-box.github.io/fta/languages/nep.m3u</code></td></tr>
+    <tr><td align="left">12</td><td align="right">0</td><td align="left">Odia</td><td align="left" nowrap><code>https://settop-box.github.io/fta/languages/odi.m3u</code></td></tr>
+    <tr><td align="left">13</td><td align="right">0</td><td align="left">Panjabi</td><td align="left" nowrap><code>https://settop-box.github.io/fta/languages/pan.m3u</code></td></tr>
+    <tr><td align="left">14</td><td align="right">0</td><td align="left">Rajasthani</td><td align="left" nowrap><code>https://settop-box.github.io/fta/languages/raj.m3u</code></td></tr>
+    <tr><td align="left">15</td><td align="right">0</td><td align="left">Tamil</td><td align="left" nowrap><code>https://settop-box.github.io/fta/languages/tam.m3u</code></td></tr>
+    <tr><td align="left">16</td><td align="right">0</td><td align="left">Telugu</td><td align="left" nowrap><code>https://settop-box.github.io/fta/languages/tel.m3u</code></td></tr>
+    <tr><td align="left">17</td><td align="right">0</td><td align="left">Urdu</td><td align="left" nowrap><code>https://settop-box.github.io/fta/languages/urd.m3u</code></td></tr>
+    <tr><td align="left">18</td><td align="right">0</td><td align="left">Others</td><td align="left" nowrap><code>https://settop-box.github.io/fta/languages/oth.m3u</code></td></tr>
   </tbody>
 </table>
 
