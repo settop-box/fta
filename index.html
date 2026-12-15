@@ -1,1 +1,176 @@
-404: Not Found
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>XYZ FTV - M3U + EPG Player</title>
+<script src="https://cdn.jsdelivr.net/npm/hls.js@latest"></script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#000;color:#fff}
+header{text-align:center;padding:14px;background:#0a0a0a;border-bottom:2px solid #ffcc00}
+header h1 span{color:#ffcc00}
+header p{color:#00e5ff;font-size:13px}
+#top{max-width:1000px;margin:10px auto;padding:0 10px;display:flex;gap:8px;flex-wrap:wrap}
+#top input{flex:1;min-width:220px;padding:12px;border-radius:20px;border:none}
+#top button{padding:12px 18px;border-radius:20px;border:none;background:#ffcc00;font-weight:bold;cursor:pointer}
+video{width:100%;max-width:1000px;display:block;margin:10px auto;aspect-ratio:16/9;background:#000;border-radius:12px}
+#now{max-width:1000px;margin:auto;padding:0 10px}
+#now b{color:#ffcc00}
+#epg{color:#00e5ff;font-size:14px;margin-top:4px}
+.controls{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin:12px}
+.controls button,.controls select{padding:10px 14px;border-radius:20px;border:none;font-weight:bold;cursor:pointer}
+.controls button{background:#222;color:#fff}
+.controls button.active{background:#ffcc00;color:#000}
+.controls select{background:#fff}
+#search{width:95%;max-width:900px;display:block;margin:10px auto;padding:12px;border-radius:20px;border:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;max-width:1000px;margin:10px auto;padding:0 10px 30px}
+.card{background:#141414;border:1px solid #333;border-radius:12px;padding:10px;cursor:pointer;text-align:center}
+.card:hover{border-color:#ffcc00}
+.card img{width:100%;height:75px;object-fit:cover;border-radius:8px;background:#222}
+.card b{display:block;margin-top:6px;font-size:13px}
+.card small{color:#aaa;font-size:11px}
+</style>
+</head>
+<body>
+<header><h1>XYZ <span>FTV</span></h1><p>M3U + EPG | Auto Play | Auto Quality | All Categories | All Languages</p></header>
+
+<!-- M3U + EPG URL DALO -->
+<div id="top">
+<input id="m3uInput" placeholder="Paste M3U URL yahan... Ex: https://.../playlist.m3u">
+<button onclick="loadM3U(document.getElementById('m3uInput').value)">Load M3U ▶</button>
+<input id="epgInput" placeholder="Paste EPG XML URL yahan... Ex: https://.../epg.xml">
+<button onclick="loadEPG(document.getElementById('epgInput').value)">Load EPG 📺</button>
+</div>
+
+<video id="video" controls autoplay muted playsinline></video>
+<div id="now">▶ Now: <b id="nowName">Koi Channel Select Karo</b> | Quality: Auto
+<div id="epg">EPG: Load nahi hua - EPG URL dalo</div>
+</div>
+
+<div class="controls" id="catBtns"><button class="active" onclick="filterCat('All',this)">All</button></div>
+<div class="controls">
+<select id="lang" onchange="render()"><option value="All">All Languages</option></select>
+<select id="quality" onchange="setQuality(this.value)"><option value="-1">Quality: Auto</option><option value="0">Low</option><option value="1">Medium</option><option value="2">High / HD</option></select>
+</div>
+
+<input id="search" placeholder="🔍 Search Channel..." oninput="render()">
+<div class="grid" id="list"><p style="grid-column:1/-1;text-align:center;color:#888">M3U URL dalo ya neeche Default List chalegi</p></div>
+
+<script>
+const video=document.getElementById('video');
+let hls=null, channels=[], epgData={}, curCat='All';
+
+// ===== 1. APNA DEFAULT M3U + EPG YAHAN DAL DO =====
+const DEFAULT_M3U = "https://settop-box.github.io/fta/index.m3u"; // Ex: https://example.com/playlist.m3u
+const DEFAULT_EPG = "https://settop-box.github.io/fta/epg.xml.gz"; // Ex: https://example.com/epg.xml
+
+async function loadM3U(url){
+  if(!url || url.includes("PASTE")){ alert("Pehle M3U URL dalo Sir!"); return; }
+  try{
+    const res=await fetch(url); const text=await res.text();
+    channels=parseM3U(text); buildFilters(); render();
+    if(channels.length) play(channels[0]); // AUTO PLAY FIRST
+    alert(channels.length+" Channels Load Ho Gaye! 🔥");
+  }catch(e){ alert("M3U Load nahi hua, CORS issue ho sakta hai. Dusra URL try karo."); }
+}
+function parseM3U(text){
+  const lines=text.split("\n"); let list=[], cur=null;
+  lines.forEach(l=>{
+    l=l.trim();
+    if(l.startsWith("#EXTINF")){
+      const name=l.split(",").pop()||"Channel";
+      const logo=(l.match(/tvg-logo="([^"]*)"/)||[])[1]||"https://i.ibb.co/p6gqcMHd/IMG-20261215-WA8582.jpg";
+      const grp=(l.match(/group-title="([^"]*)"/)||[])[1]||"Live TV";
+      const tvgId=(l.match(/tvg-id="([^"]*)"/)||[])[1]||name;
+      cur={name, logo, cat:grp, lang:detectLang(name+" "+grp), tvgId};
+    } else if(l.startsWith("http") && cur){ cur.url=l; list.push(cur); cur=null; }
+  });
+  return list;
+}
+function detectLang(s){
+  s=s.toLowerCase();
+  if(s.includes("hindi")||s.includes("hind")) return "Hindi";
+  if(s.includes("tamil")) return "Tamil";
+  if(s.includes("telugu")) return "Telugu";
+  if(s.includes("bengali")||s.includes("bangla")) return "Bengali";
+  if(s.includes("marathi")) return "Marathi";
+  if(s.includes("gujarati")||s.includes("guj")) return "Gujarati";
+  if(s.includes("punjabi")) return "Punjabi";
+  if(s.includes("malayalam")) return "Malayalam";
+  if(s.includes("kannada")) return "Kannada";
+  if(s.includes("urdu")) return "Urdu";
+  return "English";
+}
+async function loadEPG(url){
+  if(!url || url.includes("PASTE")){ alert("Pehle EPG URL dalo Sir!"); return; }
+  try{
+    const res=await fetch(url); const text=await res.text();
+    const xml=new DOMParser().parseFromString(text,"text/xml");
+    xml.querySelectorAll("programme").forEach(p=>{
+      const ch=p.getAttribute("channel");
+      if(!epgData[ch]) epgData[ch]=[];
+      epgData[ch].push({start:p.getAttribute("start"), stop:p.getAttribute("stop"), title:p.querySelector("title")?.textContent||"Program"});
+    });
+    alert("EPG Load Ho Gaya! 📺 Ab channel pe click karo, neeche Program dikhega.");
+    updateEPG();
+  }catch(e){ alert("EPG Load nahi hua."); }
+}
+function updateEPG(){
+  const cur=document.getElementById('nowName').textContent;
+  const ch=channels.find(c=>c.name===cur);
+  if(!ch) return;
+  const list=epgData[ch.tvgId]||epgData[ch.name]||[];
+  if(!list.length){ document.getElementById('epg').innerText="EPG: Is channel ka EPG nahi mila"; return; }
+  const now=new Date();
+  const prog=list.find(p=>{
+    const s=parseEPGTime(p.start), e=parseEPGTime(p.stop);
+    return now>=s && now<=e;
+  }) || list[0];
+  const next=list[list.indexOf(prog)+1];
+  document.getElementById('epg').innerText=`📺 Now: ${prog?prog.title:"-"} ${next?" | Next: "+next.title:""}`;
+}
+function parseEPGTime(t){ // 20261215100000 +0530
+  if(!t) return new Date();
+  return new Date(t.slice(0,4)+"-"+t.slice(4,6)+"-"+t.slice(6,8)+"T"+t.slice(8,10)+":"+t.slice(10,12)+":00");
+}
+function play(ch){
+  document.getElementById('nowName').innerText=ch.name;
+  updateEPG();
+  if(hls){hls.destroy();hls=null;}
+  if(Hls.isSupported()){
+    hls=new Hls({autoStartLoad:true, capLevelToPlayerSize:true});
+    hls.loadSource(ch.url); hls.attachMedia(video);
+    hls.on(Hls.Events.MANIFEST_PARSED,()=>{ video.play().catch(()=>{}); video.muted=false; });
+    hls.config.autoLevelEnabled=true; // AUTO QUALITY
+  } else if(video.canPlayType('application/vnd.apple.mpegurl')){ video.src=ch.url; video.play().catch(()=>{}); }
+}
+function setQuality(v){ if(hls) hls.currentLevel=parseInt(v); } // -1 = Auto
+function buildFilters(){
+  const cats=[...new Set(channels.map(c=>c.cat))];
+  const langs=[...new Set(channels.map(c=>c.lang))];
+  const catBox=document.getElementById('catBtns');
+  catBox.innerHTML='<button class="active" onclick="filterCat(\'All\',this)">All</button>';
+  cats.forEach(c=>{ const b=document.createElement('button'); b.innerText=c; b.onclick=()=>filterCat(c,b); catBox.appendChild(b); });
+  const langSel=document.getElementById('lang');
+  langSel.innerHTML='<option value="All">All Languages</option>';
+  langs.forEach(l=>{ const o=document.createElement('option'); o.value=l; o.innerText=l; langSel.appendChild(o); });
+}
+function filterCat(c,btn){ curCat=c; document.querySelectorAll('#catBtns button').forEach(b=>b.classList.remove('active')); btn.classList.add('active'); render(); }
+function render(){
+  const lang=document.getElementById('lang').value;
+  const q=document.getElementById('search').value.toLowerCase();
+  const box=document.getElementById('list'); box.innerHTML='';
+  channels.filter(c=>(curCat==='All'||c.cat===curCat)&&(lang==='All'||c.lang===lang)&&c.name.toLowerCase().includes(q)).forEach(c=>{
+    const d=document.createElement('div'); d.className='card';
+    d.innerHTML=`<img src="${c.logo}" onerror="this.src='https://i.ibb.co/p6gqcMHd/IMG-20261215-WA8582.jpg'"><b>${c.name}</b><small>${c.cat} • ${c.lang} • Auto</small>`;
+    d.onclick=()=>play(c); box.appendChild(d);
+  });
+  if(!box.innerHTML) box.innerHTML='<p style="grid-column:1/-1;text-align:center;color:#888">Koi channel nahi mila</p>';
+}
+// Auto Load agar Default dala hai to
+if(!DEFAULT_M3U.includes("PASTE")) loadM3U(DEFAULT_M3U);
+if(!DEFAULT_EPG.includes("PASTE")) loadEPG(DEFAULT_EPG);
+</script>
+</body>
+</html>
