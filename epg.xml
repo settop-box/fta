@@ -8,6 +8,14 @@
     <display-name>Aaj Tak HD</display-name>
     <icon src="https://i.ibb.co/S76GBpfv/Aaj-Tak-HD.png" />
   </channel>
+  <channel id="goodnewstoday.in">
+    <display-name>Good News Today</display-name>
+    <icon src="https://i.ibb.co/KcpQ05xh/Good-News-Today.png" />
+  </channel>
+  <channel id="indiatoday.in">
+    <display-name>India Today</display-name>
+    <icon src="https://i.ibb.co/BHDMKL98/India-Today.png" />
+  </channel>
   <programme start="20261215000000 +0530" stop="20261215001000 +0530" channel="aajtak.in">
     <title>Non-Stop 100</title>
     <icon src="https://intvschedule.com/downloaded-images/aaj-tak/non-stop-100.webp" />
@@ -479,5 +487,253 @@
   <programme start="20261215233500 +0530" stop="20261215000000 +0530" channel="aajtak.in">
     <title>Mumbai Metro</title>
     <icon src="https://intvschedule.com/downloaded-images/aaj-tak/mumbai-metro.webp" />
+  </programme>
+  <programme start="20261215000000 +0530" stop="20261215010000 +0530" channel="goodnewstoday.in">
+    <title>Advt</title>
+    <icon src="https://intvschedule.com/downloaded-images/good-news/advt.webp" />
+  </programme>
+  <programme start="20261215010000 +0530" stop="20261215020000 +0530" channel="goodnewstoday.in">
+    <title>Good News Today</title>
+    <icon src="https://intvschedule.com/downloaded-images/good-news/good-news-today.webp" />
+  </programme>
+  <programme start="20261215020000 +0530" stop="20261215023000 +0530" channel="goodnewstoday.in">
+    <title>GNT Special</title>
+    <icon src="https://intvschedule.com/downloaded-images/good-news/gnt-special.webp" />
+  </programme>
+  <programme start="20261215023000 +0530" stop="20261215030000 +0530" channel="goodnewstoday.in">
+    <title>Fact Check</title>
+    <icon src="https://intvschedule.com/downloaded-images/good-news/fact-check.webp" />
+  </programme>
+  <programme start="20261215030000 +0530" stop="20261215033000 +0530" channel="goodnewstoday.in">
+    <title>Good News</title>
+    <icon src="https://intvschedule.com/downloaded-images/good-news/good-news.webp" />
+  </programme>
+  <programme start="20261215033000 +0530" stop="20261215040000 +0530" channel="goodnewstoday.in">
+    <title>GNT Special</title>
+    <icon src="https://intvschedule.com/downloaded-images/good-news/gnt-special.webp" />
+  </programme>
+  <programme start="20261215040000 +0530" stop="20261215043000 +0530" channel="goodnewstoday.in">
+    <title>GNT Express</title>
+    <icon src="https://intvschedule.com/downloaded-images/good-news/gnt-express.webp" />
+  </programme>
+  <programme start="20261215043000 +0530" stop="20261215050000 +0530" channel="goodnewstoday.in">
+    <title>Fact Check</title>
+    <icon src="https://intvschedule.com/downloaded-images/good-news/fact-check.webp" />
+  </programme>
+  <programme start="20261215050000 +0530" stop="20261215060000 +0530" channel="goodnewstoday.in">
+    <title>GNT Special</title>
+    <icon src="https://intvschedule.com/downloaded-images/good-news/gnt-special.webp" />
+  </programme>
+  <programme start="20261215060000 +0530" stop="20261215063000 +0530" channel="goodnewstoday.in">
+    <title>GNT Special</title>
+    <icon src="https://intvschedule.com/downloaded-images/good-news/gnt-special.webp" />
+  </programme>
+  <programme start="20261215063000 +0530" stop="20261215070000 +0530" channel="goodnewstoday.in">
+    <title>GNT Express</title>
+    <icon src="https://intvschedule.com/downloaded-images/good-news/gnt-express.webp" />
+  </programme>
+  <programme start="20261215070000 +0530" stop="20261215072500 +0530" channel="goodnewstoday.in">
+    <title>Achchi Baat Dhirendra Shastri Ke Saath</title>
+    <icon src="https://intvschedule.com/downloaded-images/good-news/achchi-baat-dhirendra-shastri-ke-saath.webp" />
+  </programme>
+  <programme start="20261215072500 +0530" stop="20261215075000 +0530" channel="goodnewstoday.in">
+    <title>GNT Express</title>
+    <icon src="https://intvschedule.com/downloaded-images/good-news/gnt-express.webp" />
+  </programme>
+  <programme start="20261215075000 +0530" stop="20261215080400 +0530" channel="goodnewstoday.in">
+    <title>Good News</title>
+    <icon src="https://intvschedule.com/downloaded-images/good-news/good-news.webp" />
+  </programme>
+  <programme start="20261215080400 +0530" stop="20261215090400 +0530" channel="goodnewstoday.in">
+    <title>Good Luck Today</title>
+    <icon src="https://intvschedule.com/downloaded-images/good-news/good-luck-today.webp" />
+  </programme>
+  <programme start="20261215090400 +0530" stop="20261215100400 +0530" channel="goodnewstoday.in">
+    <title>Shubh Samachar</title>
+    <icon src="https://intvschedule.com/downloaded-images/good-news/shubh-samachar.webp" />
+  </programme>
+  <programme start="20261215100400 +0530" stop="20261215103000 +0530" channel="goodnewstoday.in">
+    <title>Kismat Connection</title>
+    <icon src="https://intvschedule.com/downloaded-images/good-news/kismat-connection.webp" />
+  </programme>
+  <programme start="20261215103000 +0530" stop="20261215104500 +0530" channel="goodnewstoday.in">
+    <title>Achchi Baat Dhirendra Shastri Ke Saath</title>
+    <icon src="https://intvschedule.com/downloaded-images/good-news/achchi-baat-dhirendra-shastri-ke-saath.webp" />
+  </programme>
+  <programme start="20261215104500 +0530" stop="20261215110400 +0530" channel="goodnewstoday.in">
+    <title>Advt</title>
+    <icon src="https://intvschedule.com/downloaded-images/good-news/advt.webp" />
+  </programme>
+  <programme start="20261215110400 +0530" stop="20261215111500 +0530" channel="goodnewstoday.in">
+    <title>GNT Express</title>
+    <icon src="https://intvschedule.com/downloaded-images/good-news/gnt-express.webp" />
+  </programme>
+  <programme start="20261215111500 +0530" stop="20261215113400 +0530" channel="goodnewstoday.in">
+    <title>Advt</title>
+    <icon src="https://intvschedule.com/downloaded-images/good-news/advt.webp" />
+  </programme>
+  <programme start="20261215113400 +0530" stop="20261215120400 +0530" channel="goodnewstoday.in">
+    <title>GNT Special</title>
+    <icon src="https://intvschedule.com/downloaded-images/good-news/gnt-special.webp" />
+  </programme>
+  <programme start="20261215120400 +0530" stop="20261215130400 +0530" channel="goodnewstoday.in">
+    <title>Lunch Time</title>
+    <icon src="https://intvschedule.com/downloaded-images/good-news/lunch-time.webp" />
+  </programme>
+  <programme start="20261215130400 +0530" stop="20261215132800 +0530" channel="goodnewstoday.in">
+    <title>GNT Express</title>
+    <icon src="https://intvschedule.com/downloaded-images/good-news/gnt-express.webp" />
+  </programme>
+  <programme start="20261215132800 +0530" stop="20261215150400 +0530" channel="goodnewstoday.in">
+    <title>Saas Bahu Aur Betiyan</title>
+    <icon src="https://intvschedule.com/downloaded-images/good-news/saas-bahu-aur-betiyan.webp" />
+  </programme>
+  <programme start="20261215150400 +0530" stop="20261215151500 +0530" channel="goodnewstoday.in">
+    <title>GNT Express</title>
+    <icon src="https://intvschedule.com/downloaded-images/good-news/gnt-express.webp" />
+  </programme>
+  <programme start="20261215151500 +0530" stop="20261215153400 +0530" channel="goodnewstoday.in">
+    <title>Advt</title>
+    <icon src="https://intvschedule.com/downloaded-images/good-news/advt.webp" />
+  </programme>
+  <programme start="20261215153400 +0530" stop="20261215160400 +0530" channel="goodnewstoday.in">
+    <title>Prarthna Sweekar Ho</title>
+    <icon src="https://intvschedule.com/downloaded-images/good-news/prarthna-sweekar-ho.webp" />
+  </programme>
+  <programme start="20261215160400 +0530" stop="20261215170400 +0530" channel="goodnewstoday.in">
+    <title>Ye Hui Na Baat</title>
+    <icon src="https://intvschedule.com/downloaded-images/good-news/ye-hui-na-baat.webp" />
+  </programme>
+  <programme start="20261215170400 +0530" stop="20261215180400 +0530" channel="goodnewstoday.in">
+    <title>Chai Par Charcha</title>
+    <icon src="https://intvschedule.com/downloaded-images/good-news/chai-par-charcha.webp" />
+  </programme>
+  <programme start="20261215180400 +0530" stop="20261215183400 +0530" channel="goodnewstoday.in">
+    <title>GNT Special</title>
+    <icon src="https://intvschedule.com/downloaded-images/good-news/gnt-special.webp" />
+  </programme>
+  <programme start="20261215183400 +0530" stop="20261215190400 +0530" channel="goodnewstoday.in">
+    <title>GNT Express</title>
+    <icon src="https://intvschedule.com/downloaded-images/good-news/gnt-express.webp" />
+  </programme>
+  <programme start="20261215190400 +0530" stop="20261215193400 +0530" channel="goodnewstoday.in">
+    <title>7 Baje 7 Good News</title>
+    <icon src="https://intvschedule.com/downloaded-images/good-news/7-baje-7-good-news.webp" />
+  </programme>
+  <programme start="20261215193400 +0530" stop="20261215200400 +0530" channel="goodnewstoday.in">
+    <title>Fact Check</title>
+    <icon src="https://intvschedule.com/downloaded-images/good-news/fact-check.webp" />
+  </programme>
+  <programme start="20261215200400 +0530" stop="20261215203000 +0530" channel="goodnewstoday.in">
+    <title>Achchi Khabar Sachchi Khabar</title>
+    <icon src="https://intvschedule.com/downloaded-images/good-news/achchi-khabar-sachchi-khabar.webp" />
+  </programme>
+  <programme start="20261215203000 +0530" stop="20261215210000 +0530" channel="goodnewstoday.in">
+    <title>Good Luck Special</title>
+    <icon src="https://intvschedule.com/downloaded-images/good-news/good-luck-special.webp" />
+  </programme>
+  <programme start="20261215210000 +0530" stop="20261215220400 +0530" channel="goodnewstoday.in">
+    <title>News Path</title>
+    <icon src="https://intvschedule.com/downloaded-images/good-news/news-path.webp" />
+  </programme>
+  <programme start="20261215220400 +0530" stop="20261215223400 +0530" channel="goodnewstoday.in">
+    <title>GNT Special</title>
+    <icon src="https://intvschedule.com/downloaded-images/good-news/gnt-special.webp" />
+  </programme>
+  <programme start="20261215223400 +0530" stop="20261215230000 +0530" channel="goodnewstoday.in">
+    <title>GNT Express</title>
+    <icon src="https://intvschedule.com/downloaded-images/good-news/gnt-express.webp" />
+  </programme>
+  <programme start="20261215230000 +0530" stop="20261215234000 +0530" channel="goodnewstoday.in">
+    <title>Good Luck Today</title>
+    <icon src="https://intvschedule.com/downloaded-images/good-news/good-luck-today.webp" />
+  </programme>
+  <programme start="20261215234000 +0530" stop="20261215000000 +0530" channel="goodnewstoday.in">
+    <title>Advt</title>
+    <icon src="https://intvschedule.com/downloaded-images/good-news/advt.webp" />
+  </programme>
+  <programme start="20261215000000 +0530" stop="20261215030000 +0530" channel="indiatoday.in">
+    <title>News</title>
+    <icon src="https://intvschedule.com/downloaded-images/india-today/news.webp" />
+  </programme>
+  <programme start="20261215030000 +0530" stop="20261215070000 +0530" channel="indiatoday.in">
+    <title>News</title>
+    <icon src="https://intvschedule.com/downloaded-images/india-today/news.webp" />
+  </programme>
+  <programme start="20261215070000 +0530" stop="20261215090000 +0530" channel="indiatoday.in">
+    <title>First Up</title>
+    <icon src="https://intvschedule.com/downloaded-images/india-today/first-up.webp" />
+  </programme>
+  <programme start="20261215090000 +0530" stop="20261215093000 +0530" channel="indiatoday.in">
+    <title>Business Today</title>
+    <icon src="https://intvschedule.com/downloaded-images/india-today/business-today.webp" />
+  </programme>
+  <programme start="20261215093000 +0530" stop="20261215100000 +0530" channel="indiatoday.in">
+    <title>Burning Question</title>
+    <icon src="https://intvschedule.com/downloaded-images/india-today/burning-question.webp" />
+  </programme>
+  <programme start="20261215100000 +0530" stop="20261215110000 +0530" channel="indiatoday.in">
+    <title>India's Agenda</title>
+    <icon src="https://intvschedule.com/downloaded-images/india-today/india-s-agenda.webp" />
+  </programme>
+  <programme start="20261215110000 +0530" stop="20261215120000 +0530" channel="indiatoday.in">
+    <title>To Be Announced</title>
+    <icon src="https://intvschedule.com/downloaded-images/india-today/to-be-announced.webp" />
+  </programme>
+  <programme start="20261215120000 +0530" stop="20261215133000 +0530" channel="indiatoday.in">
+    <title>Lunch Break</title>
+    <icon src="https://intvschedule.com/downloaded-images/india-today/lunch-break.webp" />
+  </programme>
+  <programme start="20261215133000 +0530" stop="20261215140000 +0530" channel="indiatoday.in">
+    <title>So South</title>
+    <icon src="https://intvschedule.com/downloaded-images/india-today/so-south.webp" />
+  </programme>
+  <programme start="20261215140000 +0530" stop="20261215143000 +0530" channel="indiatoday.in">
+    <title>News</title>
+    <icon src="https://intvschedule.com/downloaded-images/india-today/news.webp" />
+  </programme>
+  <programme start="20261215143000 +0530" stop="20261215150000 +0530" channel="indiatoday.in">
+    <title>In Da Club</title>
+    <icon src="https://intvschedule.com/downloaded-images/india-today/in-da-club.webp" />
+  </programme>
+  <programme start="20261215150000 +0530" stop="20261215160000 +0530" channel="indiatoday.in">
+    <title>Business Today</title>
+    <icon src="https://intvschedule.com/downloaded-images/india-today/business-today.webp" />
+  </programme>
+  <programme start="20261215160000 +0530" stop="20261215170000 +0530" channel="indiatoday.in">
+    <title>NewsBreak / Crime Scene</title>
+    <icon src="https://intvschedule.com/downloaded-images/india-today/newsbreak-crime-scene.webp" />
+  </programme>
+  <programme start="20261215170000 +0530" stop="20261215180000 +0530" channel="indiatoday.in">
+    <title>5 Live</title>
+    <icon src="https://intvschedule.com/downloaded-images/india-today/5-live.webp" />
+  </programme>
+  <programme start="20261215180000 +0530" stop="20261215190000 +0530" channel="indiatoday.in">
+    <title>Super Six</title>
+    <icon src="https://intvschedule.com/downloaded-images/india-today/super-six.webp" />
+  </programme>
+  <programme start="20261215190000 +0530" stop="20261215200000 +0530" channel="indiatoday.in">
+    <title>To the Point</title>
+    <icon src="https://intvschedule.com/downloaded-images/india-today/to-the-point.webp" />
+  </programme>
+  <programme start="20261215200000 +0530" stop="20261215210000 +0530" channel="indiatoday.in">
+    <title>India First</title>
+    <icon src="https://intvschedule.com/downloaded-images/india-today/india-first.webp" />
+  </programme>
+  <programme start="20261215210000 +0530" stop="20261215220000 +0530" channel="indiatoday.in">
+    <title>News Today</title>
+    <icon src="https://intvschedule.com/downloaded-images/india-today/news-today.webp" />
+  </programme>
+  <programme start="20261215220000 +0530" stop="20261215230000 +0530" channel="indiatoday.in">
+    <title>Newstrack</title>
+    <icon src="https://intvschedule.com/downloaded-images/india-today/newstrack.webp" />
+  </programme>
+  <programme start="20261215230000 +0530" stop="20261215233000 +0530" channel="indiatoday.in">
+    <title>11 Live</title>
+    <icon src="https://intvschedule.com/downloaded-images/india-today/11-live.webp" />
+  </programme>
+  <programme start="20261215233000 +0530" stop="20261215000000 +0530" channel="indiatoday.in">
+    <title>In Da Club</title>
+    <icon src="https://intvschedule.com/downloaded-images/india-today/in-da-club.webp" />
   </programme>
 </tv>
