@@ -37,6 +37,74 @@ Same thing, but split up into separate files:
 </details>
 
 
+### Grouped by language
+
+Playlists in which channels are grouped by the language in which they are broadcast.
+
+<details>
+<summary>Expand</summary>
+<br>
+
+```
+https://settop-box.github.io/fta/index.language.m3u
+```
+
+Same thing, but split up into separate files:
+
+<!-- prettier-ignore -->
+<table>
+  <thead>
+    <tr><th align="left">Language</th><th align="left">Channels</th><th align="left">Playlist</th></tr>
+  </thead>
+  <tbody>
+    <tr><td align="left">Assamese</td><td align="right">0</td><td align="left" nowrap><code>https://settop-box.github.io/fta/languages/asm.m3u</code></td></tr>
+    <tr><td align="left">Bengali</td><td align="right">0</td><td align="left" nowrap><code>https://settop-box.github.io/fta/languages/ben.m3u</code></td></tr>
+    <tr><td align="left">Bhojpuri</td><td align="right">0</td><td align="left" nowrap><code>https://settop-box.github.io/fta/languages/bho.m3u</code></td></tr>
+    <tr><td align="left">English</td><td align="right">1</td><td align="left" nowrap><code>https://settop-box.github.io/fta/languages/eng.m3u</code></td></tr>
+    <tr><td align="left">Gujarati</td><td align="right">0</td><td align="left" nowrap><code>https://settop-box.github.io/fta/languages/guj.m3u</code></td></tr>
+    <tr><td align="left">Haryanvi</td><td align="right">0</td><td align="left" nowrap><code>https://settop-box.github.io/fta/languages/har.m3u</code></td></tr>
+    <tr><td align="left">Hindi</td><td align="right">3</td><td align="left" nowrap><code>https://settop-box.github.io/fta/languages/hin.m3u</code></td></tr>
+    <tr><td align="left">Kannada</td><td align="right">0</td><td align="left" nowrap><code>https://settop-box.github.io/fta/languages/kan.m3u</code></td></tr>
+    <tr><td align="left">Malayalam</td><td align="right">0</td><td align="left" nowrap><code>https://settop-box.github.io/fta/languages/mal.m3u</code></td></tr>
+    <tr><td align="left">Marathi</td><td align="right">0</td><td align="left" nowrap><code>https://settop-box.github.io/fta/languages/mar.m3u</code></td></tr>
+    <tr><td align="left">Nepali</td><td align="right">0</td><td align="left" nowrap><code>https://settop-box.github.io/fta/languages/nep.m3u</code></td></tr>
+    <tr><td align="left">Odia</td><td align="right">0</td><td align="left" nowrap><code>https://settop-box.github.io/fta/languages/odi.m3u</code></td></tr>
+    <tr><td align="left">Panjabi</td><td align="right">0</td><td align="left" nowrap><code>https://settop-box.github.io/fta/languages/pan.m3u</code></td></tr>
+    <tr><td align="left">Rajasthani</td><td align="right">0</td><td align="left" nowrap><code>https://settop-box.github.io/fta/languages/raj.m3u</code></td></tr>
+    <tr><td align="left">Tamil</td><td align="right">0</td><td align="left" nowrap><code>https://settop-box.github.io/fta/languages/tam.m3u</code></td></tr>
+    <tr><td align="left">Telugu</td><td align="right">0</td><td align="left" nowrap><code>https://settop-box.github.io/fta/languages/tel.m3u</code></td></tr>
+    <tr><td align="left">Urdu</td><td align="right">0</td><td align="left" nowrap><code>https://settop-box.github.io/fta/languages/urd.m3u</code></td></tr>
+    <tr><td align="left">Others</td><td align="right">0</td><td align="left" nowrap><code>https://settop-box.github.io/fta/languages/oth.m3u</code></td></tr>
+  </tbody>
+</table>
+
+</details>
+
+### Grouped by broadcast area
+
+Playlists in which channels are grouped by broadcast area.
+
+<details>
+<summary>Expand</summary>
+
+#### Countries
+
+```
+https://settop-box.github.io/fta/index.country.m3u
+```
+
+Same thing, but split up into separate files:
+
+<!-- prettier-ignore -->
+- 🇩🇪 Germany <code>https://settop-box.github.io/fta/countries/de.m3u</code>
+- 🇭🇰 Hong Kong <code>https://settop-box.github.io/fta/countries/hk.m3u</code>
+- 🇮🇳 India <code>https://settop-box.github.io/fta/countries/in.m3u</code>
+- 🇸🇬 Singapore <code>https://settop-box.github.io/fta/countries/sg.m3u</code>
+- 🇬🇧 United Kingdom <code>https://settop-box.github.io/fta/countries/uk.m3u</code>
+    - Wales <code>https://settop-box.github.io/fta/subdivisions/gb-wls.m3u</code>
+- 🇺🇸 United States <code>https://settop-box.github.io/fta/countries/us.m3u</code> 
+
+
 
 
 ### Indian Languages - Sirf Indian Bhasha
