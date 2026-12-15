@@ -1,3 +1,3 @@
-#EXTM3U
+#EXTM3U x-tvg-url="https://settop-box.github.io/fta/epg.xml.gz"
 #EXTINF:-1 tvg-id="IndiaToday.in" tvg-name="India Today" tvg-logo="https://i.ibb.co/BHDMKL98/India-Today.png" tvg-country="IN" tvg-language="English" group-title="News",India Today
 https://indiatodaylive.akamaized.net/hls/live/2014320/indiatoday/indiatodaylive/playlist.m3u8

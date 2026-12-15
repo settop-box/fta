@@ -1,4 +1,4 @@
-#EXTM3U
+#EXTM3U x-tvg-url="https://settop-box.github.io/fta/epg.xml.gz"
 #EXTINF:-1 tvg-id="AajTakHD.in" tvg-name="Aaj Tak HD" tvg-logo="https://i.ibb.co/S76GBpfv/Aaj-Tak-HD.png" tvg-country="IN" tvg-language="Hindi" group-title="IN",Aaj Tak HD
 https://feeds.intoday.in/aajtak/api/aajtakhd/master.m3u8
 #EXTINF:-1 tvg-id="AajTak.in" tvg-name="Aaj Tak" tvg-logo="https://i.ibb.co/1t35k56t/Aaj-Tak.png" tvg-country="IN" tvg-language="Hindi" group-title="IN",Aaj Tak
