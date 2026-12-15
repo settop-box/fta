@@ -11,16 +11,15 @@ CHANNELS = [
     {
         "id": "aajtak.in",
         "name": "Aaj Tak",
-        "logo": "https://ibb.co",
+        "logo": "https://i.ibb.co/1t35k56t/Aaj-Tak.png",
         "url": "https://intvschedule.com/channel/aaj-tak/"
     },
-    # Naya channel add karne ke liye niche wale 6 lines copy karke paste karein aur '#' hata dein:
-    # {
-    #     "id": "zeenews.in",
-    #     "name": "Zee News",
-    #     "logo": "https://example.com",
-    #     "url": "https://intvschedule.com/channel/zee-news/"
-    # },
+    {
+        "id": "aajtak.in",
+        "name": "Aaj Tak HD",
+        "logo": "https://i.ibb.co/S76GBpfv/Aaj-Tak-HD.png",
+        "url": "https://intvschedule.com/channel/aaj-tak/"
+    },
 ]
 
 headers = {
