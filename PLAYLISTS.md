@@ -96,7 +96,8 @@ Same thing, but split up into separate files:
 <!-- prettier-ignore -->
 <table>
   <thead>
-    <tr><th align="left">Countries</th><th align="left">Flag</th><th align="left">Playlist</th></tr>
+    <tr><th align="left">No</th><align="left">Flags</th><th align="left">Countries</th><th align="left">Playlist</th></tr>
+align="left">Link Copy</th></tr>
   </thead>
   <tbody>
     <tr><td align="left">Germany</td><td align="right">🇩🇪</td><td align="left" nowrap><code>https://settop-box.github.io/fta/countries/de.m3u</code></td></tr>
