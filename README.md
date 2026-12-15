@@ -14,17 +14,6 @@
 
 ## 📡 1000+ Free Channels List
 
-| Category | Channels | Link |
-| --- | --- | --- |
-| 📰 News | 300+ Channels | [News List](channels/news.m3u) |
-| 🏏 Sports | 200+ Channels | [Sports List](channels/sports.m3u) |
-| 🎬 Movies | 250+ Channels | [Movies List](channels/movies.m3u) |
-| 🎵 Music | 150+ Channels | [Music List](channels/music.m3u) |
-| 👦 Kids | 100+ Channels | [Kids List](channels/kids.m3u) |
-
-**Total = 1000+ Free FTA Channels**
-
----
 
 ## ⚙️ Kaise Chalaye?
 
