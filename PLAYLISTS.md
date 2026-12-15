@@ -1,4 +1,4 @@
-## Playlists - SET TOP BOX FTA - Sirf Indian
+## Playlists - SET TOP BOX FTA 
 
 ### Grouped by category
 
