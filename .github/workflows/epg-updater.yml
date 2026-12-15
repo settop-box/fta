@@ -1,0 +1,36 @@
+name: Auto Update EPG
+
+on:
+  schedule:
+    # Roz subah 06:30 AM IST (01:00 UTC) par auto-run hoga
+    - cron: '0 1 * * *'
+  workflow_dispatch: # Isse Actions tab mein manual update button aayega
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run EPG updater
+        run: python update_epg.py
+
+      - name: Commit and push updated EPG
+        run: |
+          git config --local user.email "github-actions[bot]@https://github.com"
+          git config --local user.name "github-actions[bot]"
+          git add epg.xml
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Auto-update EPG" && git push)
