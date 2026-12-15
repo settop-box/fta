@@ -1,181 +1,243 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <tv>
-  <channel id="aajtak.in"><display-name>Aaj Tak</display-name></channel>
+  <channel id="aajtak.in">
+    <display-name>Aaj Tak</display-name>
+    <icon src="https://ibb.co" />
+  </channel>
   <programme start="20261215000000 +0530" stop="20261215001000 +0530" channel="aajtak.in">
     <title>Non-Stop 100</title>
+    <icon src="https://intvschedule.com/downloaded-images/aaj-tak/non-stop-100.webp" />
   </programme>
   <programme start="20261215001000 +0530" stop="20261215003000 +0530" channel="aajtak.in">
     <title>News</title>
+    <icon src="https://intvschedule.com/downloaded-images/aaj-tak/news.webp" />
   </programme>
   <programme start="20261215003000 +0530" stop="20261215010000 +0530" channel="aajtak.in">
     <title>News</title>
+    <icon src="https://intvschedule.com/downloaded-images/aaj-tak/news.webp" />
   </programme>
   <programme start="20261215010000 +0530" stop="20261215013000 +0530" channel="aajtak.in">
     <title>News</title>
+    <icon src="https://intvschedule.com/downloaded-images/aaj-tak/news.webp" />
   </programme>
   <programme start="20261215013000 +0530" stop="20261215020000 +0530" channel="aajtak.in">
     <title>News</title>
+    <icon src="https://intvschedule.com/downloaded-images/aaj-tak/news.webp" />
   </programme>
   <programme start="20261215020000 +0530" stop="20261215023000 +0530" channel="aajtak.in">
     <title>News</title>
+    <icon src="https://intvschedule.com/downloaded-images/aaj-tak/news.webp" />
   </programme>
   <programme start="20261215023000 +0530" stop="20261215030000 +0530" channel="aajtak.in">
     <title>News</title>
+    <icon src="https://intvschedule.com/downloaded-images/aaj-tak/news.webp" />
   </programme>
   <programme start="20261215030000 +0530" stop="20261215033000 +0530" channel="aajtak.in">
     <title>News</title>
+    <icon src="https://intvschedule.com/downloaded-images/aaj-tak/news.webp" />
   </programme>
   <programme start="20261215033000 +0530" stop="20261215040000 +0530" channel="aajtak.in">
     <title>News</title>
+    <icon src="https://intvschedule.com/downloaded-images/aaj-tak/news.webp" />
   </programme>
   <programme start="20261215040000 +0530" stop="20261215043000 +0530" channel="aajtak.in">
     <title>News</title>
+    <icon src="https://intvschedule.com/downloaded-images/aaj-tak/news.webp" />
   </programme>
   <programme start="20261215043000 +0530" stop="20261215050000 +0530" channel="aajtak.in">
     <title>News</title>
+    <icon src="https://intvschedule.com/downloaded-images/aaj-tak/news.webp" />
   </programme>
   <programme start="20261215050000 +0530" stop="20261215053000 +0530" channel="aajtak.in">
     <title>ADVT</title>
+    <icon src="https://intvschedule.com/downloaded-images/aaj-tak/advt.webp" />
   </programme>
   <programme start="20261215053000 +0530" stop="20261215055000 +0530" channel="aajtak.in">
     <title>ADVT</title>
+    <icon src="https://intvschedule.com/downloaded-images/aaj-tak/advt.webp" />
   </programme>
   <programme start="20261215055000 +0530" stop="20261215063000 +0530" channel="aajtak.in">
     <title>ADVT</title>
+    <icon src="https://intvschedule.com/downloaded-images/aaj-tak/advt.webp" />
   </programme>
   <programme start="20261215063000 +0530" stop="20261215063500 +0530" channel="aajtak.in">
     <title>5 Min 25 Khabar</title>
+    <icon src="https://intvschedule.com/downloaded-images/aaj-tak/5-min-25-khabar.webp" />
   </programme>
   <programme start="20261215063500 +0530" stop="20261215070000 +0530" channel="aajtak.in">
     <title>News</title>
+    <icon src="https://intvschedule.com/downloaded-images/aaj-tak/news.webp" />
   </programme>
   <programme start="20261215070000 +0530" stop="20261215070500 +0530" channel="aajtak.in">
     <title>Top News</title>
+    <icon src="https://intvschedule.com/downloaded-images/aaj-tak/top-news.webp" />
   </programme>
   <programme start="20261215070500 +0530" stop="20261215073000 +0530" channel="aajtak.in">
     <title>Bhagya Shailendra Pandey Ke Saath</title>
+    <icon src="https://intvschedule.com/downloaded-images/aaj-tak/bhagya-shailendra-pandey-ke-saath.webp" />
   </programme>
   <programme start="20261215073000 +0530" stop="20261215080000 +0530" channel="aajtak.in">
     <title>Non-Stop 100</title>
+    <icon src="https://intvschedule.com/downloaded-images/aaj-tak/non-stop-100.webp" />
   </programme>
   <programme start="20261215080000 +0530" stop="20261215083000 +0530" channel="aajtak.in">
     <title>Super 8</title>
+    <icon src="https://intvschedule.com/downloaded-images/aaj-tak/super-8.webp" />
   </programme>
   <programme start="20261215083000 +0530" stop="20261215085000 +0530" channel="aajtak.in">
     <title>Non-Stop 100</title>
+    <icon src="https://intvschedule.com/downloaded-images/aaj-tak/non-stop-100.webp" />
   </programme>
   <programme start="20261215085000 +0530" stop="20261215090500 +0530" channel="aajtak.in">
     <title>Bhagya Chakra</title>
+    <icon src="https://intvschedule.com/downloaded-images/aaj-tak/bhagya-chakra.webp" />
   </programme>
   <programme start="20261215090500 +0530" stop="20261215092500 +0530" channel="aajtak.in">
     <title>9 Baj Gaye</title>
+    <icon src="https://intvschedule.com/downloaded-images/aaj-tak/9-baj-gaye.webp" />
   </programme>
   <programme start="20261215092500 +0530" stop="20261215094000 +0530" channel="aajtak.in">
     <title>100 Shahar 100 Khabar</title>
+    <icon src="https://intvschedule.com/downloaded-images/aaj-tak/100-shahar-100-khabar.webp" />
   </programme>
   <programme start="20261215094000 +0530" stop="20261215100000 +0530" channel="aajtak.in">
     <title>9 Baj Gaye</title>
+    <icon src="https://intvschedule.com/downloaded-images/aaj-tak/9-baj-gaye.webp" />
   </programme>
   <programme start="20261215100000 +0530" stop="20261215101000 +0530" channel="aajtak.in">
     <title>Aaj Subah</title>
+    <icon src="https://intvschedule.com/downloaded-images/aaj-tak/aaj-subah.webp" />
   </programme>
   <programme start="20261215101000 +0530" stop="20261215103000 +0530" channel="aajtak.in">
     <title>Aaj Subah</title>
+    <icon src="https://intvschedule.com/downloaded-images/aaj-tak/aaj-subah.webp" />
   </programme>
   <programme start="20261215103000 +0530" stop="20261215105500 +0530" channel="aajtak.in">
     <title>News</title>
+    <icon src="https://intvschedule.com/downloaded-images/aaj-tak/news.webp" />
   </programme>
   <programme start="20261215105500 +0530" stop="20261215111000 +0530" channel="aajtak.in">
     <title>Shatak Aajtak</title>
+    <icon src="https://intvschedule.com/downloaded-images/aaj-tak/shatak-aajtak.webp" />
   </programme>
   <programme start="20261215111000 +0530" stop="20261215113000 +0530" channel="aajtak.in">
     <title>Ek Aur Ek Gyarah</title>
+    <icon src="https://intvschedule.com/downloaded-images/aaj-tak/ek-aur-ek-gyarah.webp" />
   </programme>
   <programme start="20261215113000 +0530" stop="20261215113500 +0530" channel="aajtak.in">
     <title>Top 25</title>
+    <icon src="https://intvschedule.com/downloaded-images/aaj-tak/top-25.webp" />
   </programme>
   <programme start="20261215113500 +0530" stop="20261215120000 +0530" channel="aajtak.in">
     <title>Ek Aur Ek Gyarah</title>
+    <icon src="https://intvschedule.com/downloaded-images/aaj-tak/ek-aur-ek-gyarah.webp" />
   </programme>
   <programme start="20261215120000 +0530" stop="20261215121000 +0530" channel="aajtak.in">
     <title>12 Baje 12 Reporter</title>
+    <icon src="https://intvschedule.com/downloaded-images/aaj-tak/12-baje-12-reporter.webp" />
   </programme>
   <programme start="20261215121000 +0530" stop="20261215123000 +0530" channel="aajtak.in">
     <title>12 Baje 12 Reporter</title>
+    <icon src="https://intvschedule.com/downloaded-images/aaj-tak/12-baje-12-reporter.webp" />
   </programme>
   <programme start="20261215123000 +0530" stop="20261215130000 +0530" channel="aajtak.in">
     <title>Yogi ka Chunav Yagya</title>
+    <icon src="https://intvschedule.com/downloaded-images/aaj-tak/yogi-ka-chunav-yagya.webp" />
   </programme>
   <programme start="20261215130000 +0530" stop="20261215131000 +0530" channel="aajtak.in">
     <title>Non-Stop 100</title>
+    <icon src="https://intvschedule.com/downloaded-images/aaj-tak/non-stop-100.webp" />
   </programme>
   <programme start="20261215131000 +0530" stop="20261215140000 +0530" channel="aajtak.in">
     <title>Lunch Break</title>
+    <icon src="https://intvschedule.com/downloaded-images/aaj-tak/lunch-break.webp" />
   </programme>
   <programme start="20261215140000 +0530" stop="20261215143000 +0530" channel="aajtak.in">
     <title>Newsroom</title>
+    <icon src="https://intvschedule.com/downloaded-images/aaj-tak/newsroom.webp" />
   </programme>
   <programme start="20261215143000 +0530" stop="20261215150000 +0530" channel="aajtak.in">
     <title>Newsroom</title>
+    <icon src="https://intvschedule.com/downloaded-images/aaj-tak/newsroom.webp" />
   </programme>
   <programme start="20261215150000 +0530" stop="20261215151500 +0530" channel="aajtak.in">
     <title>Mera Gaon Mera Desh</title>
+    <icon src="https://intvschedule.com/downloaded-images/aaj-tak/mera-gaon-mera-desh.webp" />
   </programme>
   <programme start="20261215151500 +0530" stop="20261215153000 +0530" channel="aajtak.in">
     <title>News</title>
+    <icon src="https://intvschedule.com/downloaded-images/aaj-tak/news.webp" />
   </programme>
   <programme start="20261215153000 +0530" stop="20261215160000 +0530" channel="aajtak.in">
     <title>Khabar Asardar</title>
+    <icon src="https://intvschedule.com/downloaded-images/aaj-tak/khabar-asardar.webp" />
   </programme>
   <programme start="20261215160000 +0530" stop="20261215163000 +0530" channel="aajtak.in">
     <title>Ranbhoomi</title>
+    <icon src="https://intvschedule.com/downloaded-images/aaj-tak/ranbhoomi.webp" />
   </programme>
   <programme start="20261215163000 +0530" stop="20261215170000 +0530" channel="aajtak.in">
     <title>Ranbhoomi</title>
+    <icon src="https://intvschedule.com/downloaded-images/aaj-tak/ranbhoomi.webp" />
   </programme>
   <programme start="20261215170000 +0530" stop="20261215173000 +0530" channel="aajtak.in">
     <title>Dangal</title>
+    <icon src="https://intvschedule.com/downloaded-images/aaj-tak/dangal.webp" />
   </programme>
   <programme start="20261215173000 +0530" stop="20261215180000 +0530" channel="aajtak.in">
     <title>Dangal</title>
+    <icon src="https://intvschedule.com/downloaded-images/aaj-tak/dangal.webp" />
   </programme>
   <programme start="20261215180000 +0530" stop="20261215190000 +0530" channel="aajtak.in">
     <title>Hallabol</title>
+    <icon src="https://intvschedule.com/downloaded-images/aaj-tak/hallabol.webp" />
   </programme>
   <programme start="20261215190000 +0530" stop="20261215193000 +0530" channel="aajtak.in">
     <title>Aajtak 7 Baje</title>
+    <icon src="https://intvschedule.com/downloaded-images/aaj-tak/aajtak-7-baje.webp" />
   </programme>
   <programme start="20261215193000 +0530" stop="20261215195500 +0530" channel="aajtak.in">
     <title>Vishesh</title>
+    <icon src="https://intvschedule.com/downloaded-images/aaj-tak/vishesh.webp" />
   </programme>
   <programme start="20261215195500 +0530" stop="20261215201000 +0530" channel="aajtak.in">
     <title>Khabardar</title>
+    <icon src="https://intvschedule.com/downloaded-images/aaj-tak/khabardar.webp" />
   </programme>
   <programme start="20261215201000 +0530" stop="20261215202500 +0530" channel="aajtak.in">
     <title>Khabardar</title>
+    <icon src="https://intvschedule.com/downloaded-images/aaj-tak/khabardar.webp" />
   </programme>
   <programme start="20261215202500 +0530" stop="20261215205500 +0530" channel="aajtak.in">
     <title>Khabardar</title>
+    <icon src="https://intvschedule.com/downloaded-images/aaj-tak/khabardar.webp" />
   </programme>
   <programme start="20261215205500 +0530" stop="20261215213000 +0530" channel="aajtak.in">
     <title>Black And White</title>
+    <icon src="https://intvschedule.com/downloaded-images/aaj-tak/black-and-white.webp" />
   </programme>
   <programme start="20261215213000 +0530" stop="20261215220000 +0530" channel="aajtak.in">
     <title>Black And White</title>
+    <icon src="https://intvschedule.com/downloaded-images/aaj-tak/black-and-white.webp" />
   </programme>
   <programme start="20261215220000 +0530" stop="20261215223000 +0530" channel="aajtak.in">
     <title>Dustak</title>
+    <icon src="https://intvschedule.com/downloaded-images/aaj-tak/dustak.webp" />
   </programme>
   <programme start="20261215223000 +0530" stop="20261215230000 +0530" channel="aajtak.in">
     <title>Dustak</title>
+    <icon src="https://intvschedule.com/downloaded-images/aaj-tak/dustak.webp" />
   </programme>
   <programme start="20261215230000 +0530" stop="20261215233000 +0530" channel="aajtak.in">
     <title>Vardaat</title>
+    <icon src="https://intvschedule.com/downloaded-images/aaj-tak/vardaat.webp" />
   </programme>
   <programme start="20261215233000 +0530" stop="20261215233500 +0530" channel="aajtak.in">
     <title>Mumbai Top 25</title>
+    <icon src="https://intvschedule.com/downloaded-images/aaj-tak/mumbai-top-25.webp" />
   </programme>
   <programme start="20261215233500 +0530" stop="20261215000000 +0530" channel="aajtak.in">
     <title>Mumbai Metro</title>
+    <icon src="https://intvschedule.com/downloaded-images/aaj-tak/mumbai-metro.webp" />
   </programme>
 </tv>
