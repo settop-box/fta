@@ -24,7 +24,7 @@ Same thing, but split up into separate files:
     <tr><td>Movies</td><td align="right">0</td><td nowrap><code>https://settop-box.github.io/fta/categories/auto.m3u</code></td></tr>
     <tr><td>Music</td><td align="right">0</td><td nowrap><code>https://settop-box.github.io/fta/categories/business.m3u</code></td></tr>
     <tr><td>Kids</td><td align="right">0</td><td nowrap><code>https://settop-box.github.io/fta/categories/classic.m3u</code></td></tr>
-    <tr><td>News</td><td align="right">4</td><td nowrap><code>https://iptv-org.github.io/iptv/categories/News.m3u</code></td></tr>
+    <tr><td>News</td><td align="right">4</td><td nowrap><code>https://setbox-box.github.io/fta/categories/News.m3u</code></td></tr>
     <tr><td>Sports</td><td align="right">0</td><td nowrap><code>https://settop-box.github.io/fta/categories/Sports.m3u</code></td></tr>
     <tr><td>Religious</td><td align="right">0</td><td nowrap><code>https://settop-box.github.io/fta/categories/religious.m3u</code></td></tr>
     <tr><td>Infotainment</td><td align="right">0</td><td nowrap><code>https://settop-box.github.io/fta/categories/infotainment.m3u</code></td></tr>
