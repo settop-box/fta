@@ -12,30 +12,27 @@
 
 ---
 
+## Playlists - SET TOP BOX FTA 
 
----
+📺 SET TOP BOX FTV Live TV - 1000+ Free Live Channels | News, Sports, Movies, Music | Only Free FTA Channels | No Subscription.
 
-## 🌍 Grouped by Countries
+```
+https://settop-box.github.io/fta/index.m3u
+```
 
-<!-- prettier-ignore -->
-<table>
-  <thead>
-    <tr><th align="left">No</th><th align="left">Code</th><th align="left">Flag</th><th align="left">Countries</th><th align="left">Playlist</th></tr>
-  </thead>
-  <tbody>
-    <tr><td align="left">1</td><td align="left"><button onclick="navigator.clipboard.writeText('https://settop-box.github.io/fta/countries/de.m3u')">DE</button></td><td align="left">🇩🇪</td><td align="left">Germany</td><td align="left" nowrap><code>https://settop-box.github.io/fta/countries/de.m3u</code></td></tr>
-    <tr><td align="left">2</td><td align="left"><button onclick="navigator.clipboard.writeText('https://settop-box.github.io/fta/countries/hk.m3u')">HK</button></td><td align="left">🇭🇰</td><td align="left">Hong Kong</td><td align="left" nowrap><code>https://settop-box.github.io/fta/countries/hk.m3u</code></td></tr>
-    <tr><td align="left">3</td><td align="left"><button onclick="navigator.clipboard.writeText('https://settop-box.github.io/fta/countries/in.m3u')">IN</button></td><td align="left">🇮🇳</td><td align="left">India</td><td align="left" nowrap><code>https://settop-box.github.io/fta/countries/in.m3u</code></td></tr>
-    <tr><td align="left">4</td><td align="left"><button onclick="navigator.clipboard.writeText('https://settop-box.github.io/fta/countries/my.m3u')">MY</button></td><td align="left">🇲🇾</td><td align="left">Malaysia</td><td align="left" nowrap><code>https://settop-box.github.io/fta/countries/my.m3u</code></td></tr>
-    <tr><td align="left">5</td><td align="left"><button onclick="navigator.clipboard.writeText('https://settop-box.github.io/fta/countries/sg.m3u')">SG</button></td><td align="left">🇸🇬</td><td align="left">Singapore</td><td align="left" nowrap><code>https://settop-box.github.io/fta/countries/sg.m3u</code></td></tr>
-    <tr><td align="left">6</td><td align="left"><button onclick="navigator.clipboard.writeText('https://settop-box.github.io/fta/countries/uk.m3u')">UK</button></td><td align="left">🇬🇧</td><td align="left">United Kingdom</td><td align="left" nowrap><code>https://settop-box.github.io/fta/countries/uk.m3u</code></td></tr>
-    <tr><td align="left">7</td><td align="left"><button onclick="navigator.clipboard.writeText('https://settop-box.github.io/fta/countries/us.m3u')">US</button></td><td align="left">🇺🇸</td><td align="left">United States</td><td align="left" nowrap><code>https://settop-box.github.io/fta/countries/us.m3u</code></td></tr>
-  </tbody>
-</table>
+### Grouped by category
 
----
+Playlists in which channels are grouped by category.
 
-## 📂 Grouped by Category
+<details>
+<summary>Expand</summary>
+<br>
+
+```
+https://settop-box.github.io/fta/index.category.m3u
+```
+
+Same thing, but split up into separate files:
 
 <!-- prettier-ignore -->
 <table>
@@ -43,10 +40,10 @@
     <tr><th align="left">No</th><th align="left">Channels</th><th align="left">Category</th><th align="left">Playlist</th></tr>
   </thead>
   <tbody>
-    <tr><td align="left">1</td><td align="right">0</td><td align="left">Entertainment</td><td align="left" nowrap><code>https://settop-box.github.io/fta/categories/animation.m3u</code></td></tr>
-    <tr><td align="left">2</td><td align="right">0</td><td align="left">Movies</td><td align="left" nowrap><code>https://settop-box.github.io/fta/categories/auto.m3u</code></td></tr>
-    <tr><td align="left">3</td><td align="right">0</td><td align="left">Music</td><td align="left" nowrap><code>https://settop-box.github.io/fta/categories/business.m3u</code></td></tr>
-    <tr><td align="left">4</td><td align="right">0</td><td align="left">Kids</td><td align="left" nowrap><code>https://settop-box.github.io/fta/categories/classic.m3u</code></td></tr>
+    <tr><td align="left">1</td><td align="right">0</td><td align="left">Entertainment</td><td align="left" nowrap><code>https://settop-box.github.io/fta/categories/entertainment.m3u</code></td></tr>
+    <tr><td align="left">2</td><td align="right">0</td><td align="left">Movies</td><td align="left" nowrap><code>https://settop-box.github.io/fta/categories/movies.m3u</code></td></tr>
+    <tr><td align="left">3</td><td align="right">0</td><td align="left">Music</td><td align="left" nowrap><code>https://settop-box.github.io/fta/categories/music.m3u</code></td></tr>
+    <tr><td align="left">4</td><td align="right">0</td><td align="left">Kids</td><td align="left" nowrap><code>https://settop-box.github.io/fta/categories/kids.m3u</code></td></tr>
     <tr><td align="left">5</td><td align="right">4</td><td align="left">News</td><td align="left" nowrap><code>https://settop-box.github.io/fta/categories/News.m3u</code></td></tr>
     <tr><td align="left">6</td><td align="right">0</td><td align="left">Sports</td><td align="left" nowrap><code>https://settop-box.github.io/fta/categories/Sports.m3u</code></td></tr>
     <tr><td align="left">7</td><td align="right">0</td><td align="left">Religious</td><td align="left" nowrap><code>https://settop-box.github.io/fta/categories/religious.m3u</code></td></tr>
@@ -57,9 +54,22 @@
   </tbody>
 </table>
 
----
+</details>
 
-## 🗣️ Grouped by Language
+
+### Grouped by language
+
+Playlists in which channels are grouped by the language in which they are broadcast.
+
+<details>
+<summary>Expand</summary>
+<br>
+
+```
+https://settop-box.github.io/fta/index.language.m3u
+```
+
+Same thing, but split up into separate files:
 
 <!-- prettier-ignore -->
 <table>
@@ -85,6 +95,37 @@
     <tr><td align="left">16</td><td align="right">0</td><td align="left">Telugu</td><td align="left" nowrap><code>https://settop-box.github.io/fta/languages/tel.m3u</code></td></tr>
     <tr><td align="left">17</td><td align="right">0</td><td align="left">Urdu</td><td align="left" nowrap><code>https://settop-box.github.io/fta/languages/urd.m3u</code></td></tr>
     <tr><td align="left">18</td><td align="right">0</td><td align="left">Others</td><td align="left" nowrap><code>https://settop-box.github.io/fta/languages/oth.m3u</code></td></tr>
+  </tbody>
+</table>
+
+</details>
+
+### Grouped by countries
+
+Playlists in which channels are grouped by broadcast area.
+
+<details>
+<summary>Expand</summary>
+
+```
+https://settop-box.github.io/fta/index.country.m3u
+```
+
+Same thing, but split up into separate files:
+
+<!-- prettier-ignore -->
+<table>
+  <thead>
+    <tr><th align="left">No</th><th align="left">Code</th><th align="left">Flag</th><th align="left">Countries</th><th align="left">Playlist</th></tr>
+  </thead>
+  <tbody>
+    <tr><td align="left">1</td><td align="left"><button onclick="navigator.clipboard.writeText('https://settop-box.github.io/fta/countries/de.m3u')">DE</button></td><td align="left">🇩🇪</td><td align="left">Germany</td><td align="left" nowrap><code>https://settop-box.github.io/fta/countries/de.m3u</code></td></tr>
+    <tr><td align="left">2</td><td align="left"><button onclick="navigator.clipboard.writeText('https://settop-box.github.io/fta/countries/hk.m3u')">HK</button></td><td align="left">🇭🇰</td><td align="left">Hong Kong</td><td align="left" nowrap><code>https://settop-box.github.io/fta/countries/hk.m3u</code></td></tr>
+    <tr><td align="left">3</td><td align="left"><button onclick="navigator.clipboard.writeText('https://settop-box.github.io/fta/countries/in.m3u')">IN</button></td><td align="left">🇮🇳</td><td align="left">India</td><td align="left" nowrap><code>https://settop-box.github.io/fta/countries/in.m3u</code></td></tr>
+    <tr><td align="left">4</td><td align="left"><button onclick="navigator.clipboard.writeText('https://settop-box.github.io/fta/countries/my.m3u')">MY</button></td><td align="left">🇲🇾</td><td align="left">Malaysia</td><td align="left" nowrap><code>https://settop-box.github.io/fta/countries/my.m3u</code></td></tr>
+    <tr><td align="left">5</td><td align="left"><button onclick="navigator.clipboard.writeText('https://settop-box.github.io/fta/countries/sg.m3u')">SG</button></td><td align="left">🇸🇬</td><td align="left">Singapore</td><td align="left" nowrap><code>https://settop-box.github.io/fta/countries/sg.m3u</code></td></tr>
+    <tr><td align="left">6</td><td align="left"><button onclick="navigator.clipboard.writeText('https://settop-box.github.io/fta/countries/uk.m3u')">UK</button></td><td align="left">🇬🇧</td><td align="left">United Kingdom</td><td align="left" nowrap><code>https://settop-box.github.io/fta/countries/uk.m3u</code></td></tr>
+    <tr><td align="left">7</td><td align="left"><button onclick="navigator.clipboard.writeText('https://settop-box.github.io/fta/countries/us.m3u')">US</button></td><td align="left">🇺🇸</td><td align="left">United States</td><td align="left" nowrap><code>https://settop-box.github.io/fta/countries/us.m3u</code></td></tr>
   </tbody>
 </table>
 
