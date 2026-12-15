@@ -2,56 +2,93 @@ import requests
 from bs4 import BeautifulSoup
 from datetime import datetime, timezone, timedelta
 import re
+import gzip
 
-url = "https://intvschedule.com/channel/aaj-tak/"
+# ==========================================
+# YAHAN NAYE CHANNELS ADD KAREIN
+# ==========================================
+CHANNELS = [
+    {
+        "id": "aajtak.in",
+        "name": "Aaj Tak",
+        "logo": "https://ibb.co",
+        "url": "https://intvschedule.com/channel/aaj-tak/"
+    },
+    # Naya channel add karne ke liye niche wale 6 lines copy karke paste karein aur '#' hata dein:
+    # {
+    #     "id": "zeenews.in",
+    #     "name": "Zee News",
+    #     "logo": "https://example.com",
+    #     "url": "https://intvschedule.com/channel/zee-news/"
+    # },
+]
+
 headers = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
 }
 
-res = requests.get(url, headers=headers)
-soup = BeautifulSoup(res.text, "html.parser")
-
-# IST Timezone (UTC +5:30)
 ist = timezone(timedelta(hours=5, minutes=30))
 today_str = datetime.now(ist).strftime("%Y%m%d")
 
-xml = [
-    '<?xml version="1.0" encoding="UTF-8"?>',
-    '<tv>',
-    '  <channel id="aajtak.in"><display-name>Aaj Tak</display-name></channel>'
-]
+xml = ['<?xml version="1.0" encoding="UTF-8"?>', '<tv>']
 
-# Saare text ko ek saath lekar time-ranges aur titles nikalna
-full_text = "\n".join([line.strip() for line in soup.get_text("\n").split("\n") if line.strip()])
+# 1. Sabhi Channels aur unke Logos XML mein add karna
+for ch in CHANNELS:
+    xml.append(f'  <channel id="{ch["id"]}">')
+    xml.append(f'    <display-name>{ch["name"]}</display-name>')
+    xml.append(f'    <icon src="{ch["logo"]}" />')
+    xml.append('  </channel>')
 
-# Pattern jo "12:00 AM - 12:10 AM" (chahe ek line mein ho ya 2 lines mein) aur agle title ko pakdega
-pattern = re.compile(r"(\d{2}:\d{2}\s*[AP]M)\s*-\s*(\d{2}:\d{2}\s*[AP]M)\s*\n+([^\n]+)")
-
-matches = pattern.findall(full_text)
-
-for start_raw, end_raw, title in matches:
+# 2. Har Channel ka Schedule aur Program Pics nikalna
+for ch in CHANNELS:
     try:
-        # Extra spaces hatakar time parse karna
-        s_clean = re.sub(r"\s+", " ", start_raw.strip())
-        e_clean = re.sub(r"\s+", " ", end_raw.strip())
+        res = requests.get(ch["url"], headers=headers, timeout=15)
+        soup = BeautifulSoup(res.text, "html.parser")
         
-        t_start = datetime.strptime(s_clean, "%I:%M %p").strftime("%H%M%S")
-        t_end = datetime.strptime(e_clean, "%I:%M %p").strftime("%H%M%S")
-        
-        # XML special characters (&, <, >) ko safe banana
-        safe_title = title.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
-        
-        xml.append(f'  <programme start="{today_str}{t_start} +0530" stop="{today_str}{t_end} +0530" channel="aajtak.in">')
-        xml.append(f'    <title>{safe_title}</title>')
-        xml.append('  </programme>')
+        # Page ke saare program images (downloaded-images) ka map banana
+        prog_pics = {}
+        for img in soup.find_all("img"):
+            alt = img.get("alt", "").strip()
+            src = img.get("src", "").strip()
+            if alt and "downloaded-images" in src:
+                prog_pics[alt] = src
+
+        full_text = "\n".join([line.strip() for line in soup.get_text("\n").split("\n") if line.strip()])
+        pattern = re.compile(r"(\d{2}:\d{2}\s*[AP]M)\s*-\s*(\d{2}:\d{2}\s*[AP]M)\s*\n+([^\n]+)")
+        matches = pattern.findall(full_text)
+
+        for start_raw, end_raw, title in matches:
+            try:
+                s_clean = re.sub(r"\s+", " ", start_raw.strip())
+                e_clean = re.sub(r"\s+", " ", end_raw.strip())
+                
+                t_start = datetime.strptime(s_clean, "%I:%M %p").strftime("%H%M%S")
+                t_end = datetime.strptime(e_clean, "%I:%M %p").strftime("%H%M%S")
+                
+                safe_title = title.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+                # Agar show ki pic mile toh woh lagayein, warna channel logo lagayein
+                pic_url = prog_pics.get(title.strip(), ch["logo"])
+                
+                xml.append(f'  <programme start="{today_str}{t_start} +0530" stop="{today_str}{t_end} +0530" channel="{ch["id"]}">')
+                xml.append(f'    <title>{safe_title}</title>')
+                xml.append(f'    <icon src="{pic_url}" />')
+                xml.append('  </programme>')
+            except Exception:
+                continue
+
+        print(f"Total {len(matches)} programs added for {ch['name']}")
     except Exception as e:
-        continue
+        print(f"Error fetching {ch['name']}: {e}")
 
 xml.append('</tv>')
+final_xml = "\n".join(xml)
 
+# 1. epg.xml save karna
 with open("epg.xml", "w", encoding="utf-8") as f:
-    f.write("\n".join(xml))
+    f.write(final_xml)
 
-print(f"Total {len(matches)} programs added to epg.xml")
+# 2. epg.xml.gz save karna (same data)
+with gzip.open("epg.xml.gz", "wb") as f_gz:
+    f_gz.write(final_xml.encode("utf-8"))
 
 
