@@ -1,4 +1,4 @@
-#EXTM3U x-tvg-url="https://settop-box.github.io/fta/epg.xml.gz"
+#EXTM3U x-tvg-url="https://settop-box.github.io/fta/epg.xml"
 #EXTINF:-1 tvg-id="IndiaToday.in" tvg-name="India Today" tvg-logo="https://i.ibb.co/BHDMKL98/India-Today.png" tvg-country="IN" tvg-language="English" group-title="English",India Today
 https://indiatodaylive.akamaized.net/hls/live/2014320/indiatoday/indiatodaylive/playlist.m3u8
 #EXTINF:-1 tvg-id="AajTakHD.in" tvg-name="Aaj Tak HD" tvg-logo="https://i.ibb.co/S76GBpfv/Aaj-Tak-HD.png" tvg-country="IN" tvg-language="Hindi" group-title="Hindi",Aaj Tak HD
