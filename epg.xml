@@ -1,5 +1,69 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <tv>
+  <channel id="RishteyCineplex.in">
+    <display-name>Rishtey Cineplex</display-name>
+    <icon src="https://b-cdn.net" />
+  </channel>
+  <channel id="SonyMax.in">
+    <display-name>Sony Max</display-name>
+    <icon src="https://imagekit.io" />
+  </channel>
+  <channel id="SonyMax2.in">
+    <display-name>Sony Max 2</display-name>
+    <icon src="https://imagekit.io" />
+  </channel>
+  <channel id="ZeeCinema.in">
+    <display-name>Zee Cinema</display-name>
+    <icon src="https://imagekit.io" />
+  </channel>
+  <channel id="ZeeBollywood.in">
+    <display-name>Zee Bollywood</display-name>
+    <icon src="https://imagekit.io" />
+  </channel>
+  <channel id="ZeeAnmolCinema.in">
+    <display-name>Zee Anmol Cinema</display-name>
+    <icon src="https://imagekit.io" />
+  </channel>
+  <channel id="StarGold.in">
+    <display-name>Star Gold</display-name>
+    <icon src="https://imagekit.io" />
+  </channel>
+  <channel id="StarGold2.in">
+    <display-name>Star Gold 2</display-name>
+    <icon src="https://imagekit.io" />
+  </channel>
+  <channel id="StarPlus.in">
+    <display-name>Star Plus</display-name>
+    <icon src="https://imagekit.io" />
+  </channel>
+  <channel id="ZeeTV.in">
+    <display-name>Zee TV</display-name>
+    <icon src="https://imagekit.io" />
+  </channel>
+  <channel id="Colors.in">
+    <display-name>Colors TV</display-name>
+    <icon src="https://imagekit.io" />
+  </channel>
+  <channel id="SonySAB.in">
+    <display-name>Sony SAB</display-name>
+    <icon src="https://imagekit.io" />
+  </channel>
+  <channel id="MTVHD.in">
+    <display-name>MTV HD</display-name>
+    <icon src="https://imagekit.io" />
+  </channel>
+  <channel id="CartoonNetwork.in">
+    <display-name>Cartoon Network</display-name>
+    <icon src="https://imagekit.io" />
+  </channel>
+  <channel id="Pogo.in">
+    <display-name>Pogo</display-name>
+    <icon src="https://imagekit.io" />
+  </channel>
+  <channel id="Hungama.in">
+    <display-name>Hungama</display-name>
+    <icon src="https://imagekit.io" />
+  </channel>
   <channel id="AndPictures.in">
     <display-name>And Pictures</display-name>
     <icon src="https://ik.imagekit.io/settopboxfta/And_Pictures.png" />
@@ -140,193 +204,237 @@
     <display-name>Jonack TV</display-name>
     <icon src="https://ik.imagekit.io/settopboxfta/Jonack.png" />
   </channel>
-  <programme start="20261217012400 +0530" stop="20261217033900 +0530" channel="AndPictures.in">
-    <title>Don 2 3D</title>
-    <icon src="https://intvschedule.com/downloaded-images/and-pictures/don-2-3d.webp" />
+  <programme start="20261217000000 +0530" stop="20261217005800 +0530" channel="RishteyCineplex.in">
+    <title>Jigar Kaleja</title>
+    <icon src="https://b-cdn.net" />
   </programme>
-  <programme start="20261217033900 +0530" stop="20261217035200 +0530" channel="AndPictures.in">
-    <title>Fillers</title>
-    <icon src="https://intvschedule.com/downloaded-images/and-pictures/fillers.webp" />
+  <programme start="20261217005800 +0530" stop="20261217032100 +0530" channel="RishteyCineplex.in">
+    <title>Lailaa O Lailaa</title>
+    <icon src="https://b-cdn.net" />
   </programme>
-  <programme start="20261217035200 +0530" stop="20261217055200 +0530" channel="AndPictures.in">
-    <title>F.A.L.T.U</title>
-    <icon src="https://intvschedule.com/downloaded-images/and-pictures/f-a-l-t-u.webp" />
+  <programme start="20261217032100 +0530" stop="20261217054100 +0530" channel="RishteyCineplex.in">
+    <title>Darr ka Ghar</title>
+    <icon src="https://b-cdn.net" />
   </programme>
-  <programme start="20261217055200 +0530" stop="20261217055800 +0530" channel="AndPictures.in">
-    <title>Fillers</title>
-    <icon src="https://intvschedule.com/downloaded-images/and-pictures/fillers.webp" />
+  <programme start="20261217054100 +0530" stop="20261217080100 +0530" channel="RishteyCineplex.in">
+    <title>Tughlaq Durbar</title>
+    <icon src="https://b-cdn.net" />
   </programme>
-  <programme start="20261217055800 +0530" stop="20261217062900 +0530" channel="AndPictures.in">
-    <title>Akbar Birbal</title>
-    <icon src="https://intvschedule.com/downloaded-images/and-pictures/akbar-birbal.webp" />
+  <programme start="20261217080100 +0530" stop="20261217104600 +0530" channel="RishteyCineplex.in">
+    <title>My Boss Bajrangbali</title>
+    <icon src="https://b-cdn.net" />
   </programme>
-  <programme start="20261217062900 +0530" stop="20261217080100 +0530" channel="AndPictures.in">
-    <title>Dolly Ki Doli</title>
-    <icon src="https://intvschedule.com/downloaded-images/and-pictures/dolly-ki-doli.webp" />
+  <programme start="20261217104600 +0530" stop="20261217132300 +0530" channel="RishteyCineplex.in">
+    <title>Liger -- Saala Crossbreed</title>
+    <icon src="https://b-cdn.net" />
   </programme>
-  <programme start="20261217080100 +0530" stop="20261217100900 +0530" channel="AndPictures.in">
-    <title>Mahaveer No1</title>
-    <icon src="https://intvschedule.com/downloaded-images/and-pictures/mahaveer-no1.webp" />
+  <programme start="20261217132300 +0530" stop="20261217155500 +0530" channel="RishteyCineplex.in">
+    <title>The Police Diary</title>
+    <icon src="https://b-cdn.net" />
   </programme>
-  <programme start="20261217100900 +0530" stop="20261217125800 +0530" channel="AndPictures.in">
-    <title>Lingaa</title>
-    <icon src="https://intvschedule.com/downloaded-images/and-pictures/lingaa.webp" />
+  <programme start="20261217155500 +0530" stop="20261217185000 +0530" channel="RishteyCineplex.in">
+    <title>Geethanjali Malli Vachindi</title>
+    <icon src="https://b-cdn.net" />
   </programme>
-  <programme start="20261217125800 +0530" stop="20261217170400 +0530" channel="AndPictures.in">
-    <title>I Fell in Love</title>
-    <icon src="https://intvschedule.com/downloaded-images/and-pictures/i-fell-in-love.webp" />
+  <programme start="20261217185000 +0530" stop="20261217210200 +0530" channel="RishteyCineplex.in">
+    <title>Naa Saami Ranga</title>
+    <icon src="https://b-cdn.net" />
   </programme>
-  <programme start="20261217170400 +0530" stop="20261217192800 +0530" channel="AndPictures.in">
-    <title>Supreme</title>
-    <icon src="https://intvschedule.com/downloaded-images/and-pictures/supreme.webp" />
+  <programme start="20261217210200 +0530" stop="20261217235500 +0530" channel="RishteyCineplex.in">
+    <title>Big Brother</title>
+    <icon src="https://b-cdn.net" />
   </programme>
-  <programme start="20261217192800 +0530" stop="20261217222500 +0530" channel="AndPictures.in">
-    <title>Aparichit - The Stranger</title>
-    <icon src="https://intvschedule.com/downloaded-images/and-pictures/aparichit-the-stranger.webp" />
+  <programme start="20261217235500 +0530" stop="20261218000000 +0530" channel="RishteyCineplex.in">
+    <title>Aavesham</title>
+    <icon src="https://b-cdn.net" />
   </programme>
-  <programme start="20261217222500 +0530" stop="20261217005300 +0530" channel="AndPictures.in">
-    <title>Shivam</title>
-    <icon src="https://intvschedule.com/downloaded-images/and-pictures/shivam.webp" />
+  <programme start="20261217005300 +0530" stop="20261217025200 +0530" channel="AndPictures.in">
+    <title>Murder 2</title>
+    <icon src="https://intvschedule.com/downloaded-images/and-pictures/murder-2.webp" />
+  </programme>
+  <programme start="20261217025200 +0530" stop="20261217040100 +0530" channel="AndPictures.in">
+    <title>Pokiri Raja The Great</title>
+    <icon src="https://intvschedule.com/downloaded-images/and-pictures/pokiri-raja-the-great.webp" />
+  </programme>
+  <programme start="20261217040100 +0530" stop="20261217055800 +0530" channel="AndPictures.in">
+    <title>Bhai Mera Big Brother</title>
+    <icon src="https://intvschedule.com/downloaded-images/and-pictures/bhai-mera-big-brother.webp" />
+  </programme>
+  <programme start="20261217055800 +0530" stop="20261217091400 +0530" channel="AndPictures.in">
+    <title>Fukrey Returns</title>
+    <icon src="https://intvschedule.com/downloaded-images/and-pictures/fukrey-returns.webp" />
+  </programme>
+  <programme start="20261217091400 +0530" stop="20261217114600 +0530" channel="AndPictures.in">
+    <title>Raanjhanaa</title>
+    <icon src="https://intvschedule.com/downloaded-images/and-pictures/raanjhanaa.webp" />
+  </programme>
+  <programme start="20261217114600 +0530" stop="20261217140600 +0530" channel="AndPictures.in">
+    <title>Businessman 2</title>
+    <icon src="https://intvschedule.com/downloaded-images/and-pictures/businessman-2.webp" />
+  </programme>
+  <programme start="20261217140600 +0530" stop="20261217161200 +0530" channel="AndPictures.in">
+    <title>Dream Girl</title>
+    <icon src="https://intvschedule.com/downloaded-images/and-pictures/dream-girl.webp" />
+  </programme>
+  <programme start="20261217161200 +0530" stop="20261217193000 +0530" channel="AndPictures.in">
+    <title>Baadshah</title>
+    <icon src="https://intvschedule.com/downloaded-images/and-pictures/baadshah.webp" />
+  </programme>
+  <programme start="20261217193000 +0530" stop="20261217221900 +0530" channel="AndPictures.in">
+    <title>Baaghi 4</title>
+    <icon src="https://intvschedule.com/downloaded-images/and-pictures/baaghi-4.webp" />
+  </programme>
+  <programme start="20261217221900 +0530" stop="20261217222600 +0530" channel="AndPictures.in">
+    <title>Pralay the Destroyer</title>
+    <icon src="https://intvschedule.com/downloaded-images/and-pictures/pralay-the-destroyer.webp" />
+  </programme>
+  <programme start="20261217222600 +0530" stop="20261218020000 +0530" channel="AndPictures.in">
+    <title>Bruce Lee - The Fighter</title>
+    <icon src="https://intvschedule.com/downloaded-images/and-pictures/bruce-lee-the-fighter.webp" />
   </programme>
   <programme start="20261217000000 +0530" stop="20261217003000 +0530" channel="AndFlixHD.in">
-    <title>Quarter-Final 1: France vs. Morocco; FIFA World Cup 2026 Highlights</title>
-    <icon src="https://intvschedule.com/downloaded-images/and-flix-hd/quarter-final-1-france-vs-morocco-fifa-world-cup-2026-highlights.webp" />
+    <title>Quarter-Final 2: Spain vs. Belgium; FIFA World Cup 2026 Highlights</title>
+    <icon src="https://intvschedule.com/downloaded-images/and-flix-hd/quarter-final-2-spain-vs-belgium-fifa-world-cup-2026-highlights.webp" />
   </programme>
   <programme start="20261217003000 +0530" stop="20261217010000 +0530" channel="AndFlixHD.in">
-    <title>FIFA World Cup Croatia Documentary</title>
-    <icon src="https://intvschedule.com/downloaded-images/and-flix-hd/fifa-world-cup-croatia-documentary.webp" />
+    <title>FIFA World Cup Morocco Documentary</title>
+    <icon src="https://intvschedule.com/downloaded-images/and-flix-hd/fifa-world-cup-morocco-documentary.webp" />
   </programme>
   <programme start="20261217010000 +0530" stop="20261217030000 +0530" channel="AndFlixHD.in">
-    <title>2026 FIFA U-17 Women's World Cup</title>
-    <icon src="https://intvschedule.com/downloaded-images/and-flix-hd/2026-fifa-u-17-women-s-world-cup.webp" />
+    <title>Final: Japan U-17 vs Nigeria U-17; 2026 FIFA U-17 Women&#x27;s World Cup Highlights</title>
+    <icon src="https://intvschedule.com/downloaded-images/and-flix-hd/final-japan-u-17-vs-nigeria-u-17-2026-fifa-u-17-women-s-world-cup-highlights.webp" />
   </programme>
   <programme start="20261217030000 +0530" stop="20261217050000 +0530" channel="AndFlixHD.in">
-    <title>Semi-Final 2: France vs Italy; FIFA U-17 World Cup 2026 Highlights</title>
-    <icon src="https://intvschedule.com/downloaded-images/and-flix-hd/semi-final-2-france-vs-italy-fifa-u-17-world-cup-2026-highlights.webp" />
-  </programme>
-  <programme start="20261217050000 +0530" stop="20261217053000 +0530" channel="AndFlixHD.in">
-    <title>Bayer Leverkusen vs Werder Bremen; Bundesliga Highlights</title>
-    <icon src="https://intvschedule.com/downloaded-images/and-flix-hd/bayer-leverkusen-vs-werder-bremen-bundesliga-highlights.webp" />
-  </programme>
-  <programme start="20261217053000 +0530" stop="20261217060000 +0530" channel="AndFlixHD.in">
-    <title>Quarter-Final 4: Spain vs Argentina; FIFA U-17 World Cup 2026 Highlights</title>
-    <icon src="https://intvschedule.com/downloaded-images/and-flix-hd/quarter-final-4-spain-vs-argentina-fifa-u-17-world-cup-2026-highlights.webp" />
-  </programme>
-  <programme start="20261217060000 +0530" stop="20261217063000 +0530" channel="AndFlixHD.in">
-    <title>I-League Soccer</title>
-    <icon src="https://intvschedule.com/downloaded-images/and-flix-hd/i-league-soccer.webp" />
-  </programme>
-  <programme start="20261217063000 +0530" stop="20261217070000 +0530" channel="AndFlixHD.in">
-    <title>Quarter-Final 1: Japan vs France; FIFA U-17 World Cup 2026 Highlights</title>
-    <icon src="https://intvschedule.com/downloaded-images/and-flix-hd/quarter-final-1-japan-vs-france-fifa-u-17-world-cup-2026-highlights.webp" />
-  </programme>
-  <programme start="20261217070000 +0530" stop="20261217073000 +0530" channel="AndFlixHD.in">
-    <title>Borussia Dortmund vs FC Augsburg; Bundesliga Highlights</title>
-    <icon src="https://intvschedule.com/downloaded-images/and-flix-hd/borussia-dortmund-vs-fc-augsburg-bundesliga-highlights.webp" />
-  </programme>
-  <programme start="20261217073000 +0530" stop="20261217080000 +0530" channel="AndFlixHD.in">
-    <title>Chanmari vs Gokulam Kerala; I-League Highlights</title>
-    <icon src="https://intvschedule.com/downloaded-images/and-flix-hd/chanmari-vs-gokulam-kerala-i-league-highlights.webp" />
-  </programme>
-  <programme start="20261217080000 +0530" stop="20261217083000 +0530" channel="AndFlixHD.in">
-    <title>Final: Calicut FC vs. Forca Kochi FC; Super League Kerala Highlights</title>
-    <icon src="https://intvschedule.com/downloaded-images/and-flix-hd/final-calicut-fc-vs-forca-kochi-fc-super-league-kerala-highlights.webp" />
-  </programme>
-  <programme start="20261217083000 +0530" stop="20261217090000 +0530" channel="AndFlixHD.in">
-    <title>Quarter-Final 4: Spain vs Argentina; FIFA U-17 World Cup 2026 Highlights</title>
-    <icon src="https://intvschedule.com/downloaded-images/and-flix-hd/quarter-final-4-spain-vs-argentina-fifa-u-17-world-cup-2026-highlights.webp" />
-  </programme>
-  <programme start="20261217090000 +0530" stop="20261217093000 +0530" channel="AndFlixHD.in">
-    <title>Nagaland United SC vs Sreenidi Deccan; I-League Highlights</title>
-    <icon src="https://intvschedule.com/downloaded-images/and-flix-hd/nagaland-united-sc-vs-sreenidi-deccan-i-league-highlights.webp" />
-  </programme>
-  <programme start="20261217093000 +0530" stop="20261217100000 +0530" channel="AndFlixHD.in">
-    <title>Semi-Final 2: France vs Italy; FIFA U-17 World Cup 2026 Highlights</title>
-    <icon src="https://intvschedule.com/downloaded-images/and-flix-hd/semi-final-2-france-vs-italy-fifa-u-17-world-cup-2026-highlights.webp" />
-  </programme>
-  <programme start="20261217100000 +0530" stop="20261217103000 +0530" channel="AndFlixHD.in">
-    <title>Hoffenheim vs Bayern Munich; Bundesliga Highlights</title>
-    <icon src="https://intvschedule.com/downloaded-images/and-flix-hd/hoffenheim-vs-bayern-munich-bundesliga-highlights.webp" />
-  </programme>
-  <programme start="20261217103000 +0530" stop="20261217110000 +0530" channel="AndFlixHD.in">
-    <title>Final: Calicut FC vs. Forca Kochi FC; Super League Kerala Highlights</title>
-    <icon src="https://intvschedule.com/downloaded-images/and-flix-hd/final-calicut-fc-vs-forca-kochi-fc-super-league-kerala-highlights.webp" />
-  </programme>
-  <programme start="20261217110000 +0530" stop="20261217113000 +0530" channel="AndFlixHD.in">
-    <title>Chanmari vs Gokulam Kerala; I-League Highlights</title>
-    <icon src="https://intvschedule.com/downloaded-images/and-flix-hd/chanmari-vs-gokulam-kerala-i-league-highlights.webp" />
-  </programme>
-  <programme start="20261217113000 +0530" stop="20261217120000 +0530" channel="AndFlixHD.in">
-    <title>Hoffenheim vs Bayern Munich; Bundesliga Highlights</title>
-    <icon src="https://intvschedule.com/downloaded-images/and-flix-hd/hoffenheim-vs-bayern-munich-bundesliga-highlights.webp" />
-  </programme>
-  <programme start="20261217120000 +0530" stop="20261217123000 +0530" channel="AndFlixHD.in">
-    <title>Final: Calicut FC vs. Forca Kochi FC; Super League Kerala Highlights</title>
-    <icon src="https://intvschedule.com/downloaded-images/and-flix-hd/final-calicut-fc-vs-forca-kochi-fc-super-league-kerala-highlights.webp" />
-  </programme>
-  <programme start="20261217123000 +0530" stop="20261217130000 +0530" channel="AndFlixHD.in">
-    <title>FIFA World Cup Argentina Documentary</title>
-    <icon src="https://intvschedule.com/downloaded-images/and-flix-hd/fifa-world-cup-argentina-documentary.webp" />
-  </programme>
-  <programme start="20261217130000 +0530" stop="20261217150000 +0530" channel="AndFlixHD.in">
     <title>2026 FIFA U-17 World Cup</title>
     <icon src="https://intvschedule.com/downloaded-images/and-flix-hd/2026-fifa-u-17-world-cup.webp" />
   </programme>
-  <programme start="20261217150000 +0530" stop="20261217153000 +0530" channel="AndFlixHD.in">
+  <programme start="20261217050000 +0530" stop="20261217053000 +0530" channel="AndFlixHD.in">
     <title>Borussia Dortmund vs FC Augsburg; Bundesliga Highlights</title>
     <icon src="https://intvschedule.com/downloaded-images/and-flix-hd/borussia-dortmund-vs-fc-augsburg-bundesliga-highlights.webp" />
   </programme>
-  <programme start="20261217153000 +0530" stop="20261217160000 +0530" channel="AndFlixHD.in">
-    <title>Semi-Final 2: France vs Italy; FIFA U-17 World Cup 2026 Highlights</title>
-    <icon src="https://intvschedule.com/downloaded-images/and-flix-hd/semi-final-2-france-vs-italy-fifa-u-17-world-cup-2026-highlights.webp" />
-  </programme>
-  <programme start="20261217160000 +0530" stop="20261217163000 +0530" channel="AndFlixHD.in">
-    <title>Nagaland United SC vs Sreenidi Deccan; I-League Highlights</title>
-    <icon src="https://intvschedule.com/downloaded-images/and-flix-hd/nagaland-united-sc-vs-sreenidi-deccan-i-league-highlights.webp" />
-  </programme>
-  <programme start="20261217163000 +0530" stop="20261217170000 +0530" channel="AndFlixHD.in">
-    <title>Final: Spain vs. Italy; FIFA U-17 World Cup 2026 Highlights</title>
-    <icon src="https://intvschedule.com/downloaded-images/and-flix-hd/final-spain-vs-italy-fifa-u-17-world-cup-2026-highlights.webp" />
-  </programme>
-  <programme start="20261217170000 +0530" stop="20261217173000 +0530" channel="AndFlixHD.in">
-    <title>Bayer Leverkusen vs Werder Bremen; Bundesliga Highlights</title>
-    <icon src="https://intvschedule.com/downloaded-images/and-flix-hd/bayer-leverkusen-vs-werder-bremen-bundesliga-highlights.webp" />
-  </programme>
-  <programme start="20261217173000 +0530" stop="20261217180000 +0530" channel="AndFlixHD.in">
-    <title>Nagaland United SC vs Sreenidi Deccan; I-League Highlights</title>
-    <icon src="https://intvschedule.com/downloaded-images/and-flix-hd/nagaland-united-sc-vs-sreenidi-deccan-i-league-highlights.webp" />
-  </programme>
-  <programme start="20261217180000 +0530" stop="20261217183000 +0530" channel="AndFlixHD.in">
+  <programme start="20261217053000 +0530" stop="20261217060000 +0530" channel="AndFlixHD.in">
     <title>Semi-Final 1: Spain vs Senegal; FIFA U-17 World Cup 2026 Highlights</title>
     <icon src="https://intvschedule.com/downloaded-images/and-flix-hd/semi-final-1-spain-vs-senegal-fifa-u-17-world-cup-2026-highlights.webp" />
   </programme>
-  <programme start="20261217183000 +0530" stop="20261217190000 +0530" channel="AndFlixHD.in">
-    <title>FIFA World Cup Croatia Documentary</title>
-    <icon src="https://intvschedule.com/downloaded-images/and-flix-hd/fifa-world-cup-croatia-documentary.webp" />
-  </programme>
-  <programme start="20261217190000 +0530" stop="20261217193000 +0530" channel="AndFlixHD.in">
+  <programme start="20261217060000 +0530" stop="20261217063000 +0530" channel="AndFlixHD.in">
     <title>Chanmari vs Gokulam Kerala; I-League Highlights</title>
     <icon src="https://intvschedule.com/downloaded-images/and-flix-hd/chanmari-vs-gokulam-kerala-i-league-highlights.webp" />
   </programme>
-  <programme start="20261217193000 +0530" stop="20261217200000 +0530" channel="AndFlixHD.in">
+  <programme start="20261217063000 +0530" stop="20261217070000 +0530" channel="AndFlixHD.in">
+    <title>Quarter-Final 4: Spain vs Argentina; FIFA U-17 World Cup 2026 Highlights</title>
+    <icon src="https://intvschedule.com/downloaded-images/and-flix-hd/quarter-final-4-spain-vs-argentina-fifa-u-17-world-cup-2026-highlights.webp" />
+  </programme>
+  <programme start="20261217070000 +0530" stop="20261217073000 +0530" channel="AndFlixHD.in">
     <title>Hoffenheim vs Bayern Munich; Bundesliga Highlights</title>
     <icon src="https://intvschedule.com/downloaded-images/and-flix-hd/hoffenheim-vs-bayern-munich-bundesliga-highlights.webp" />
   </programme>
+  <programme start="20261217073000 +0530" stop="20261217080000 +0530" channel="AndFlixHD.in">
+    <title>Paris Saint Germain vs TBC; FIFA Intercontinental Cup 2026</title>
+    <icon src="https://intvschedule.com/downloaded-images/and-flix-hd/paris-saint-germain-vs-tbc-fifa-intercontinental-cup-2026.webp" />
+  </programme>
+  <programme start="20261217080000 +0530" stop="20261217083000 +0530" channel="AndFlixHD.in">
+    <title>Qualifier 1; International League T20 Cricket</title>
+    <icon src="https://intvschedule.com/downloaded-images/and-flix-hd/qualifier-1-international-league-t20-cricket.webp" />
+  </programme>
+  <programme start="20261217083000 +0530" stop="20261217090000 +0530" channel="AndFlixHD.in">
+    <title>Quarter-Final 1: Japan vs France; FIFA U-17 World Cup 2026 Highlights</title>
+    <icon src="https://intvschedule.com/downloaded-images/and-flix-hd/quarter-final-1-japan-vs-france-fifa-u-17-world-cup-2026-highlights.webp" />
+  </programme>
+  <programme start="20261217090000 +0530" stop="20261217093000 +0530" channel="AndFlixHD.in">
+    <title>Paris Saint Germain vs TBC; FIFA Intercontinental Cup 2026</title>
+    <icon src="https://intvschedule.com/downloaded-images/and-flix-hd/paris-saint-germain-vs-tbc-fifa-intercontinental-cup-2026.webp" />
+  </programme>
+  <programme start="20261217093000 +0530" stop="20261217103000 +0530" channel="AndFlixHD.in">
+    <title>Bundesliga Highlights</title>
+    <icon src="https://intvschedule.com/downloaded-images/and-flix-hd/bundesliga-highlights.webp" />
+  </programme>
+  <programme start="20261217103000 +0530" stop="20261217110000 +0530" channel="AndFlixHD.in">
+    <title>Qualifier 1; International League T20 Cricket</title>
+    <icon src="https://intvschedule.com/downloaded-images/and-flix-hd/qualifier-1-international-league-t20-cricket.webp" />
+  </programme>
+  <programme start="20261217110000 +0530" stop="20261217113000 +0530" channel="AndFlixHD.in">
+    <title>Paris Saint Germain vs TBC; FIFA Intercontinental Cup 2026</title>
+    <icon src="https://intvschedule.com/downloaded-images/and-flix-hd/paris-saint-germain-vs-tbc-fifa-intercontinental-cup-2026.webp" />
+  </programme>
+  <programme start="20261217113000 +0530" stop="20261217120000 +0530" channel="AndFlixHD.in">
+    <title>Bundesliga Best of the Month</title>
+    <icon src="https://intvschedule.com/downloaded-images/and-flix-hd/bundesliga-best-of-the-month.webp" />
+  </programme>
+  <programme start="20261217120000 +0530" stop="20261217123000 +0530" channel="AndFlixHD.in">
+    <title>Bundesliga Weekly</title>
+    <icon src="https://intvschedule.com/downloaded-images/and-flix-hd/bundesliga-weekly.webp" />
+  </programme>
+  <programme start="20261217123000 +0530" stop="20261217130000 +0530" channel="AndFlixHD.in">
+    <title>FIFA World Cup Morocco Documentary</title>
+    <icon src="https://intvschedule.com/downloaded-images/and-flix-hd/fifa-world-cup-morocco-documentary.webp" />
+  </programme>
+  <programme start="20261217130000 +0530" stop="20261217153000 +0530" channel="AndFlixHD.in">
+    <title>Paris Saint Germain vs TBC; FIFA Intercontinental Cup 2026</title>
+    <icon src="https://intvschedule.com/downloaded-images/and-flix-hd/paris-saint-germain-vs-tbc-fifa-intercontinental-cup-2026.webp" />
+  </programme>
+  <programme start="20261217153000 +0530" stop="20261217160000 +0530" channel="AndFlixHD.in">
+    <title>Quarter-Final 1: Japan vs France; FIFA U-17 World Cup 2026 Highlights</title>
+    <icon src="https://intvschedule.com/downloaded-images/and-flix-hd/quarter-final-1-japan-vs-france-fifa-u-17-world-cup-2026-highlights.webp" />
+  </programme>
+  <programme start="20261217160000 +0530" stop="20261217163000 +0530" channel="AndFlixHD.in">
+    <title>I-League Soccer</title>
+    <icon src="https://intvschedule.com/downloaded-images/and-flix-hd/i-league-soccer.webp" />
+  </programme>
+  <programme start="20261217163000 +0530" stop="20261217170000 +0530" channel="AndFlixHD.in">
+    <title>Qualifier 1; International League T20 Cricket</title>
+    <icon src="https://intvschedule.com/downloaded-images/and-flix-hd/qualifier-1-international-league-t20-cricket.webp" />
+  </programme>
+  <programme start="20261217170000 +0530" stop="20261217173000 +0530" channel="AndFlixHD.in">
+    <title>Paris Saint Germain vs TBC; FIFA Intercontinental Cup 2026</title>
+    <icon src="https://intvschedule.com/downloaded-images/and-flix-hd/paris-saint-germain-vs-tbc-fifa-intercontinental-cup-2026.webp" />
+  </programme>
+  <programme start="20261217173000 +0530" stop="20261217180000 +0530" channel="AndFlixHD.in">
+    <title>Chanmari vs Gokulam Kerala; I-League Highlights</title>
+    <icon src="https://intvschedule.com/downloaded-images/and-flix-hd/chanmari-vs-gokulam-kerala-i-league-highlights.webp" />
+  </programme>
+  <programme start="20261217180000 +0530" stop="20261217183000 +0530" channel="AndFlixHD.in">
+    <title>Final: Spain vs. Italy; FIFA U-17 World Cup 2026 Highlights</title>
+    <icon src="https://intvschedule.com/downloaded-images/and-flix-hd/final-spain-vs-italy-fifa-u-17-world-cup-2026-highlights.webp" />
+  </programme>
+  <programme start="20261217183000 +0530" stop="20261217190000 +0530" channel="AndFlixHD.in">
+    <title>Qualifier 1; International League T20 Cricket</title>
+    <icon src="https://intvschedule.com/downloaded-images/and-flix-hd/qualifier-1-international-league-t20-cricket.webp" />
+  </programme>
+  <programme start="20261217190000 +0530" stop="20261217193000 +0530" channel="AndFlixHD.in">
+    <title>Real Kashmir vs Mohammedan; I-League Highlights</title>
+    <icon src="https://intvschedule.com/downloaded-images/and-flix-hd/real-kashmir-vs-mohammedan-i-league-highlights.webp" />
+  </programme>
+  <programme start="20261217193000 +0530" stop="20261217200000 +0530" channel="AndFlixHD.in">
+    <title>Bayer Leverkusen vs Werder Bremen; Bundesliga Highlights</title>
+    <icon src="https://intvschedule.com/downloaded-images/and-flix-hd/bayer-leverkusen-vs-werder-bremen-bundesliga-highlights.webp" />
+  </programme>
   <programme start="20261217200000 +0530" stop="20261217203000 +0530" channel="AndFlixHD.in">
+    <title>Paris Saint Germain vs TBC; FIFA Intercontinental Cup 2026</title>
+    <icon src="https://intvschedule.com/downloaded-images/and-flix-hd/paris-saint-germain-vs-tbc-fifa-intercontinental-cup-2026.webp" />
+  </programme>
+  <programme start="20261217203000 +0530" stop="20261217210000 +0530" channel="AndFlixHD.in">
+    <title>Samaleswari SC vs Shillong Lajong; I-League Highlights</title>
+    <icon src="https://intvschedule.com/downloaded-images/and-flix-hd/samaleswari-sc-vs-shillong-lajong-i-league-highlights.webp" />
+  </programme>
+  <programme start="20261217210000 +0530" stop="20261217213000 +0530" channel="AndFlixHD.in">
+    <title>Borussia Dortmund vs FC Augsburg; Bundesliga Highlights</title>
+    <icon src="https://intvschedule.com/downloaded-images/and-flix-hd/borussia-dortmund-vs-fc-augsburg-bundesliga-highlights.webp" />
+  </programme>
+  <programme start="20261217213000 +0530" stop="20261217220000 +0530" channel="AndFlixHD.in">
+    <title>Paris Saint Germain vs TBC; FIFA Intercontinental Cup 2026</title>
+    <icon src="https://intvschedule.com/downloaded-images/and-flix-hd/paris-saint-germain-vs-tbc-fifa-intercontinental-cup-2026.webp" />
+  </programme>
+  <programme start="20261217220000 +0530" stop="20261217230000 +0530" channel="AndFlixHD.in">
+    <title>Bundesliga Highlights</title>
+    <icon src="https://intvschedule.com/downloaded-images/and-flix-hd/bundesliga-highlights.webp" />
+  </programme>
+  <programme start="20261217230000 +0530" stop="20261217233000 +0530" channel="AndFlixHD.in">
     <title>Semi-Final 2: France vs Italy; FIFA U-17 World Cup 2026 Highlights</title>
     <icon src="https://intvschedule.com/downloaded-images/and-flix-hd/semi-final-2-france-vs-italy-fifa-u-17-world-cup-2026-highlights.webp" />
   </programme>
-  <programme start="20261217203000 +0530" stop="20261217211500 +0530" channel="AndFlixHD.in">
-    <title>Final: Spain vs Argentina; FIFA World Cup 2026 Highlights</title>
-    <icon src="https://intvschedule.com/downloaded-images/and-flix-hd/final-spain-vs-argentina-fifa-world-cup-2026-highlights.webp" />
-  </programme>
-  <programme start="20261217211500 +0530" stop="20261217213000 +0530" channel="AndFlixHD.in">
-    <title>Fillers</title>
-    <icon src="https://intvschedule.com/downloaded-images/and-flix-hd/fillers.webp" />
-  </programme>
-  <programme start="20261217213000 +0530" stop="20261217000000 +0530" channel="AndFlixHD.in">
-    <title>Live - FIFA Intercontinental Cup</title>
-    <icon src="https://intvschedule.com/downloaded-images/and-flix-hd/live-fifa-intercontinental-cup.webp" />
+  <programme start="20261217233000 +0530" stop="20261218000000 +0530" channel="AndFlixHD.in">
+    <title>Paris Saint Germain vs TBC; FIFA Intercontinental Cup 2026</title>
+    <icon src="https://intvschedule.com/downloaded-images/and-flix-hd/paris-saint-germain-vs-tbc-fifa-intercontinental-cup-2026.webp" />
   </programme>
   <programme start="20261217000000 +0530" stop="20261217003000 +0530" channel="AndTV.in">
     <title>Eh Gabak And Garak</title>
@@ -372,27 +480,27 @@
     <title>Eh Gabak And Garak</title>
     <icon src="https://intvschedule.com/downloaded-images/and-tv/eh-gabak-and-garak.webp" />
   </programme>
-  <programme start="20261217053000 +0530" stop="20261217060400 +0530" channel="AndTV.in">
+  <programme start="20261217053000 +0530" stop="20261217060000 +0530" channel="AndTV.in">
     <title>Eh Gabak And Garak</title>
     <icon src="https://intvschedule.com/downloaded-images/and-tv/eh-gabak-and-garak.webp" />
   </programme>
-  <programme start="20261217060400 +0530" stop="20261217063000 +0530" channel="AndTV.in">
+  <programme start="20261217060000 +0530" stop="20261217063000 +0530" channel="AndTV.in">
     <title>Eh Gabak And Garak</title>
     <icon src="https://intvschedule.com/downloaded-images/and-tv/eh-gabak-and-garak.webp" />
   </programme>
-  <programme start="20261217063000 +0530" stop="20261217071300 +0530" channel="AndTV.in">
+  <programme start="20261217063000 +0530" stop="20261217070000 +0530" channel="AndTV.in">
     <title>Eh Gabak And Garak</title>
     <icon src="https://intvschedule.com/downloaded-images/and-tv/eh-gabak-and-garak.webp" />
   </programme>
-  <programme start="20261217071300 +0530" stop="20261217075900 +0530" channel="AndTV.in">
+  <programme start="20261217070000 +0530" stop="20261217080000 +0530" channel="AndTV.in">
     <title>Comedy Circus Ka Jadoo</title>
     <icon src="https://intvschedule.com/downloaded-images/and-tv/comedy-circus-ka-jadoo.webp" />
   </programme>
-  <programme start="20261217075900 +0530" stop="20261217082800 +0530" channel="AndTV.in">
+  <programme start="20261217080000 +0530" stop="20261217083000 +0530" channel="AndTV.in">
     <title>Happu Ki Ultan Paltan</title>
     <icon src="https://intvschedule.com/downloaded-images/and-tv/happu-ki-ultan-paltan.webp" />
   </programme>
-  <programme start="20261217082800 +0530" stop="20261217090000 +0530" channel="AndTV.in">
+  <programme start="20261217083000 +0530" stop="20261217090000 +0530" channel="AndTV.in">
     <title>Eh Gabak And Garak</title>
     <icon src="https://intvschedule.com/downloaded-images/and-tv/eh-gabak-and-garak.webp" />
   </programme>
@@ -456,19 +564,19 @@
     <title>Eh Gabak And Garak</title>
     <icon src="https://intvschedule.com/downloaded-images/and-tv/eh-gabak-and-garak.webp" />
   </programme>
-  <programme start="20261217153000 +0530" stop="20261217160500 +0530" channel="AndTV.in">
+  <programme start="20261217153000 +0530" stop="20261217160000 +0530" channel="AndTV.in">
     <title>Eh Gabak And Garak</title>
     <icon src="https://intvschedule.com/downloaded-images/and-tv/eh-gabak-and-garak.webp" />
   </programme>
-  <programme start="20261217160500 +0530" stop="20261217170000 +0530" channel="AndTV.in">
+  <programme start="20261217160000 +0530" stop="20261217170000 +0530" channel="AndTV.in">
     <title>Lal Ishq</title>
     <icon src="https://intvschedule.com/downloaded-images/and-tv/lal-ishq.webp" />
   </programme>
-  <programme start="20261217170000 +0530" stop="20261217175000 +0530" channel="AndTV.in">
+  <programme start="20261217170000 +0530" stop="20261217180000 +0530" channel="AndTV.in">
     <title>Lal Ishq</title>
     <icon src="https://intvschedule.com/downloaded-images/and-tv/lal-ishq.webp" />
   </programme>
-  <programme start="20261217175000 +0530" stop="20261217183000 +0530" channel="AndTV.in">
+  <programme start="20261217180000 +0530" stop="20261217183000 +0530" channel="AndTV.in">
     <title>Baal Shiv</title>
     <icon src="https://intvschedule.com/downloaded-images/and-tv/baal-shiv.webp" />
   </programme>
@@ -476,27 +584,27 @@
     <title>Baal Shiv</title>
     <icon src="https://intvschedule.com/downloaded-images/and-tv/baal-shiv.webp" />
   </programme>
-  <programme start="20261217190000 +0530" stop="20261217192400 +0530" channel="AndTV.in">
+  <programme start="20261217190000 +0530" stop="20261217193000 +0530" channel="AndTV.in">
     <title>Baal Shiv</title>
     <icon src="https://intvschedule.com/downloaded-images/and-tv/baal-shiv.webp" />
   </programme>
-  <programme start="20261217192400 +0530" stop="20261217202700 +0530" channel="AndTV.in">
+  <programme start="20261217193000 +0530" stop="20261217203000 +0530" channel="AndTV.in">
     <title>Mahabharatha</title>
     <icon src="https://intvschedule.com/downloaded-images/and-tv/mahabharatha.webp" />
   </programme>
-  <programme start="20261217202700 +0530" stop="20261217210000 +0530" channel="AndTV.in">
+  <programme start="20261217203000 +0530" stop="20261217210000 +0530" channel="AndTV.in">
     <title>Eh Gabak And Garak</title>
     <icon src="https://intvschedule.com/downloaded-images/and-tv/eh-gabak-and-garak.webp" />
   </programme>
-  <programme start="20261217210000 +0530" stop="20261217212900 +0530" channel="AndTV.in">
+  <programme start="20261217210000 +0530" stop="20261217213000 +0530" channel="AndTV.in">
     <title>Eh Gabak And Garak</title>
     <icon src="https://intvschedule.com/downloaded-images/and-tv/eh-gabak-and-garak.webp" />
   </programme>
-  <programme start="20261217212900 +0530" stop="20261217220200 +0530" channel="AndTV.in">
+  <programme start="20261217213000 +0530" stop="20261217220000 +0530" channel="AndTV.in">
     <title>Humari Radha</title>
     <icon src="https://intvschedule.com/downloaded-images/and-tv/humari-radha.webp" />
   </programme>
-  <programme start="20261217220200 +0530" stop="20261217223000 +0530" channel="AndTV.in">
+  <programme start="20261217220000 +0530" stop="20261217223000 +0530" channel="AndTV.in">
     <title>Happu Ki Ultan Paltan</title>
     <icon src="https://intvschedule.com/downloaded-images/and-tv/happu-ki-ultan-paltan.webp" />
   </programme>
@@ -508,7 +616,7 @@
     <title>Eh Gabak And Garak</title>
     <icon src="https://intvschedule.com/downloaded-images/and-tv/eh-gabak-and-garak.webp" />
   </programme>
-  <programme start="20261217233000 +0530" stop="20261217000000 +0530" channel="AndTV.in">
+  <programme start="20261217233000 +0530" stop="20261218000000 +0530" channel="AndTV.in">
     <title>Eh Gabak And Garak</title>
     <icon src="https://intvschedule.com/downloaded-images/and-tv/eh-gabak-and-garak.webp" />
   </programme>
@@ -732,7 +840,7 @@
     <title>10 Tv News</title>
     <icon src="https://intvschedule.com/downloaded-images/10tv/10-tv-news.webp" />
   </programme>
-  <programme start="20261217233000 +0530" stop="20261217000000 +0530" channel="10TV.in">
+  <programme start="20261217233000 +0530" stop="20261218000000 +0530" channel="10TV.in">
     <title>Gossips Garage</title>
     <icon src="https://intvschedule.com/downloaded-images/10tv/gossips-garage.webp" />
   </programme>
@@ -829,8 +937,8 @@
     <icon src="https://intvschedule.com/downloaded-images/4tv-news/baatein-filmo-ki.webp" />
   </programme>
   <programme start="20261217150000 +0530" stop="20261217160000 +0530" channel="4TVNews.in">
-    <title>2 PM News / Qaida Qanoon</title>
-    <icon src="https://intvschedule.com/downloaded-images/4tv-news/2-pm-news-qaida-qanoon.webp" />
+    <title>Muqadma</title>
+    <icon src="https://intvschedule.com/downloaded-images/4tv-news/muqadma.webp" />
   </programme>
   <programme start="20261217160000 +0530" stop="20261217170000 +0530" channel="4TVNews.in">
     <title>News At 4</title>
@@ -1068,7 +1176,7 @@
     <title>Rapchik Swag</title>
     <icon src="https://intvschedule.com/downloaded-images/9x-jhakaas/rapchik-swag.webp" />
   </programme>
-  <programme start="20261217233000 +0530" stop="20261217000000 +0530" channel="9XJhakaas.in">
+  <programme start="20261217233000 +0530" stop="20261218000000 +0530" channel="9XJhakaas.in">
     <title>Rapchik Swag</title>
     <icon src="https://intvschedule.com/downloaded-images/9x-jhakaas/rapchik-swag.webp" />
   </programme>
@@ -1169,7 +1277,7 @@
     <icon src="https://intvschedule.com/downloaded-images/9x-tashan/9x-tashan-super-swag.webp" />
   </programme>
   <programme start="20261217120000 +0530" stop="20261217123000 +0530" channel="9XTashan.in">
-    <title>Bade-Chote's Playlist</title>
+    <title>Bade-Chote&#x27;s Playlist</title>
     <icon src="https://intvschedule.com/downloaded-images/9x-tashan/bade-chote-s-playlist.webp" />
   </programme>
   <programme start="20261217123000 +0530" stop="20261217130000 +0530" channel="9XTashan.in">
@@ -1177,11 +1285,11 @@
     <icon src="https://intvschedule.com/downloaded-images/9x-tashan/tashan-da-punch.webp" />
   </programme>
   <programme start="20261217130000 +0530" stop="20261217133000 +0530" channel="9XTashan.in">
-    <title>Ullu Da Patha's Playlist</title>
+    <title>Ullu Da Patha&#x27;s Playlist</title>
     <icon src="https://intvschedule.com/downloaded-images/9x-tashan/ullu-da-patha-s-playlist.webp" />
   </programme>
   <programme start="20261217133000 +0530" stop="20261217140000 +0530" channel="9XTashan.in">
-    <title>Ullu Da Patha's Playlist</title>
+    <title>Ullu Da Patha&#x27;s Playlist</title>
     <icon src="https://intvschedule.com/downloaded-images/9x-tashan/ullu-da-patha-s-playlist.webp" />
   </programme>
   <programme start="20261217140000 +0530" stop="20261217143000 +0530" channel="9XTashan.in">
@@ -1189,7 +1297,7 @@
     <icon src="https://intvschedule.com/downloaded-images/9x-tashan/tashan-da-punch.webp" />
   </programme>
   <programme start="20261217143000 +0530" stop="20261217150000 +0530" channel="9XTashan.in">
-    <title>Ullu Da Patha's Playlist</title>
+    <title>Ullu Da Patha&#x27;s Playlist</title>
     <icon src="https://intvschedule.com/downloaded-images/9x-tashan/ullu-da-patha-s-playlist.webp" />
   </programme>
   <programme start="20261217150000 +0530" stop="20261217153000 +0530" channel="9XTashan.in">
@@ -1201,15 +1309,15 @@
     <icon src="https://intvschedule.com/downloaded-images/9x-tashan/9x-tashan-super-dhakkad.webp" />
   </programme>
   <programme start="20261217160000 +0530" stop="20261217163000 +0530" channel="9XTashan.in">
-    <title>9x Tashan Ai Wala Show</title>
-    <icon src="https://intvschedule.com/downloaded-images/9x-tashan/9x-tashan-ai-wala-show.webp" />
+    <title>9x Tashan Reelstar</title>
+    <icon src="https://intvschedule.com/downloaded-images/9x-tashan/9x-tashan-reelstar.webp" />
   </programme>
   <programme start="20261217163000 +0530" stop="20261217170000 +0530" channel="9XTashan.in">
-    <title>9x Tashan Ai Wala Show</title>
-    <icon src="https://intvschedule.com/downloaded-images/9x-tashan/9x-tashan-ai-wala-show.webp" />
+    <title>9x Tashan Reelstar</title>
+    <icon src="https://intvschedule.com/downloaded-images/9x-tashan/9x-tashan-reelstar.webp" />
   </programme>
   <programme start="20261217170000 +0530" stop="20261217173000 +0530" channel="9XTashan.in">
-    <title>Bade-Chote's Playlist</title>
+    <title>Bade-Chote&#x27;s Playlist</title>
     <icon src="https://intvschedule.com/downloaded-images/9x-tashan/bade-chote-s-playlist.webp" />
   </programme>
   <programme start="20261217173000 +0530" stop="20261217180000 +0530" channel="9XTashan.in">
@@ -1241,11 +1349,11 @@
     <icon src="https://intvschedule.com/downloaded-images/9x-tashan/9x-tashan-shayarism.webp" />
   </programme>
   <programme start="20261217210000 +0530" stop="20261217213000 +0530" channel="9XTashan.in">
-    <title>Bade-Chote's Playlist</title>
+    <title>Bade-Chote&#x27;s Playlist</title>
     <icon src="https://intvschedule.com/downloaded-images/9x-tashan/bade-chote-s-playlist.webp" />
   </programme>
   <programme start="20261217213000 +0530" stop="20261217220000 +0530" channel="9XTashan.in">
-    <title>Bade-Chote's Playlist</title>
+    <title>Bade-Chote&#x27;s Playlist</title>
     <icon src="https://intvschedule.com/downloaded-images/9x-tashan/bade-chote-s-playlist.webp" />
   </programme>
   <programme start="20261217220000 +0530" stop="20261217223000 +0530" channel="9XTashan.in">
@@ -1253,14 +1361,14 @@
     <icon src="https://intvschedule.com/downloaded-images/9x-tashan/tashan-da-punch.webp" />
   </programme>
   <programme start="20261217223000 +0530" stop="20261217230000 +0530" channel="9XTashan.in">
-    <title>Bade-Chote's Playlist</title>
+    <title>Bade-Chote&#x27;s Playlist</title>
     <icon src="https://intvschedule.com/downloaded-images/9x-tashan/bade-chote-s-playlist.webp" />
   </programme>
   <programme start="20261217230000 +0530" stop="20261217233000 +0530" channel="9XTashan.in">
     <title>9x Tashan Shayarism</title>
     <icon src="https://intvschedule.com/downloaded-images/9x-tashan/9x-tashan-shayarism.webp" />
   </programme>
-  <programme start="20261217233000 +0530" stop="20261217000000 +0530" channel="9XTashan.in">
+  <programme start="20261217233000 +0530" stop="20261218000000 +0530" channel="9XTashan.in">
     <title>9x Tashan Shayarism</title>
     <icon src="https://intvschedule.com/downloaded-images/9x-tashan/9x-tashan-shayarism.webp" />
   </programme>
@@ -1456,7 +1564,7 @@
     <title>9XM Music Idhar Hai</title>
     <icon src="https://intvschedule.com/downloaded-images/9xm/9xm-music-idhar-hai.webp" />
   </programme>
-  <programme start="20261217233000 +0530" stop="20261217000000 +0530" channel="9XM.in">
+  <programme start="20261217233000 +0530" stop="20261218000000 +0530" channel="9XM.in">
     <title>9XM Music Idhar Hai</title>
     <icon src="https://intvschedule.com/downloaded-images/9xm/9xm-music-idhar-hai.webp" />
   </programme>
@@ -1656,7 +1764,7 @@
     <title>Pravachan</title>
     <icon src="https://intvschedule.com/downloaded-images/aadinath/pravachan.webp" />
   </programme>
-  <programme start="20261217232000 +0530" stop="20261217000000 +0530" channel="Aadinath.in">
+  <programme start="20261217232000 +0530" stop="20261218000000 +0530" channel="Aadinath.in">
     <title>Vishesh</title>
     <icon src="https://intvschedule.com/downloaded-images/aadinath/vishesh.webp" />
   </programme>
@@ -2084,7 +2192,7 @@
     <title>Mumbai Top 25</title>
     <icon src="https://intvschedule.com/downloaded-images/aaj-tak/mumbai-top-25.webp" />
   </programme>
-  <programme start="20261217233500 +0530" stop="20261217000000 +0530" channel="AajTakHD.in">
+  <programme start="20261217233500 +0530" stop="20261218000000 +0530" channel="AajTakHD.in">
     <title>Mumbai Metro</title>
     <icon src="https://intvschedule.com/downloaded-images/aaj-tak/mumbai-metro.webp" />
   </programme>
@@ -2320,13 +2428,13 @@
     <title>Mumbai Top 25</title>
     <icon src="https://intvschedule.com/downloaded-images/aaj-tak/mumbai-top-25.webp" />
   </programme>
-  <programme start="20261217233500 +0530" stop="20261217000000 +0530" channel="AajTak.in">
+  <programme start="20261217233500 +0530" stop="20261218000000 +0530" channel="AajTak.in">
     <title>Mumbai Metro</title>
     <icon src="https://intvschedule.com/downloaded-images/aaj-tak/mumbai-metro.webp" />
   </programme>
   <programme start="20261217003000 +0530" stop="20261217030000 +0530" channel="AakashAath.in">
-    <title>Bhalobasar Chhowa</title>
-    <icon src="https://intvschedule.com/downloaded-images/aakash-aath/bhalobasar-chhowa.webp" />
+    <title>Tumi Koto Sundar</title>
+    <icon src="https://intvschedule.com/downloaded-images/aakash-aath/tumi-koto-sundar.webp" />
   </programme>
   <programme start="20261217030000 +0530" stop="20261217040000 +0530" channel="AakashAath.in">
     <title>Akashe Superstar</title>
@@ -2393,8 +2501,8 @@
     <icon src="https://intvschedule.com/downloaded-images/aakash-aath/aakash-barta.webp" />
   </programme>
   <programme start="20261217152900 +0530" stop="20261217180000 +0530" channel="AakashAath.in">
-    <title>Tumi Koto Sundar</title>
-    <icon src="https://intvschedule.com/downloaded-images/aakash-aath/tumi-koto-sundar.webp" />
+    <title>Bishnu Narayan</title>
+    <icon src="https://intvschedule.com/downloaded-images/aakash-aath/bishnu-narayan.webp" />
   </programme>
   <programme start="20261217180000 +0530" stop="20261217183000 +0530" channel="AakashAath.in">
     <title>Aakash Barta</title>
@@ -2424,7 +2532,7 @@
     <title>Aakash Barta</title>
     <icon src="https://intvschedule.com/downloaded-images/aakash-aath/aakash-barta.webp" />
   </programme>
-  <programme start="20261217230000 +0530" stop="20261217003000 +0530" channel="AakashAath.in">
+  <programme start="20261217230000 +0530" stop="20261218003000 +0530" channel="AakashAath.in">
     <title>Police Files</title>
     <icon src="https://intvschedule.com/downloaded-images/aakash-aath/police-files.webp" />
   </programme>
@@ -2568,7 +2676,7 @@
     <title>Aastha Bhajan Special</title>
     <icon src="https://intvschedule.com/downloaded-images/aastha-bhajan/aastha-bhajan-special.webp" />
   </programme>
-  <programme start="20261217223000 +0530" stop="20261217000000 +0530" channel="AasthaBhajan.in">
+  <programme start="20261217223000 +0530" stop="20261218000000 +0530" channel="AasthaBhajan.in">
     <title>Aastha Bhajan Special</title>
     <icon src="https://intvschedule.com/downloaded-images/aastha-bhajan/aastha-bhajan-special.webp" />
   </programme>
@@ -2693,7 +2801,7 @@
     <icon src="https://intvschedule.com/downloaded-images/aastha-kannada/rukmineesha-vijaya.webp" />
   </programme>
   <programme start="20261217030000 +0530" stop="20261217033000 +0530" channel="AasthaKannada.in">
-    <title>Shiroor Math's Jnana Gangotri</title>
+    <title>Shiroor Math&#x27;s Jnana Gangotri</title>
     <icon src="https://intvschedule.com/downloaded-images/aastha-kannada/shiroor-math-s-jnana-gangotri.webp" />
   </programme>
   <programme start="20261217033000 +0530" stop="20261217040000 +0530" channel="AasthaKannada.in">
@@ -2797,7 +2905,7 @@
     <icon src="https://intvschedule.com/downloaded-images/aastha-kannada/bhagavatha.webp" />
   </programme>
   <programme start="20261217180000 +0530" stop="20261217183000 +0530" channel="AasthaKannada.in">
-    <title>Shiroor Math's Jnana Gangotri</title>
+    <title>Shiroor Math&#x27;s Jnana Gangotri</title>
     <icon src="https://intvschedule.com/downloaded-images/aastha-kannada/shiroor-math-s-jnana-gangotri.webp" />
   </programme>
   <programme start="20261217183000 +0530" stop="20261217190000 +0530" channel="AasthaKannada.in">
@@ -2836,7 +2944,7 @@
     <title>Bhagavad Gita For The Modern World</title>
     <icon src="https://intvschedule.com/downloaded-images/aastha-kannada/bhagavad-gita-for-the-modern-world.webp" />
   </programme>
-  <programme start="20261217233000 +0530" stop="20261217000000 +0530" channel="AasthaKannada.in">
+  <programme start="20261217233000 +0530" stop="20261218000000 +0530" channel="AasthaKannada.in">
     <title>Srisandesha</title>
     <icon src="https://intvschedule.com/downloaded-images/aastha-kannada/srisandesha.webp" />
   </programme>
@@ -3008,7 +3116,7 @@
     <title>Bhagavad Gita For The Modern World</title>
     <icon src="https://intvschedule.com/downloaded-images/aastha-telugu/bhagavad-gita-for-the-modern-world.webp" />
   </programme>
-  <programme start="20261217233000 +0530" stop="20261217000000 +0530" channel="AasthaTelugu.in">
+  <programme start="20261217233000 +0530" stop="20261218000000 +0530" channel="AasthaTelugu.in">
     <title>Kalatarngini</title>
     <icon src="https://intvschedule.com/downloaded-images/aastha-telugu/kalatarngini.webp" />
   </programme>
@@ -3136,7 +3244,7 @@
     <title>Aasstha Special</title>
     <icon src="https://intvschedule.com/downloaded-images/aastha/aasstha-special.webp" />
   </programme>
-  <programme start="20261217214000 +0530" stop="20261217000000 +0530" channel="AasthaTVHD.in">
+  <programme start="20261217214000 +0530" stop="20261218000000 +0530" channel="AasthaTVHD.in">
     <title>Mai Bhakt Pujya Sarita Devi Ji Upadhyay</title>
     <icon src="https://intvschedule.com/downloaded-images/aastha/mai-bhakt-pujya-sarita-devi-ji-upadhyay.webp" />
   </programme>
@@ -3264,7 +3372,7 @@
     <title>Aasstha Special</title>
     <icon src="https://intvschedule.com/downloaded-images/aastha/aasstha-special.webp" />
   </programme>
-  <programme start="20261217214000 +0530" stop="20261217000000 +0530" channel="AasthaTV.in">
+  <programme start="20261217214000 +0530" stop="20261218000000 +0530" channel="AasthaTV.in">
     <title>Mai Bhakt Pujya Sarita Devi Ji Upadhyay</title>
     <icon src="https://intvschedule.com/downloaded-images/aastha/mai-bhakt-pujya-sarita-devi-ji-upadhyay.webp" />
   </programme>
@@ -3284,25 +3392,33 @@
     <title>ABC News At Noon</title>
     <icon src="https://intvschedule.com/downloaded-images/abc-australia/abc-news-at-noon.webp" />
   </programme>
-  <programme start="20261217063000 +0530" stop="20261217072000 +0530" channel="ABCAustralia.in">
-    <title>The State Of Man</title>
-    <icon src="https://intvschedule.com/downloaded-images/abc-australia/the-state-of-man.webp" />
+  <programme start="20261217063000 +0530" stop="20261217070000 +0530" channel="ABCAustralia.in">
+    <title>Dr Karl&#x27;s How Things Work</title>
+    <icon src="https://intvschedule.com/downloaded-images/abc-australia/dr-karl-s-how-things-work.webp" />
   </programme>
-  <programme start="20261217072000 +0530" stop="20261217075000 +0530" channel="ABCAustralia.in">
-    <title>If You're Listening</title>
-    <icon src="https://intvschedule.com/downloaded-images/abc-australia/if-you-re-listening.webp" />
+  <programme start="20261217070000 +0530" stop="20261217080000 +0530" channel="ABCAustralia.in">
+    <title>A Brief History Of Cricket Down Und</title>
+    <icon src="https://intvschedule.com/downloaded-images/abc-australia/a-brief-history-of-cricket-down-und.webp" />
   </programme>
-  <programme start="20261217075000 +0530" stop="20261217084000 +0530" channel="ABCAustralia.in">
-    <title>Alone Australia</title>
-    <icon src="https://intvschedule.com/downloaded-images/abc-australia/alone-australia.webp" />
+  <programme start="20261217080000 +0530" stop="20261217082500 +0530" channel="ABCAustralia.in">
+    <title>Dreaming Big</title>
+    <icon src="https://intvschedule.com/downloaded-images/abc-australia/dreaming-big.webp" />
   </programme>
-  <programme start="20261217084000 +0530" stop="20261217093000 +0530" channel="ABCAustralia.in">
-    <title>The Mission</title>
-    <icon src="https://intvschedule.com/downloaded-images/abc-australia/the-mission.webp" />
+  <programme start="20261217082500 +0530" stop="20261217085500 +0530" channel="ABCAustralia.in">
+    <title>Dreaming Big</title>
+    <icon src="https://intvschedule.com/downloaded-images/abc-australia/dreaming-big.webp" />
   </programme>
-  <programme start="20261217093000 +0530" stop="20261217103000 +0530" channel="ABCAustralia.in">
-    <title>Shaun Micallef's Origin Odyssey</title>
-    <icon src="https://intvschedule.com/downloaded-images/abc-australia/shaun-micallef-s-origin-odyssey.webp" />
+  <programme start="20261217085500 +0530" stop="20261217090500 +0530" channel="ABCAustralia.in">
+    <title>Play On</title>
+    <icon src="https://intvschedule.com/downloaded-images/abc-australia/play-on.webp" />
+  </programme>
+  <programme start="20261217090500 +0530" stop="20261217095500 +0530" channel="ABCAustralia.in">
+    <title>End Game with Tony Armstrong</title>
+    <icon src="https://intvschedule.com/downloaded-images/abc-australia/end-game-with-tony-armstrong.webp" />
+  </programme>
+  <programme start="20261217095500 +0530" stop="20261217103000 +0530" channel="ABCAustralia.in">
+    <title>Weird Australia</title>
+    <icon src="https://intvschedule.com/downloaded-images/abc-australia/weird-australia.webp" />
   </programme>
   <programme start="20261217103000 +0530" stop="20261217113000 +0530" channel="ABCAustralia.in">
     <title>Muster Dogs</title>
@@ -3313,8 +3429,8 @@
     <icon src="https://intvschedule.com/downloaded-images/abc-australia/a-bite-to-eat-with-alice.webp" />
   </programme>
   <programme start="20261217120000 +0530" stop="20261217123000 +0530" channel="ABCAustralia.in">
-    <title>That Pacific Sports Show</title>
-    <icon src="https://intvschedule.com/downloaded-images/abc-australia/that-pacific-sports-show.webp" />
+    <title>Our Medicine</title>
+    <icon src="https://intvschedule.com/downloaded-images/abc-australia/our-medicine.webp" />
   </programme>
   <programme start="20261217123000 +0530" stop="20261217130000 +0530" channel="ABCAustralia.in">
     <title>ABC National News</title>
@@ -3325,68 +3441,72 @@
     <icon src="https://intvschedule.com/downloaded-images/abc-australia/7-30.webp" />
   </programme>
   <programme start="20261217133000 +0530" stop="20261217143000 +0530" channel="ABCAustralia.in">
-    <title>Grand Designs Australia</title>
-    <icon src="https://intvschedule.com/downloaded-images/abc-australia/grand-designs-australia.webp" />
+    <title>A Brief History Of Cricket Down Und</title>
+    <icon src="https://intvschedule.com/downloaded-images/abc-australia/a-brief-history-of-cricket-down-und.webp" />
   </programme>
   <programme start="20261217143000 +0530" stop="20261217150000 +0530" channel="ABCAustralia.in">
     <title>The World</title>
     <icon src="https://intvschedule.com/downloaded-images/abc-australia/the-world.webp" />
   </programme>
-  <programme start="20261217150000 +0530" stop="20261217152000 +0530" channel="ABCAustralia.in">
-    <title>If You're Listening</title>
+  <programme start="20261217150000 +0530" stop="20261217152500 +0530" channel="ABCAustralia.in">
+    <title>If You&#x27;re Listening</title>
     <icon src="https://intvschedule.com/downloaded-images/abc-australia/if-you-re-listening.webp" />
   </programme>
-  <programme start="20261217152000 +0530" stop="20261217161000 +0530" channel="ABCAustralia.in">
-    <title>The State Of Man</title>
-    <icon src="https://intvschedule.com/downloaded-images/abc-australia/the-state-of-man.webp" />
+  <programme start="20261217152500 +0530" stop="20261217155500 +0530" channel="ABCAustralia.in">
+    <title>Weird Australia</title>
+    <icon src="https://intvschedule.com/downloaded-images/abc-australia/weird-australia.webp" />
   </programme>
-  <programme start="20261217161000 +0530" stop="20261217164500 +0530" channel="ABCAustralia.in">
-    <title>I Was Actually There</title>
-    <icon src="https://intvschedule.com/downloaded-images/abc-australia/i-was-actually-there.webp" />
+  <programme start="20261217155500 +0530" stop="20261217162000 +0530" channel="ABCAustralia.in">
+    <title>Bondi Rescue</title>
+    <icon src="https://intvschedule.com/downloaded-images/abc-australia/bondi-rescue.webp" />
   </programme>
-  <programme start="20261217164500 +0530" stop="20261217173500 +0530" channel="ABCAustralia.in">
-    <title>The Matter Of Facts</title>
-    <icon src="https://intvschedule.com/downloaded-images/abc-australia/the-matter-of-facts.webp" />
+  <programme start="20261217162000 +0530" stop="20261217171000 +0530" channel="ABCAustralia.in">
+    <title>Ambulance Australia</title>
+    <icon src="https://intvschedule.com/downloaded-images/abc-australia/ambulance-australia.webp" />
   </programme>
-  <programme start="20261217173500 +0530" stop="20261217180500 +0530" channel="ABCAustralia.in">
+  <programme start="20261217171000 +0530" stop="20261217174000 +0530" channel="ABCAustralia.in">
+    <title>Our Medicine</title>
+    <icon src="https://intvschedule.com/downloaded-images/abc-australia/our-medicine.webp" />
+  </programme>
+  <programme start="20261217174000 +0530" stop="20261217181000 +0530" channel="ABCAustralia.in">
     <title>ABC Late News</title>
     <icon src="https://intvschedule.com/downloaded-images/abc-australia/abc-late-news.webp" />
   </programme>
-  <programme start="20261217180500 +0530" stop="20261217183500 +0530" channel="ABCAustralia.in">
+  <programme start="20261217181000 +0530" stop="20261217184000 +0530" channel="ABCAustralia.in">
     <title>7.30</title>
     <icon src="https://intvschedule.com/downloaded-images/abc-australia/7-30.webp" />
   </programme>
-  <programme start="20261217183500 +0530" stop="20261217190500 +0530" channel="ABCAustralia.in">
+  <programme start="20261217184000 +0530" stop="20261217191000 +0530" channel="ABCAustralia.in">
     <title>The World</title>
     <icon src="https://intvschedule.com/downloaded-images/abc-australia/the-world.webp" />
   </programme>
-  <programme start="20261217190500 +0530" stop="20261217192500 +0530" channel="ABCAustralia.in">
-    <title>If You're Listening</title>
+  <programme start="20261217191000 +0530" stop="20261217193500 +0530" channel="ABCAustralia.in">
+    <title>If You&#x27;re Listening</title>
     <icon src="https://intvschedule.com/downloaded-images/abc-australia/if-you-re-listening.webp" />
   </programme>
-  <programme start="20261217192500 +0530" stop="20261217202000 +0530" channel="ABCAustralia.in">
-    <title>Grand Designs Australia</title>
-    <icon src="https://intvschedule.com/downloaded-images/abc-australia/grand-designs-australia.webp" />
+  <programme start="20261217193500 +0530" stop="20261217203500 +0530" channel="ABCAustralia.in">
+    <title>A Brief History Of Cricket Down Und</title>
+    <icon src="https://intvschedule.com/downloaded-images/abc-australia/a-brief-history-of-cricket-down-und.webp" />
   </programme>
-  <programme start="20261217202000 +0530" stop="20261217205500 +0530" channel="ABCAustralia.in">
-    <title>If You're Listening</title>
-    <icon src="https://intvschedule.com/downloaded-images/abc-australia/if-you-re-listening.webp" />
+  <programme start="20261217203500 +0530" stop="20261217211000 +0530" channel="ABCAustralia.in">
+    <title>Dreaming Big</title>
+    <icon src="https://intvschedule.com/downloaded-images/abc-australia/dreaming-big.webp" />
   </programme>
-  <programme start="20261217205500 +0530" stop="20261217214500 +0530" channel="ABCAustralia.in">
-    <title>The State Of Man</title>
-    <icon src="https://intvschedule.com/downloaded-images/abc-australia/the-state-of-man.webp" />
+  <programme start="20261217211000 +0530" stop="20261217220000 +0530" channel="ABCAustralia.in">
+    <title>End Game with Tony Armstrong</title>
+    <icon src="https://intvschedule.com/downloaded-images/abc-australia/end-game-with-tony-armstrong.webp" />
   </programme>
-  <programme start="20261217214500 +0530" stop="20261217223500 +0530" channel="ABCAustralia.in">
-    <title>The Matter Of Facts</title>
-    <icon src="https://intvschedule.com/downloaded-images/abc-australia/the-matter-of-facts.webp" />
+  <programme start="20261217220000 +0530" stop="20261217223000 +0530" channel="ABCAustralia.in">
+    <title>Our Medicine</title>
+    <icon src="https://intvschedule.com/downloaded-images/abc-australia/our-medicine.webp" />
   </programme>
-  <programme start="20261217223500 +0530" stop="20261217230500 +0530" channel="ABCAustralia.in">
+  <programme start="20261217223000 +0530" stop="20261217230000 +0530" channel="ABCAustralia.in">
     <title>The World</title>
     <icon src="https://intvschedule.com/downloaded-images/abc-australia/the-world.webp" />
   </programme>
-  <programme start="20261217230500 +0530" stop="20261217233000 +0530" channel="ABCAustralia.in">
-    <title>If You're Listening</title>
-    <icon src="https://intvschedule.com/downloaded-images/abc-australia/if-you-re-listening.webp" />
+  <programme start="20261217230000 +0530" stop="20261217233000 +0530" channel="ABCAustralia.in">
+    <title>The Pacific Summer Special</title>
+    <icon src="https://intvschedule.com/downloaded-images/abc-australia/the-pacific-summer-special.webp" />
   </programme>
   <programme start="20261217233000 +0530" stop="20261217235900 +0530" channel="ABCAustralia.in">
     <title>News Breakfast</title>
@@ -3441,8 +3561,8 @@
     <icon src="https://intvschedule.com/downloaded-images/abn-andhra-jyothy/sanaatanam.webp" />
   </programme>
   <programme start="20261217060000 +0530" stop="20261217063000 +0530" channel="ABNAndhraJyothy.in">
-    <title>ABN News</title>
-    <icon src="https://intvschedule.com/downloaded-images/abn-andhra-jyothy/abn-news.webp" />
+    <title>Speed News Live</title>
+    <icon src="https://intvschedule.com/downloaded-images/abn-andhra-jyothy/speed-news-live.webp" />
   </programme>
   <programme start="20261217063000 +0530" stop="20261217070000 +0530" channel="ABNAndhraJyothy.in">
     <title>Chitrajyothy</title>
@@ -3457,108 +3577,108 @@
     <icon src="https://intvschedule.com/downloaded-images/abn-andhra-jyothy/inside.webp" />
   </programme>
   <programme start="20261217080000 +0530" stop="20261217083000 +0530" channel="ABNAndhraJyothy.in">
-    <title>ABN News</title>
-    <icon src="https://intvschedule.com/downloaded-images/abn-andhra-jyothy/abn-news.webp" />
+    <title>ABN#BREAK@FAST Live</title>
+    <icon src="https://intvschedule.com/downloaded-images/abn-andhra-jyothy/abn-break-fast-live.webp" />
   </programme>
   <programme start="20261217083000 +0530" stop="20261217090000 +0530" channel="ABNAndhraJyothy.in">
-    <title>ABN News</title>
-    <icon src="https://intvschedule.com/downloaded-images/abn-andhra-jyothy/abn-news.webp" />
+    <title>ABN#BREAK@FAST Live</title>
+    <icon src="https://intvschedule.com/downloaded-images/abn-andhra-jyothy/abn-break-fast-live.webp" />
   </programme>
   <programme start="20261217090000 +0530" stop="20261217093000 +0530" channel="ABNAndhraJyothy.in">
     <title>ABN @ 9 AM Live</title>
     <icon src="https://intvschedule.com/downloaded-images/abn-andhra-jyothy/abn-9-am-live.webp" />
   </programme>
   <programme start="20261217093000 +0530" stop="20261217100000 +0530" channel="ABNAndhraJyothy.in">
-    <title>Abn Bull &amp; Bear</title>
-    <icon src="https://intvschedule.com/downloaded-images/abn-andhra-jyothy/abn-bull-bear.webp" />
+    <title>ABN @ 9 AM Live</title>
+    <icon src="https://intvschedule.com/downloaded-images/abn-andhra-jyothy/abn-9-am-live.webp" />
   </programme>
   <programme start="20261217100000 +0530" stop="20261217103000 +0530" channel="ABNAndhraJyothy.in">
-    <title>ABN News</title>
-    <icon src="https://intvschedule.com/downloaded-images/abn-andhra-jyothy/abn-news.webp" />
+    <title>ABN Prime Time Live</title>
+    <icon src="https://intvschedule.com/downloaded-images/abn-andhra-jyothy/abn-prime-time-live.webp" />
   </programme>
   <programme start="20261217103000 +0530" stop="20261217110000 +0530" channel="ABNAndhraJyothy.in">
-    <title>ABN Focus</title>
-    <icon src="https://intvschedule.com/downloaded-images/abn-andhra-jyothy/abn-focus.webp" />
+    <title>Spotlight Live</title>
+    <icon src="https://intvschedule.com/downloaded-images/abn-andhra-jyothy/spotlight-live.webp" />
   </programme>
   <programme start="20261217110000 +0530" stop="20261217113000 +0530" channel="ABNAndhraJyothy.in">
-    <title>ABN News</title>
-    <icon src="https://intvschedule.com/downloaded-images/abn-andhra-jyothy/abn-news.webp" />
+    <title>ABN News Live</title>
+    <icon src="https://intvschedule.com/downloaded-images/abn-andhra-jyothy/abn-news-live.webp" />
   </programme>
   <programme start="20261217113000 +0530" stop="20261217120000 +0530" channel="ABNAndhraJyothy.in">
     <title>ABN Signature</title>
     <icon src="https://intvschedule.com/downloaded-images/abn-andhra-jyothy/abn-signature.webp" />
   </programme>
   <programme start="20261217120000 +0530" stop="20261217123000 +0530" channel="ABNAndhraJyothy.in">
-    <title>ABN News</title>
-    <icon src="https://intvschedule.com/downloaded-images/abn-andhra-jyothy/abn-news.webp" />
+    <title>News At Noon Live</title>
+    <icon src="https://intvschedule.com/downloaded-images/abn-andhra-jyothy/news-at-noon-live.webp" />
   </programme>
   <programme start="20261217123000 +0530" stop="20261217130000 +0530" channel="ABNAndhraJyothy.in">
-    <title>ABN News</title>
-    <icon src="https://intvschedule.com/downloaded-images/abn-andhra-jyothy/abn-news.webp" />
+    <title>News At Noon Live</title>
+    <icon src="https://intvschedule.com/downloaded-images/abn-andhra-jyothy/news-at-noon-live.webp" />
   </programme>
   <programme start="20261217130000 +0530" stop="20261217133000 +0530" channel="ABNAndhraJyothy.in">
-    <title>ABN News</title>
-    <icon src="https://intvschedule.com/downloaded-images/abn-andhra-jyothy/abn-news.webp" />
+    <title>ABN News Live</title>
+    <icon src="https://intvschedule.com/downloaded-images/abn-andhra-jyothy/abn-news-live.webp" />
   </programme>
   <programme start="20261217133000 +0530" stop="20261217140000 +0530" channel="ABNAndhraJyothy.in">
+    <title>ABN Express (Local to Global) Live</title>
+    <icon src="https://intvschedule.com/downloaded-images/abn-andhra-jyothy/abn-express-local-to-global-live.webp" />
+  </programme>
+  <programme start="20261217140000 +0530" stop="20261217143000 +0530" channel="ABNAndhraJyothy.in">
+    <title>ABN News Live</title>
+    <icon src="https://intvschedule.com/downloaded-images/abn-andhra-jyothy/abn-news-live.webp" />
+  </programme>
+  <programme start="20261217143000 +0530" stop="20261217150000 +0530" channel="ABNAndhraJyothy.in">
+    <title>ABN Bits Live</title>
+    <icon src="https://intvschedule.com/downloaded-images/abn-andhra-jyothy/abn-bits-live.webp" />
+  </programme>
+  <programme start="20261217150000 +0530" stop="20261217153000 +0530" channel="ABNAndhraJyothy.in">
+    <title>ABN News Live</title>
+    <icon src="https://intvschedule.com/downloaded-images/abn-andhra-jyothy/abn-news-live.webp" />
+  </programme>
+  <programme start="20261217153000 +0530" stop="20261217160000 +0530" channel="ABNAndhraJyothy.in">
+    <title>ABN News Live</title>
+    <icon src="https://intvschedule.com/downloaded-images/abn-andhra-jyothy/abn-news-live.webp" />
+  </programme>
+  <programme start="20261217160000 +0530" stop="20261217163000 +0530" channel="ABNAndhraJyothy.in">
+    <title>ABN News Live</title>
+    <icon src="https://intvschedule.com/downloaded-images/abn-andhra-jyothy/abn-news-live.webp" />
+  </programme>
+  <programme start="20261217163000 +0530" stop="20261217170000 +0530" channel="ABNAndhraJyothy.in">
     <title>ADVT RJR Herbal (Slot)</title>
     <icon src="https://intvschedule.com/downloaded-images/abn-andhra-jyothy/advt-rjr-herbal-slot.webp" />
   </programme>
-  <programme start="20261217140000 +0530" stop="20261217143000 +0530" channel="ABNAndhraJyothy.in">
-    <title>ABN News</title>
-    <icon src="https://intvschedule.com/downloaded-images/abn-andhra-jyothy/abn-news.webp" />
-  </programme>
-  <programme start="20261217143000 +0530" stop="20261217150000 +0530" channel="ABNAndhraJyothy.in">
-    <title>Abn Bull &amp; Bear</title>
-    <icon src="https://intvschedule.com/downloaded-images/abn-andhra-jyothy/abn-bull-bear.webp" />
-  </programme>
-  <programme start="20261217150000 +0530" stop="20261217153000 +0530" channel="ABNAndhraJyothy.in">
-    <title>ABN News</title>
-    <icon src="https://intvschedule.com/downloaded-images/abn-andhra-jyothy/abn-news.webp" />
-  </programme>
-  <programme start="20261217153000 +0530" stop="20261217160000 +0530" channel="ABNAndhraJyothy.in">
-    <title>ABN News</title>
-    <icon src="https://intvschedule.com/downloaded-images/abn-andhra-jyothy/abn-news.webp" />
-  </programme>
-  <programme start="20261217160000 +0530" stop="20261217163000 +0530" channel="ABNAndhraJyothy.in">
-    <title>ABN News</title>
-    <icon src="https://intvschedule.com/downloaded-images/abn-andhra-jyothy/abn-news.webp" />
-  </programme>
-  <programme start="20261217163000 +0530" stop="20261217170000 +0530" channel="ABNAndhraJyothy.in">
-    <title>ABN Focus</title>
-    <icon src="https://intvschedule.com/downloaded-images/abn-andhra-jyothy/abn-focus.webp" />
-  </programme>
   <programme start="20261217170000 +0530" stop="20261217173000 +0530" channel="ABNAndhraJyothy.in">
-    <title>ABN News</title>
-    <icon src="https://intvschedule.com/downloaded-images/abn-andhra-jyothy/abn-news.webp" />
+    <title>ABN News Live</title>
+    <icon src="https://intvschedule.com/downloaded-images/abn-andhra-jyothy/abn-news-live.webp" />
   </programme>
   <programme start="20261217173000 +0530" stop="20261217180000 +0530" channel="ABNAndhraJyothy.in">
     <title>Inside</title>
     <icon src="https://intvschedule.com/downloaded-images/abn-andhra-jyothy/inside.webp" />
   </programme>
   <programme start="20261217180000 +0530" stop="20261217183000 +0530" channel="ABNAndhraJyothy.in">
-    <title>ABN News</title>
-    <icon src="https://intvschedule.com/downloaded-images/abn-andhra-jyothy/abn-news.webp" />
+    <title>ABN News Live</title>
+    <icon src="https://intvschedule.com/downloaded-images/abn-andhra-jyothy/abn-news-live.webp" />
   </programme>
   <programme start="20261217183000 +0530" stop="20261217190000 +0530" channel="ABNAndhraJyothy.in">
-    <title>ABN News</title>
-    <icon src="https://intvschedule.com/downloaded-images/abn-andhra-jyothy/abn-news.webp" />
+    <title>ABN News Live</title>
+    <icon src="https://intvschedule.com/downloaded-images/abn-andhra-jyothy/abn-news-live.webp" />
   </programme>
   <programme start="20261217190000 +0530" stop="20261217193000 +0530" channel="ABNAndhraJyothy.in">
-    <title>Debate</title>
-    <icon src="https://intvschedule.com/downloaded-images/abn-andhra-jyothy/debate.webp" />
+    <title>The Debate Live</title>
+    <icon src="https://intvschedule.com/downloaded-images/abn-andhra-jyothy/the-debate-live.webp" />
   </programme>
   <programme start="20261217193000 +0530" stop="20261217200000 +0530" channel="ABNAndhraJyothy.in">
-    <title>Debate</title>
-    <icon src="https://intvschedule.com/downloaded-images/abn-andhra-jyothy/debate.webp" />
+    <title>The Debate Live</title>
+    <icon src="https://intvschedule.com/downloaded-images/abn-andhra-jyothy/the-debate-live.webp" />
   </programme>
   <programme start="20261217200000 +0530" stop="20261217203000 +0530" channel="ABNAndhraJyothy.in">
-    <title>Debate</title>
-    <icon src="https://intvschedule.com/downloaded-images/abn-andhra-jyothy/debate.webp" />
+    <title>The Debate Live</title>
+    <icon src="https://intvschedule.com/downloaded-images/abn-andhra-jyothy/the-debate-live.webp" />
   </programme>
   <programme start="20261217203000 +0530" stop="20261217210000 +0530" channel="ABNAndhraJyothy.in">
-    <title>ABN Signature</title>
-    <icon src="https://intvschedule.com/downloaded-images/abn-andhra-jyothy/abn-signature.webp" />
+    <title>ABN Signature Live</title>
+    <icon src="https://intvschedule.com/downloaded-images/abn-andhra-jyothy/abn-signature-live.webp" />
   </programme>
   <programme start="20261217210000 +0530" stop="20261217213000 +0530" channel="ABNAndhraJyothy.in">
     <title>News Dine @ Nine Live</title>
@@ -3569,18 +3689,18 @@
     <icon src="https://intvschedule.com/downloaded-images/abn-andhra-jyothy/news-dine-nine-live.webp" />
   </programme>
   <programme start="20261217220000 +0530" stop="20261217223000 +0530" channel="ABNAndhraJyothy.in">
-    <title>Red Alert</title>
-    <icon src="https://intvschedule.com/downloaded-images/abn-andhra-jyothy/red-alert.webp" />
+    <title>Citylights Live</title>
+    <icon src="https://intvschedule.com/downloaded-images/abn-andhra-jyothy/citylights-live.webp" />
   </programme>
   <programme start="20261217223000 +0530" stop="20261217230000 +0530" channel="ABNAndhraJyothy.in">
     <title>Chitrajyothy</title>
     <icon src="https://intvschedule.com/downloaded-images/abn-andhra-jyothy/chitrajyothy.webp" />
   </programme>
   <programme start="20261217230000 +0530" stop="20261217233000 +0530" channel="ABNAndhraJyothy.in">
-    <title>ABN News</title>
-    <icon src="https://intvschedule.com/downloaded-images/abn-andhra-jyothy/abn-news.webp" />
+    <title>ABN News Live</title>
+    <icon src="https://intvschedule.com/downloaded-images/abn-andhra-jyothy/abn-news-live.webp" />
   </programme>
-  <programme start="20261217233000 +0530" stop="20261217000000 +0530" channel="ABNAndhraJyothy.in">
+  <programme start="20261217233000 +0530" stop="20261218000000 +0530" channel="ABNAndhraJyothy.in">
     <title>Rapid Fire</title>
     <icon src="https://intvschedule.com/downloaded-images/abn-andhra-jyothy/rapid-fire.webp" />
   </programme>
@@ -3761,8 +3881,8 @@
     <icon src="https://intvschedule.com/downloaded-images/abp-ananda/chaak-bhanga-6-ta.webp" />
   </programme>
   <programme start="20261217190000 +0530" stop="20261217193000 +0530" channel="ABPAnanda.in">
-    <title>Chaak Bhanga 6-TA</title>
-    <icon src="https://intvschedule.com/downloaded-images/abp-ananda/chaak-bhanga-6-ta.webp" />
+    <title>7 Taye Bangla</title>
+    <icon src="https://intvschedule.com/downloaded-images/abp-ananda/7-taye-bangla.webp" />
   </programme>
   <programme start="20261217193000 +0530" stop="20261217200000 +0530" channel="ABPAnanda.in">
     <title>Saare 7 Tay Saradin</title>
@@ -3800,7 +3920,7 @@
     <title>Ananda Khabor</title>
     <icon src="https://intvschedule.com/downloaded-images/abp-ananda/ananda-khabor.webp" />
   </programme>
-  <programme start="20261217233000 +0530" stop="20261217003000 +0530" channel="ABPAnanda.in">
+  <programme start="20261217233000 +0530" stop="20261218003000 +0530" channel="ABPAnanda.in">
     <title>Ananda Khabor</title>
     <icon src="https://intvschedule.com/downloaded-images/abp-ananda/ananda-khabor.webp" />
   </programme>
@@ -3821,12 +3941,12 @@
     <icon src="https://intvschedule.com/downloaded-images/abp-asmita/hun-to-bolish.webp" />
   </programme>
   <programme start="20261217020000 +0530" stop="20261217023000 +0530" channel="ABPAsmita.in">
-    <title>The Ronak Patel Show</title>
-    <icon src="https://intvschedule.com/downloaded-images/abp-asmita/the-ronak-patel-show.webp" />
+    <title>Top 50</title>
+    <icon src="https://intvschedule.com/downloaded-images/abp-asmita/top-50.webp" />
   </programme>
   <programme start="20261217023000 +0530" stop="20261217030000 +0530" channel="ABPAsmita.in">
-    <title>The Ronak Patel Show</title>
-    <icon src="https://intvschedule.com/downloaded-images/abp-asmita/the-ronak-patel-show.webp" />
+    <title>Mudda Ni Vaat</title>
+    <icon src="https://intvschedule.com/downloaded-images/abp-asmita/mudda-ni-vaat.webp" />
   </programme>
   <programme start="20261217030000 +0530" stop="20261217033000 +0530" channel="ABPAsmita.in">
     <title>Aapani Khabar</title>
@@ -3992,7 +4112,7 @@
     <title>Top 50</title>
     <icon src="https://intvschedule.com/downloaded-images/abp-asmita/top-50.webp" />
   </programme>
-  <programme start="20261217233000 +0530" stop="20261217000000 +0530" channel="ABPAsmita.in">
+  <programme start="20261217233000 +0530" stop="20261218000000 +0530" channel="ABPAsmita.in">
     <title>Mukhbadhir Mate na Samachar</title>
     <icon src="https://intvschedule.com/downloaded-images/abp-asmita/mukhbadhir-mate-na-samachar.webp" />
   </programme>
@@ -4192,7 +4312,7 @@
     <title>Mumbai East West</title>
     <icon src="https://intvschedule.com/downloaded-images/abp-majha/mumbai-east-west.webp" />
   </programme>
-  <programme start="20261217232400 +0530" stop="20261217000000 +0530" channel="ABPMajha.in">
+  <programme start="20261217232400 +0530" stop="20261218000000 +0530" channel="ABPMajha.in">
     <title>Special Report</title>
     <icon src="https://intvschedule.com/downloaded-images/abp-majha/special-report.webp" />
   </programme>
@@ -4388,7 +4508,7 @@
     <title>Sansani</title>
     <icon src="https://intvschedule.com/downloaded-images/abp-news/sansani.webp" />
   </programme>
-  <programme start="20261217233000 +0530" stop="20261217000000 +0530" channel="ABPNews.in">
+  <programme start="20261217233000 +0530" stop="20261218000000 +0530" channel="ABPNews.in">
     <title>Special Report</title>
     <icon src="https://intvschedule.com/downloaded-images/abp-news/special-report.webp" />
   </programme>
@@ -4480,7 +4600,7 @@
     <title>Combo comedy special</title>
     <icon src="https://intvschedule.com/downloaded-images/adithya-tv/combo-comedy-special.webp" />
   </programme>
-  <programme start="20261217230000 +0530" stop="20261217000000 +0530" channel="AdithyaTV.in">
+  <programme start="20261217230000 +0530" stop="20261218000000 +0530" channel="AdithyaTV.in">
     <title>Comedy Galatta</title>
     <icon src="https://intvschedule.com/downloaded-images/adithya-tv/comedy-galatta.webp" />
   </programme>
@@ -4489,12 +4609,12 @@
     <icon src="https://intvschedule.com/downloaded-images/al-jazeera-english/news.webp" />
   </programme>
   <programme start="20261217010000 +0530" stop="20261217013000 +0530" channel="AlJazeeraEnglish.in">
-    <title>Counting the Cost</title>
-    <icon src="https://intvschedule.com/downloaded-images/al-jazeera-english/counting-the-cost.webp" />
+    <title>The Listening Post</title>
+    <icon src="https://intvschedule.com/downloaded-images/al-jazeera-english/the-listening-post.webp" />
   </programme>
   <programme start="20261217013000 +0530" stop="20261217023000 +0530" channel="AlJazeeraEnglish.in">
-    <title>Al Jazeera World</title>
-    <icon src="https://intvschedule.com/downloaded-images/al-jazeera-english/al-jazeera-world.webp" />
+    <title>Witness</title>
+    <icon src="https://intvschedule.com/downloaded-images/al-jazeera-english/witness.webp" />
   </programme>
   <programme start="20261217023000 +0530" stop="20261217033000 +0530" channel="AlJazeeraEnglish.in">
     <title>News Hour</title>
@@ -4505,8 +4625,8 @@
     <icon src="https://intvschedule.com/downloaded-images/al-jazeera-english/news.webp" />
   </programme>
   <programme start="20261217040000 +0530" stop="20261217043000 +0530" channel="AlJazeeraEnglish.in">
-    <title>Making Peace</title>
-    <icon src="https://intvschedule.com/downloaded-images/al-jazeera-english/making-peace.webp" />
+    <title>People and Power</title>
+    <icon src="https://intvschedule.com/downloaded-images/al-jazeera-english/people-and-power.webp" />
   </programme>
   <programme start="20261217043000 +0530" stop="20261217050000 +0530" channel="AlJazeeraEnglish.in">
     <title>News</title>
@@ -4521,8 +4641,8 @@
     <icon src="https://intvschedule.com/downloaded-images/al-jazeera-english/news-hour.webp" />
   </programme>
   <programme start="20261217063000 +0530" stop="20261217073000 +0530" channel="AlJazeeraEnglish.in">
-    <title>Malcolm X: Justice by Any Means</title>
-    <icon src="https://intvschedule.com/downloaded-images/al-jazeera-english/malcolm-x-justice-by-any-means.webp" />
+    <title>Al Jazeera World</title>
+    <icon src="https://intvschedule.com/downloaded-images/al-jazeera-english/al-jazeera-world.webp" />
   </programme>
   <programme start="20261217073000 +0530" stop="20261217083000 +0530" channel="AlJazeeraEnglish.in">
     <title>News Hour</title>
@@ -4533,16 +4653,16 @@
     <icon src="https://intvschedule.com/downloaded-images/al-jazeera-english/news.webp" />
   </programme>
   <programme start="20261217090000 +0530" stop="20261217093000 +0530" channel="AlJazeeraEnglish.in">
-    <title>Witness</title>
-    <icon src="https://intvschedule.com/downloaded-images/al-jazeera-english/witness.webp" />
+    <title>Making Peace</title>
+    <icon src="https://intvschedule.com/downloaded-images/al-jazeera-english/making-peace.webp" />
   </programme>
   <programme start="20261217093000 +0530" stop="20261217100000 +0530" channel="AlJazeeraEnglish.in">
     <title>News</title>
     <icon src="https://intvschedule.com/downloaded-images/al-jazeera-english/news.webp" />
   </programme>
   <programme start="20261217100000 +0530" stop="20261217103000 +0530" channel="AlJazeeraEnglish.in">
-    <title>Al Jazeera Explains</title>
-    <icon src="https://intvschedule.com/downloaded-images/al-jazeera-english/al-jazeera-explains.webp" />
+    <title>News</title>
+    <icon src="https://intvschedule.com/downloaded-images/al-jazeera-english/news.webp" />
   </programme>
   <programme start="20261217103000 +0530" stop="20261217110000 +0530" channel="AlJazeeraEnglish.in">
     <title>News</title>
@@ -4557,8 +4677,8 @@
     <icon src="https://intvschedule.com/downloaded-images/al-jazeera-english/news.webp" />
   </programme>
   <programme start="20261217120000 +0530" stop="20261217123000 +0530" channel="AlJazeeraEnglish.in">
-    <title>The Bottom Line</title>
-    <icon src="https://intvschedule.com/downloaded-images/al-jazeera-english/the-bottom-line.webp" />
+    <title>Dying Earth</title>
+    <icon src="https://intvschedule.com/downloaded-images/al-jazeera-english/dying-earth.webp" />
   </programme>
   <programme start="20261217123000 +0530" stop="20261217133000 +0530" channel="AlJazeeraEnglish.in">
     <title>News Hour</title>
@@ -4569,16 +4689,16 @@
     <icon src="https://intvschedule.com/downloaded-images/al-jazeera-english/news.webp" />
   </programme>
   <programme start="20261217140000 +0530" stop="20261217143000 +0530" channel="AlJazeeraEnglish.in">
-    <title>The Listening Post</title>
-    <icon src="https://intvschedule.com/downloaded-images/al-jazeera-english/the-listening-post.webp" />
+    <title>The Bottom Line</title>
+    <icon src="https://intvschedule.com/downloaded-images/al-jazeera-english/the-bottom-line.webp" />
   </programme>
   <programme start="20261217143000 +0530" stop="20261217150000 +0530" channel="AlJazeeraEnglish.in">
     <title>News</title>
     <icon src="https://intvschedule.com/downloaded-images/al-jazeera-english/news.webp" />
   </programme>
   <programme start="20261217150000 +0530" stop="20261217153000 +0530" channel="AlJazeeraEnglish.in">
-    <title>Making Peace</title>
-    <icon src="https://intvschedule.com/downloaded-images/al-jazeera-english/making-peace.webp" />
+    <title>People and Power</title>
+    <icon src="https://intvschedule.com/downloaded-images/al-jazeera-english/people-and-power.webp" />
   </programme>
   <programme start="20261217153000 +0530" stop="20261217163000 +0530" channel="AlJazeeraEnglish.in">
     <title>News Hour</title>
@@ -4593,8 +4713,8 @@
     <icon src="https://intvschedule.com/downloaded-images/al-jazeera-english/inside-story.webp" />
   </programme>
   <programme start="20261217173000 +0530" stop="20261217183000 +0530" channel="AlJazeeraEnglish.in">
-    <title>Al Jazeera World</title>
-    <icon src="https://intvschedule.com/downloaded-images/al-jazeera-english/al-jazeera-world.webp" />
+    <title>Witness</title>
+    <icon src="https://intvschedule.com/downloaded-images/al-jazeera-english/witness.webp" />
   </programme>
   <programme start="20261217183000 +0530" stop="20261217193000 +0530" channel="AlJazeeraEnglish.in">
     <title>NEWSHOUR: The World Now</title>
@@ -4605,8 +4725,8 @@
     <icon src="https://intvschedule.com/downloaded-images/al-jazeera-english/news.webp" />
   </programme>
   <programme start="20261217200000 +0530" stop="20261217203000 +0530" channel="AlJazeeraEnglish.in">
-    <title>Talk to Al Jazeera</title>
-    <icon src="https://intvschedule.com/downloaded-images/al-jazeera-english/talk-to-al-jazeera.webp" />
+    <title>Al Jazeera Explains</title>
+    <icon src="https://intvschedule.com/downloaded-images/al-jazeera-english/al-jazeera-explains.webp" />
   </programme>
   <programme start="20261217203000 +0530" stop="20261217213000 +0530" channel="AlJazeeraEnglish.in">
     <title>NEWSHOUR: The Wider Story</title>
@@ -4617,8 +4737,8 @@
     <icon src="https://intvschedule.com/downloaded-images/al-jazeera-english/news.webp" />
   </programme>
   <programme start="20261217220000 +0530" stop="20261217223000 +0530" channel="AlJazeeraEnglish.in">
-    <title>Dying Earth</title>
-    <icon src="https://intvschedule.com/downloaded-images/al-jazeera-english/dying-earth.webp" />
+    <title>Witness</title>
+    <icon src="https://intvschedule.com/downloaded-images/al-jazeera-english/witness.webp" />
   </programme>
   <programme start="20261217223000 +0530" stop="20261217230000 +0530" channel="AlJazeeraEnglish.in">
     <title>NEWS 30min: Lives in Focus</title>
@@ -4628,13 +4748,13 @@
     <title>Inside Story</title>
     <icon src="https://intvschedule.com/downloaded-images/al-jazeera-english/inside-story.webp" />
   </programme>
-  <programme start="20261217233000 +0530" stop="20261217003000 +0530" channel="AlJazeeraEnglish.in">
+  <programme start="20261217233000 +0530" stop="20261218003000 +0530" channel="AlJazeeraEnglish.in">
     <title>News Hour</title>
     <icon src="https://intvschedule.com/downloaded-images/al-jazeera-english/news-hour.webp" />
   </programme>
   <programme start="20261217010000 +0530" stop="20261217050000 +0530" channel="Alankar.in">
-    <title>Kia Janithila Emiti Heba</title>
-    <icon src="https://intvschedule.com/downloaded-images/alankar/kia-janithila-emiti-heba.webp" />
+    <title>Bohu Haba Emiti</title>
+    <icon src="https://intvschedule.com/downloaded-images/alankar/bohu-haba-emiti.webp" />
   </programme>
   <programme start="20261217050000 +0530" stop="20261217060000 +0530" channel="Alankar.in">
     <title>Stars Choice</title>
@@ -4657,108 +4777,60 @@
     <icon src="https://intvschedule.com/downloaded-images/alankar/alankar-hits.webp" />
   </programme>
   <programme start="20261217080000 +0530" stop="20261217110000 +0530" channel="Alankar.in">
-    <title>Puni Dekha Heba Ara Janamare</title>
-    <icon src="https://intvschedule.com/downloaded-images/alankar/puni-dekha-heba-ara-janamare.webp" />
+    <title>Suna Sansar</title>
+    <icon src="https://intvschedule.com/downloaded-images/alankar/suna-sansar.webp" />
   </programme>
   <programme start="20261217110000 +0530" stop="20261217140000 +0530" channel="Alankar.in">
-    <title>Love You Hamesha</title>
-    <icon src="https://intvschedule.com/downloaded-images/alankar/love-you-hamesha.webp" />
+    <title>Namaste Kamala Maa Go 3</title>
+    <icon src="https://intvschedule.com/downloaded-images/alankar/namaste-kamala-maa-go-3.webp" />
   </programme>
   <programme start="20261217140000 +0530" stop="20261217165000 +0530" channel="Alankar.in">
-    <title>Swyamber</title>
-    <icon src="https://intvschedule.com/downloaded-images/alankar/swyamber.webp" />
+    <title>Pushkara</title>
+    <icon src="https://intvschedule.com/downloaded-images/alankar/pushkara.webp" />
   </programme>
   <programme start="20261217165000 +0530" stop="20261217170000 +0530" channel="Alankar.in">
     <title>Tele Shopping</title>
     <icon src="https://intvschedule.com/downloaded-images/alankar/tele-shopping.webp" />
   </programme>
   <programme start="20261217170000 +0530" stop="20261217195000 +0530" channel="Alankar.in">
-    <title>Khokha Bhai</title>
-    <icon src="https://intvschedule.com/downloaded-images/alankar/khokha-bhai.webp" />
+    <title>Laxmi Purana</title>
+    <icon src="https://intvschedule.com/downloaded-images/alankar/laxmi-purana.webp" />
   </programme>
   <programme start="20261217195000 +0530" stop="20261217200000 +0530" channel="Alankar.in">
     <title>Tele Shopping</title>
     <icon src="https://intvschedule.com/downloaded-images/alankar/tele-shopping.webp" />
   </programme>
-  <programme start="20261217200000 +0530" stop="20261217010000 +0530" channel="Alankar.in">
-    <title>Barasa Ratiku Bharasa Nahi</title>
-    <icon src="https://intvschedule.com/downloaded-images/alankar/barasa-ratiku-bharasa-nahi.webp" />
+  <programme start="20261217200000 +0530" stop="20261218010000 +0530" channel="Alankar.in">
+    <title>Sahe Sahere Khela</title>
+    <icon src="https://intvschedule.com/downloaded-images/alankar/sahe-sahere-khela.webp" />
   </programme>
-  <programme start="20261217001500 +0530" stop="20261217021700 +0530" channel="ALLTimeMOVIES.in">
-    <title>Appana Preethiyalli</title>
-    <icon src="https://intvschedule.com/downloaded-images/all-time-movies/appana-preethiyalli.webp" />
+  <programme start="20261217015900 +0530" stop="20261217020000 +0530" channel="ALLTimeMOVIES.in">
+    <title>Movie To Be Announced</title>
+    <icon src="https://intvschedule.com/downloaded-images/all-time-movies/movie-to-be-announced.webp" />
   </programme>
-  <programme start="20261217021700 +0530" stop="20261217032000 +0530" channel="ALLTimeMOVIES.in">
-    <title>Padmavyooham</title>
-    <icon src="https://intvschedule.com/downloaded-images/all-time-movies/padmavyooham.webp" />
+  <programme start="20261217020000 +0530" stop="20261217060000 +0530" channel="ALLTimeMOVIES.in">
+    <title>Movie To Be Announced</title>
+    <icon src="https://intvschedule.com/downloaded-images/all-time-movies/movie-to-be-announced.webp" />
   </programme>
-  <programme start="20261217032000 +0530" stop="20261217032100 +0530" channel="ALLTimeMOVIES.in">
-    <title>Directer Cut</title>
-    <icon src="https://intvschedule.com/downloaded-images/all-time-movies/directer-cut.webp" />
+  <programme start="20261217060000 +0530" stop="20261217100000 +0530" channel="ALLTimeMOVIES.in">
+    <title>Movie To Be Announced</title>
+    <icon src="https://intvschedule.com/downloaded-images/all-time-movies/movie-to-be-announced.webp" />
   </programme>
-  <programme start="20261217032100 +0530" stop="20261217045900 +0530" channel="ALLTimeMOVIES.in">
-    <title>Rang Rasiya</title>
-    <icon src="https://intvschedule.com/downloaded-images/all-time-movies/rang-rasiya.webp" />
+  <programme start="20261217100000 +0530" stop="20261217140000 +0530" channel="ALLTimeMOVIES.in">
+    <title>Movie To Be Announced</title>
+    <icon src="https://intvschedule.com/downloaded-images/all-time-movies/movie-to-be-announced.webp" />
   </programme>
-  <programme start="20261217045900 +0530" stop="20261217062900 +0530" channel="ALLTimeMOVIES.in">
-    <title>Teleshopping</title>
-    <icon src="https://intvschedule.com/downloaded-images/all-time-movies/teleshopping.webp" />
+  <programme start="20261217140000 +0530" stop="20261217180000 +0530" channel="ALLTimeMOVIES.in">
+    <title>Movie To Be Announced</title>
+    <icon src="https://intvschedule.com/downloaded-images/all-time-movies/movie-to-be-announced.webp" />
   </programme>
-  <programme start="20261217062900 +0530" stop="20261217083000 +0530" channel="ALLTimeMOVIES.in">
-    <title>Chanakya Thanthram</title>
-    <icon src="https://intvschedule.com/downloaded-images/all-time-movies/chanakya-thanthram.webp" />
+  <programme start="20261217180000 +0530" stop="20261217220000 +0530" channel="ALLTimeMOVIES.in">
+    <title>Movie To Be Announced</title>
+    <icon src="https://intvschedule.com/downloaded-images/all-time-movies/movie-to-be-announced.webp" />
   </programme>
-  <programme start="20261217083000 +0530" stop="20261217084500 +0530" channel="ALLTimeMOVIES.in">
-    <title>Teleshopping</title>
-    <icon src="https://intvschedule.com/downloaded-images/all-time-movies/teleshopping.webp" />
-  </programme>
-  <programme start="20261217084500 +0530" stop="20261217100200 +0530" channel="ALLTimeMOVIES.in">
-    <title>Bullet Rani</title>
-    <icon src="https://intvschedule.com/downloaded-images/all-time-movies/bullet-rani.webp" />
-  </programme>
-  <programme start="20261217100200 +0530" stop="20261217101700 +0530" channel="ALLTimeMOVIES.in">
-    <title>Teleshopping</title>
-    <icon src="https://intvschedule.com/downloaded-images/all-time-movies/teleshopping.webp" />
-  </programme>
-  <programme start="20261217101700 +0530" stop="20261217110000 +0530" channel="ALLTimeMOVIES.in">
-    <title>Bullet Rani</title>
-    <icon src="https://intvschedule.com/downloaded-images/all-time-movies/bullet-rani.webp" />
-  </programme>
-  <programme start="20261217110000 +0530" stop="20261217111500 +0530" channel="ALLTimeMOVIES.in">
-    <title>Teleshopping</title>
-    <icon src="https://intvschedule.com/downloaded-images/all-time-movies/teleshopping.webp" />
-  </programme>
-  <programme start="20261217111500 +0530" stop="20261217140000 +0530" channel="ALLTimeMOVIES.in">
-    <title>Mass Masala</title>
-    <icon src="https://intvschedule.com/downloaded-images/all-time-movies/mass-masala.webp" />
-  </programme>
-  <programme start="20261217140000 +0530" stop="20261217141500 +0530" channel="ALLTimeMOVIES.in">
-    <title>Teleshopping</title>
-    <icon src="https://intvschedule.com/downloaded-images/all-time-movies/teleshopping.webp" />
-  </programme>
-  <programme start="20261217141500 +0530" stop="20261217163000 +0530" channel="ALLTimeMOVIES.in">
-    <title>Commando 3</title>
-    <icon src="https://intvschedule.com/downloaded-images/all-time-movies/commando-3.webp" />
-  </programme>
-  <programme start="20261217163000 +0530" stop="20261217164500 +0530" channel="ALLTimeMOVIES.in">
-    <title>Teleshopping</title>
-    <icon src="https://intvschedule.com/downloaded-images/all-time-movies/teleshopping.webp" />
-  </programme>
-  <programme start="20261217164500 +0530" stop="20261217190000 +0530" channel="ALLTimeMOVIES.in">
-    <title>Gorilla</title>
-    <icon src="https://intvschedule.com/downloaded-images/all-time-movies/gorilla.webp" />
-  </programme>
-  <programme start="20261217190000 +0530" stop="20261217211300 +0530" channel="ALLTimeMOVIES.in">
-    <title>Aadhavan</title>
-    <icon src="https://intvschedule.com/downloaded-images/all-time-movies/aadhavan.webp" />
-  </programme>
-  <programme start="20261217211300 +0530" stop="20261217235700 +0530" channel="ALLTimeMOVIES.in">
-    <title>Real Tevar</title>
-    <icon src="https://intvschedule.com/downloaded-images/all-time-movies/real-tevar.webp" />
-  </programme>
-  <programme start="20261217235700 +0530" stop="20261217015900 +0530" channel="ALLTimeMOVIES.in">
-    <title>Ongole Githa</title>
-    <icon src="https://intvschedule.com/downloaded-images/all-time-movies/ongole-githa.webp" />
+  <programme start="20261217220000 +0530" stop="20261218020000 +0530" channel="ALLTimeMOVIES.in">
+    <title>Movie To Be Announced</title>
+    <icon src="https://intvschedule.com/downloaded-images/all-time-movies/movie-to-be-announced.webp" />
   </programme>
   <programme start="20261217000000 +0530" stop="20261217003000 +0530" channel="AmritaTV.in">
     <title>Amrita News Middle East</title>
@@ -4777,8 +4849,8 @@
     <icon src="https://intvschedule.com/downloaded-images/amrita-tv/nila.webp" />
   </programme>
   <programme start="20261217023000 +0530" stop="20261217050000 +0530" channel="AmritaTV.in">
-    <title>Anbe Sivam</title>
-    <icon src="https://intvschedule.com/downloaded-images/amrita-tv/anbe-sivam.webp" />
+    <title>Aadhi</title>
+    <icon src="https://intvschedule.com/downloaded-images/amrita-tv/aadhi.webp" />
   </programme>
   <programme start="20261217050000 +0530" stop="20261217053000 +0530" channel="AmritaTV.in">
     <title>Amritodayam</title>
@@ -4801,8 +4873,8 @@
     <icon src="https://intvschedule.com/downloaded-images/amrita-tv/good-morning-keralam.webp" />
   </programme>
   <programme start="20261217080000 +0530" stop="20261217090000 +0530" channel="AmritaTV.in">
-    <title>Super Star Senior</title>
-    <icon src="https://intvschedule.com/downloaded-images/amrita-tv/super-star-senior.webp" />
+    <title>Amrita Sangeetham</title>
+    <icon src="https://intvschedule.com/downloaded-images/amrita-tv/amrita-sangeetham.webp" />
   </programme>
   <programme start="20261217090000 +0530" stop="20261217093000 +0530" channel="AmritaTV.in">
     <title>Dhe Pinneem</title>
@@ -4813,20 +4885,20 @@
     <icon src="https://intvschedule.com/downloaded-images/amrita-tv/nila.webp" />
   </programme>
   <programme start="20261217100000 +0530" stop="20261217130000 +0530" channel="AmritaTV.in">
-    <title>Prem Poojari</title>
-    <icon src="https://intvschedule.com/downloaded-images/amrita-tv/prem-poojari.webp" />
+    <title>Arayannegalude Veedu</title>
+    <icon src="https://intvschedule.com/downloaded-images/amrita-tv/arayannegalude-veedu.webp" />
   </programme>
   <programme start="20261217130000 +0530" stop="20261217133000 +0530" channel="AmritaTV.in">
     <title>Ucha Vartha</title>
     <icon src="https://intvschedule.com/downloaded-images/amrita-tv/ucha-vartha.webp" />
   </programme>
   <programme start="20261217133000 +0530" stop="20261217160000 +0530" channel="AmritaTV.in">
-    <title>Angamaly Diaries</title>
-    <icon src="https://intvschedule.com/downloaded-images/amrita-tv/angamaly-diaries.webp" />
+    <title>Ezra</title>
+    <icon src="https://intvschedule.com/downloaded-images/amrita-tv/ezra.webp" />
   </programme>
   <programme start="20261217160000 +0530" stop="20261217183000 +0530" channel="AmritaTV.in">
-    <title>Careful</title>
-    <icon src="https://intvschedule.com/downloaded-images/amrita-tv/careful.webp" />
+    <title>Rasam</title>
+    <icon src="https://intvschedule.com/downloaded-images/amrita-tv/rasam.webp" />
   </programme>
   <programme start="20261217183000 +0530" stop="20261217190000 +0530" channel="AmritaTV.in">
     <title>Sandhya Deepam</title>
@@ -4841,20 +4913,20 @@
     <icon src="https://intvschedule.com/downloaded-images/amrita-tv/dhe-pinneem.webp" />
   </programme>
   <programme start="20261217200000 +0530" stop="20261217210000 +0530" channel="AmritaTV.in">
-    <title>Super Star Senior</title>
-    <icon src="https://intvschedule.com/downloaded-images/amrita-tv/super-star-senior.webp" />
+    <title>Amrita Sangeetham</title>
+    <icon src="https://intvschedule.com/downloaded-images/amrita-tv/amrita-sangeetham.webp" />
   </programme>
   <programme start="20261217210000 +0530" stop="20261217220000 +0530" channel="AmritaTV.in">
-    <title>Comedy Masters</title>
-    <icon src="https://intvschedule.com/downloaded-images/amrita-tv/comedy-masters.webp" />
+    <title>Annie&#x27;s Kitchen</title>
+    <icon src="https://intvschedule.com/downloaded-images/amrita-tv/annie-s-kitchen.webp" />
   </programme>
   <programme start="20261217220000 +0530" stop="20261217230000 +0530" channel="AmritaTV.in">
     <title>Top 10 at Ten</title>
     <icon src="https://intvschedule.com/downloaded-images/amrita-tv/top-10-at-ten.webp" />
   </programme>
-  <programme start="20261217230000 +0530" stop="20261217000000 +0530" channel="AmritaTV.in">
-    <title>Super Star Senior</title>
-    <icon src="https://intvschedule.com/downloaded-images/amrita-tv/super-star-senior.webp" />
+  <programme start="20261217230000 +0530" stop="20261218000000 +0530" channel="AmritaTV.in">
+    <title>Amrita Sangeetham</title>
+    <icon src="https://intvschedule.com/downloaded-images/amrita-tv/amrita-sangeetham.webp" />
   </programme>
   <programme start="20261217000000 +0530" stop="20261217003000 +0530" channel="AssamTalks.in">
     <title>Songs</title>
@@ -4932,17 +5004,9 @@
     <title>Morning Prime</title>
     <icon src="https://intvschedule.com/downloaded-images/assam-talks/morning-prime.webp" />
   </programme>
-  <programme start="20261217093000 +0530" stop="20261217100000 +0530" channel="AssamTalks.in">
+  <programme start="20261217093000 +0530" stop="20261217110000 +0530" channel="AssamTalks.in">
     <title>Morning Prime</title>
     <icon src="https://intvschedule.com/downloaded-images/assam-talks/morning-prime.webp" />
-  </programme>
-  <programme start="20261217100000 +0530" stop="20261217103000 +0530" channel="AssamTalks.in">
-    <title>Songs</title>
-    <icon src="https://intvschedule.com/downloaded-images/assam-talks/songs.webp" />
-  </programme>
-  <programme start="20261217103000 +0530" stop="20261217110000 +0530" channel="AssamTalks.in">
-    <title>Songs</title>
-    <icon src="https://intvschedule.com/downloaded-images/assam-talks/songs.webp" />
   </programme>
   <programme start="20261217110000 +0530" stop="20261217113000 +0530" channel="AssamTalks.in">
     <title>11 Bojar Khabar</title>
@@ -5044,7 +5108,7 @@
     <title>Songs</title>
     <icon src="https://intvschedule.com/downloaded-images/assam-talks/songs.webp" />
   </programme>
-  <programme start="20261217233000 +0530" stop="20261217000000 +0530" channel="AssamTalks.in">
+  <programme start="20261217233000 +0530" stop="20261218000000 +0530" channel="AssamTalks.in">
     <title>Songs</title>
     <icon src="https://intvschedule.com/downloaded-images/assam-talks/songs.webp" />
   </programme>
@@ -5053,12 +5117,12 @@
     <icon src="https://intvschedule.com/downloaded-images/dy365/24-ghanta.webp" />
   </programme>
   <programme start="20261217003000 +0530" stop="20261217010000 +0530" channel="DY365.in">
-    <title>Siddhanta</title>
-    <icon src="https://intvschedule.com/downloaded-images/dy365/siddhanta.webp" />
+    <title>The Truth</title>
+    <icon src="https://intvschedule.com/downloaded-images/dy365/the-truth.webp" />
   </programme>
   <programme start="20261217010000 +0530" stop="20261217013000 +0530" channel="DY365.in">
-    <title>Siddhanta</title>
-    <icon src="https://intvschedule.com/downloaded-images/dy365/siddhanta.webp" />
+    <title>The Truth</title>
+    <icon src="https://intvschedule.com/downloaded-images/dy365/the-truth.webp" />
   </programme>
   <programme start="20261217013000 +0530" stop="20261217020000 +0530" channel="DY365.in">
     <title>6 pm Prime Time</title>
@@ -5169,12 +5233,12 @@
     <icon src="https://intvschedule.com/downloaded-images/dy365/mid-day-express.webp" />
   </programme>
   <programme start="20261217150000 +0530" stop="20261217153000 +0530" channel="DY365.in">
-    <title>Siddhanta</title>
-    <icon src="https://intvschedule.com/downloaded-images/dy365/siddhanta.webp" />
+    <title>The Truth</title>
+    <icon src="https://intvschedule.com/downloaded-images/dy365/the-truth.webp" />
   </programme>
   <programme start="20261217153000 +0530" stop="20261217161000 +0530" channel="DY365.in">
-    <title>Siddhanta</title>
-    <icon src="https://intvschedule.com/downloaded-images/dy365/siddhanta.webp" />
+    <title>The Truth</title>
+    <icon src="https://intvschedule.com/downloaded-images/dy365/the-truth.webp" />
   </programme>
   <programme start="20261217161000 +0530" stop="20261217163000 +0530" channel="DY365.in">
     <title>Afternoon Prime</title>
@@ -5209,12 +5273,12 @@
     <icon src="https://intvschedule.com/downloaded-images/dy365/xandhiya-7.webp" />
   </programme>
   <programme start="20261217194500 +0530" stop="20261217203000 +0530" channel="DY365.in">
-    <title>The Truth</title>
-    <icon src="https://intvschedule.com/downloaded-images/dy365/the-truth.webp" />
+    <title>DY Bixesh</title>
+    <icon src="https://intvschedule.com/downloaded-images/dy365/dy-bixesh.webp" />
   </programme>
   <programme start="20261217203000 +0530" stop="20261217210000 +0530" channel="DY365.in">
-    <title>The Truth</title>
-    <icon src="https://intvschedule.com/downloaded-images/dy365/the-truth.webp" />
+    <title>DY Bixesh</title>
+    <icon src="https://intvschedule.com/downloaded-images/dy365/dy-bixesh.webp" />
   </programme>
   <programme start="20261217210000 +0530" stop="20261217213000 +0530" channel="DY365.in">
     <title>24 Ghanta</title>
@@ -5236,7 +5300,7 @@
     <title>Nixar Khobor</title>
     <icon src="https://intvschedule.com/downloaded-images/dy365/nixar-khobor.webp" />
   </programme>
-  <programme start="20261217233000 +0530" stop="20261217000000 +0530" channel="DY365.in">
+  <programme start="20261217233000 +0530" stop="20261218000000 +0530" channel="DY365.in">
     <title>24 Ghanta</title>
     <icon src="https://intvschedule.com/downloaded-images/dy365/24-ghanta.webp" />
   </programme>
@@ -5400,7 +5464,7 @@
     <title>Good Luck Today</title>
     <icon src="https://intvschedule.com/downloaded-images/good-news/good-luck-today.webp" />
   </programme>
-  <programme start="20261217234000 +0530" stop="20261217000000 +0530" channel="GoodNewsToday.in">
+  <programme start="20261217234000 +0530" stop="20261218000000 +0530" channel="GoodNewsToday.in">
     <title>Advt</title>
     <icon src="https://intvschedule.com/downloaded-images/good-news/advt.webp" />
   </programme>
@@ -5425,7 +5489,7 @@
     <icon src="https://intvschedule.com/downloaded-images/india-today/burning-question.webp" />
   </programme>
   <programme start="20261217100000 +0530" stop="20261217110000 +0530" channel="IndiaToday.in">
-    <title>India's Agenda</title>
+    <title>India&#x27;s Agenda</title>
     <icon src="https://intvschedule.com/downloaded-images/india-today/india-s-agenda.webp" />
   </programme>
   <programme start="20261217110000 +0530" stop="20261217120000 +0530" channel="IndiaToday.in">
@@ -5484,7 +5548,7 @@
     <title>11 Live</title>
     <icon src="https://intvschedule.com/downloaded-images/india-today/11-live.webp" />
   </programme>
-  <programme start="20261217233000 +0530" stop="20261217000000 +0530" channel="IndiaToday.in">
+  <programme start="20261217233000 +0530" stop="20261218000000 +0530" channel="IndiaToday.in">
     <title>In Da Club</title>
     <icon src="https://intvschedule.com/downloaded-images/india-today/in-da-club.webp" />
   </programme>
@@ -5605,12 +5669,12 @@
     <icon src="https://intvschedule.com/downloaded-images/jonack-tv/movie-to-be-announced.webp" />
   </programme>
   <programme start="20261217143000 +0530" stop="20261217150000 +0530" channel="JonackTV.in">
-    <title>Mur pakghar</title>
-    <icon src="https://intvschedule.com/downloaded-images/jonack-tv/mur-pakghar.webp" />
+    <title>Movie To Be Announced</title>
+    <icon src="https://intvschedule.com/downloaded-images/jonack-tv/movie-to-be-announced.webp" />
   </programme>
   <programme start="20261217150000 +0530" stop="20261217153000 +0530" channel="JonackTV.in">
-    <title>Mur pakghar</title>
-    <icon src="https://intvschedule.com/downloaded-images/jonack-tv/mur-pakghar.webp" />
+    <title>Movie To Be Announced</title>
+    <icon src="https://intvschedule.com/downloaded-images/jonack-tv/movie-to-be-announced.webp" />
   </programme>
   <programme start="20261217153000 +0530" stop="20261217160000 +0530" channel="JonackTV.in">
     <title>Raagini MMS</title>
@@ -5676,7 +5740,7 @@
     <title>Tathastu</title>
     <icon src="https://intvschedule.com/downloaded-images/jonack-tv/tathastu.webp" />
   </programme>
-  <programme start="20261217233000 +0530" stop="20261217000000 +0530" channel="JonackTV.in">
+  <programme start="20261217233000 +0530" stop="20261218000000 +0530" channel="JonackTV.in">
     <title>Raagini MMS</title>
     <icon src="https://intvschedule.com/downloaded-images/jonack-tv/raagini-mms.webp" />
   </programme>
