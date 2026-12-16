@@ -23,7 +23,7 @@ https://n18syndication.akamaized.net/bpk-tv/News18_Assam_North_East_NW18_MOB/out
 https://mumt01.tangotv.in/O5aw8Zn3NEWSLIVE24X7/index.m3u8
 #EXTINF:-1 tvg-id="NKTV24x7.in" tvg-name="NK TV 24x7" tvg-logo="https://ik.imagekit.io/settopboxfta/NK_TV_Plus.png" tvg-country="IN" tvg-language="Assamese" group-title="News",NK TV 24x7
 https://stream.ottlive.co.in/nktv/index.m3u8
-#EXTINF:-1 tvg-id="PearTV.in" tvg-name="Pear TV" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_PEARS_TV/images/LOGO_HD/image.png" tvg-country="IN" tvg-language="Assamese" group-title="Entertainment",Pear TV
+#EXTINF:-1 tvg-id="PearTV.in" tvg-name="Pear TV" tvg-logo="https://ik.imagekit.io/settopboxfta/Pear_TV.png" tvg-country="IN" tvg-language="Assamese" group-title="Entertainment",Pear TV
 https://fta.ektv.in/live/695/master.m3u8
 #EXTINF:-1 tvg-id="PragNews.in" tvg-name="Prag News" tvg-logo="https://ik.imagekit.io/settopboxfta/Prag_News.png" tvg-country="IN" tvg-language="Assamese" group-title="News",Prag News
 https://d1msejlow1t3l4.cloudfront.net/fta/pragnews/playlist.m3u8
