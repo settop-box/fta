@@ -9,6 +9,66 @@ import gzip
 # ==========================================
 CHANNELS = [
     {
+        "id": "AndPictures.in",
+        "name": "& Pictures",
+        "logo": "https://intvschedule.com",
+        "url": "https://intvschedule.com/channel/and-pictures/"
+    },
+    {
+        "id": "AndFlixHD.in",
+        "name": "&flix HD",
+        "logo": "https://intvschedule.com",
+        "url": "https://intvschedule.com/channel/and-flix-hd/"
+    },
+    {
+        "id": "AndTV.in",
+        "name": "&TV",
+        "logo": "https://intvschedule.com",
+        "url": "https://intvschedule.com/channel/and-tv/"
+    },
+    {
+        "id": "10TV.in",
+        "name": "10TV",
+        "logo": "https://intvschedule.com",
+        "url": "https://intvschedule.com/channel/10tv/"
+    },
+    {
+        "id": "4TVNews.in",
+        "name": "4TV News",
+        "logo": "https://intvschedule.com",
+        "url": "https://intvschedule.com/channel/4tv-news/"
+    },
+    {
+        "id": "9XJhakaas.in",
+        "name": "9X Jhakaas",
+        "logo": "https://intvschedule.com",
+        "url": "https://intvschedule.com/channel/9x-jhakaas/"
+    },
+    {
+        "id": "9XTashan.in",
+        "name": "9X Tashan",
+        "logo": "https://intvschedule.com",
+        "url": "https://intvschedule.com/channel/9x-tashan/"
+    },
+    {
+        "id": "9XM.in",
+        "name": "9XM",
+        "logo": "https://intvschedule.com",
+        "url": "https://intvschedule.com/channel/9xm/"
+    },
+    {
+        "id": "Aadinath.in",
+        "name": "Aadinath",
+        "logo": "https://intvschedule.com",
+        "url": "https://intvschedule.com/channel/aadinath/"
+    },
+    {
+        "id": "AajKiKhabar.in",
+        "name": "Aaj Ki Khabar",
+        "logo": "https://intvschedule.com",
+        "url": "https://intvschedule.com/channel/aaj-ki-khabar/"
+    },
+    {
         "id": "AajTak.in",
         "name": "Aaj Tak HD",
         "logo": "https://ik.imagekit.io/settopboxfta/Aaj_Tak_HD.png",
@@ -19,6 +79,108 @@ CHANNELS = [
         "name": "Aaj Tak",
         "logo": "https://ik.imagekit.io/settopboxfta/Aaj_Tak.png",
         "url": "https://intvschedule.com/channel/aaj-tak/"
+    },
+    {
+        "id": "AakashAath.in",
+        "name": "Aakash Aath",
+        "logo": "https://intvschedule.com",
+        "url": "https://intvschedule.com/channel/aakash-aath/"
+    },
+    {
+        "id": "AasthaBhajan.in",
+        "name": "Aastha Bhajan",
+        "logo": "https://intvschedule.com",
+        "url": "https://intvschedule.com/channel/aastha-bhajan/"
+    },
+    {
+        "id": "AasthaGujarati.in",
+        "name": "Aastha Gujarati",
+        "logo": "https://intvschedule.com",
+        "url": "https://intvschedule.com/channel/aastha-gujarati/"
+    },
+    {
+        "id": "AasthaKannada.in",
+        "name": "Aastha Kannada",
+        "logo": "https://intvschedule.com",
+        "url": "https://intvschedule.com/channel/aastha-kannada/"
+    },
+    {
+        "id": "AasthaTelugu.in",
+        "name": "Aastha Telugu",
+        "logo": "https://intvschedule.com",
+        "url": "https://intvschedule.com/channel/aastha-telugu/"
+    },
+    {
+        "id": "AasthaTV.in",
+        "name": "Aastha TV",
+        "logo": "https://intvschedule.com",
+        "url": "https://intvschedule.com/channel/aastha/"
+    },
+    {
+        "id": "ABCAustralia.in",
+        "name": "ABC Australia",
+        "logo": "https://intvschedule.com",
+        "url": "https://intvschedule.com/channel/abc-australia/"
+    },
+    {
+        "id": "ABNAndhraJyothy.in",
+        "name": "ABN Andhra Jyothy",
+        "logo": "https://intvschedule.com",
+        "url": "https://intvschedule.com/channel/abn-andhra-jyothy/"
+    },
+    {
+        "id": "ABPAnanda.in",
+        "name": "ABP Ananda",
+        "logo": "https://intvschedule.com",
+        "url": "https://intvschedule.com/channel/abp-ananda/"
+    },
+    {
+        "id": "ABPAsmita.in",
+        "name": "ABP Asmita",
+        "logo": "https://intvschedule.com",
+        "url": "https://intvschedule.com/channel/abp-asmita/"
+    },
+    {
+        "id": "ABPMajha.in",
+        "name": "ABP Majha",
+        "logo": "https://intvschedule.com",
+        "url": "https://intvschedule.com/channel/abp-majha/"
+    },
+    {
+        "id": "ABPNews.in",
+        "name": "ABP News",
+        "logo": "https://intvschedule.com",
+        "url": "https://intvschedule.com/channel/abp-news/"
+    },
+    {
+        "id": "AdithyaTV.in",
+        "name": "Adithya TV",
+        "logo": "https://intvschedule.com",
+        "url": "https://intvschedule.com/channel/adithya-tv/"
+    },
+    {
+        "id": "AlJazeeraEnglish.in",
+        "name": "Al Jazeera English",
+        "logo": "https://intvschedule.com",
+        "url": "https://intvschedule.com/channel/al-jazeera-english/"
+    },
+    {
+        "id": "Alankar.in",
+        "name": "Alankar",
+        "logo": "https://intvschedule.com",
+        "url": "https://intvschedule.com/channel/alankar/"
+    },
+    {
+        "id": "ALLTimeMOVIES.in",
+        "name": "ALL Time MOVIES",
+        "logo": "https://intvschedule.com",
+        "url": "https://intvschedule.com/channel/all-time-movies/"
+    },
+    {
+        "id": "AmritaTV.in",
+        "name": "Amrita TV",
+        "logo": "https://intvschedule.com",
+        "url": "https://intvschedule.com/channel/amrita-tv/"
     },
     {
         "id": "AssamTalks.in",
