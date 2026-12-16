@@ -17,7 +17,7 @@ CHANNELS = [
     {
         "id": "AndFlixHD.in",
         "name": "&flix HD",
-        "logo": "https://intvschedule.com",
+        "logo": "https://ik.imagekit.io/settopboxfta/And_Flix_HD.png",
         "url": "https://intvschedule.com/channel/and-flix-hd/"
     },
     {
@@ -161,7 +161,7 @@ CHANNELS = [
     {
         "id": "AdithyaTV.in",
         "name": "Adithya TV",
-        "logo": "https://intvschedule.com",
+        "logo": "https://ik.imagekit.io/settopboxfta/Adithya_TV.png",
         "url": "https://intvschedule.com/channel/adithya-tv/"
     },
     {
