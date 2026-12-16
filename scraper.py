@@ -10,27 +10,45 @@ import gzip
 CHANNELS = [
     {
         "id": "aajtak.in",
-        "name": "Aaj Tak",
-        "logo": "https://i.ibb.co/1t35k56t/Aaj-Tak.png",
+        "name": "Aaj Tak HD",
+        "logo": "https://ik.imagekit.io/settopboxfta/Aaj_Tak_HD.png",
         "url": "https://intvschedule.com/channel/aaj-tak/"
     },
     {
         "id": "aajtak.in",
-        "name": "Aaj Tak HD",
-        "logo": "https://i.ibb.co/S76GBpfv/Aaj-Tak-HD.png",
+        "name": "Aaj Tak",
+        "logo": "https://ik.imagekit.io/settopboxfta/Aaj_Tak.png",
         "url": "https://intvschedule.com/channel/aaj-tak/"
+    },
+    {
+        "id": "assamtalks.in",
+        "name": "Assam Talks",
+        "logo": "https://ik.imagekit.io/settopboxfta/Assam_Talks.png",
+        "url": "https://intvschedule.com/channel/assam-talks/"
+    },
+    {
+        "id": "dy365.in",
+        "name": "DY365",
+        "logo": "https://ik.imagekit.io/settopboxfta/DY_365.png",
+        "url": "https://intvschedule.com/channel/dy365/"
     },
     {
         "id": "goodnewstoday.in",
         "name": "Good News Today",
-        "logo": "https://i.ibb.co/KcpQ05xh/Good-News-Today.png",
+        "logo": "https://ik.imagekit.io/settopboxfta/Good_News_Today.png",
         "url": "https://intvschedule.com/channel/good-news/"
     },
     {
         "id": "indiatoday.in",
         "name": "India Today",
-        "logo": "https://i.ibb.co/BHDMKL98/India-Today.png",
+        "logo": "https://ik.imagekit.io/settopboxfta/India_Today.png",
         "url": "https://intvschedule.com/channel/india-today/"
+    },
+    {
+        "id": "jonacktv.in",
+        "name": "Jonack TV",
+        "logo": "https://ik.imagekit.io/settopboxfta/Jonack.png",
+        "url": "https://intvschedule.com/channel/jonack-tv/"
     }
     
 ]
