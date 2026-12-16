@@ -29,7 +29,7 @@ CHANNELS = [
     {
         "id": "10TV.in",
         "name": "10TV",
-        "logo": "https://intvschedule.com",
+        "logo": "https://ik.imagekit.io/settopboxfta/10_TV.png",
         "url": "https://intvschedule.com/channel/10tv/"
     },
     {
@@ -83,7 +83,7 @@ CHANNELS = [
     {
         "id": "AakashAath.in",
         "name": "Aakash Aath",
-        "logo": "https://intvschedule.com",
+        "logo": "https://ik.imagekit.io/settopboxfta/Aakash_Aath.png",
         "url": "https://intvschedule.com/channel/aakash-aath/"
     },
     {
