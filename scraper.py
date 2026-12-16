@@ -125,7 +125,7 @@ CHANNELS = [
     {
         "id": "ABCAustralia.in",
         "name": "ABC Australia",
-        "logo": "https://intvschedule.com",
+        "logo": "https://ik.imagekit.io/settopboxfta/ABC_News_Australia.png",
         "url": "https://intvschedule.com/channel/abc-australia/"
     },
     {
@@ -167,13 +167,13 @@ CHANNELS = [
     {
         "id": "AlJazeeraEnglish.in",
         "name": "Al Jazeera English",
-        "logo": "https://intvschedule.com",
+        "logo": "https://ik.imagekit.io/settopboxfta/Aljazeera.png",
         "url": "https://intvschedule.com/channel/al-jazeera-english/"
     },
     {
         "id": "Alankar.in",
         "name": "Alankar",
-        "logo": "https://intvschedule.com",
+        "logo": "https://ik.imagekit.io/settopboxfta/Alankar.png",
         "url": "https://intvschedule.com/channel/alankar/"
     },
     {
@@ -185,7 +185,7 @@ CHANNELS = [
     {
         "id": "AmritaTV.in",
         "name": "Amrita TV",
-        "logo": "https://intvschedule.com",
+        "logo": "https://ik.imagekit.io/settopboxfta/Amrita_TV.png",
         "url": "https://intvschedule.com/channel/amrita-tv/"
     },
     {
