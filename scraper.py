@@ -3,6 +3,7 @@ from bs4 import BeautifulSoup
 from datetime import datetime, timezone, timedelta
 import re
 import gzip
+import html
 
 # ==========================================
 # YAHAN NAYE CHANNELS ADD KAREIN
@@ -218,23 +219,25 @@ CHANNELS = [
         "logo": "https://ik.imagekit.io/settopboxfta/Jonack.png",
         "url": "https://intvschedule.com/channel/jonack-tv/"
     }
-    
 ]
+
+def xml_escape(text):
+    return html.escape(str(text), quote=True)
 
 headers = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
 }
 
 ist = timezone(timedelta(hours=5, minutes=30))
-today_str = datetime.now(ist).strftime("%Y%m%d")
+default_date = datetime.now(ist).date()
 
-xml = ['<?xml version="1.0" encoding="UTF-8"?>', '<tv>']
+xml = ['<?xml version="1.0" encoding="UTF-8"?>', '<tv generator-info-name="CustomEPG">']
 
-# 1. Sabhi Channels aur unke Logos XML mein add karna
+# 1. Sabhi Channels aur unke Logos XML mein add karna (escaped & symbol ke saath)
 for ch in CHANNELS:
-    xml.append(f'  <channel id="{ch["id"]}">')
-    xml.append(f'    <display-name>{ch["name"]}</display-name>')
-    xml.append(f'    <icon src="{ch["logo"]}" />')
+    xml.append(f'  <channel id="{xml_escape(ch["id"])}">')
+    xml.append(f'    <display-name>{xml_escape(ch["name"])}</display-name>')
+    xml.append(f'    <icon src="{xml_escape(ch["logo"])}" />')
     xml.append('  </channel>')
 
 # 2. Har Channel ka Schedule aur Program Pics nikalna
@@ -243,7 +246,6 @@ for ch in CHANNELS:
         res = requests.get(ch["url"], headers=headers, timeout=15)
         soup = BeautifulSoup(res.text, "html.parser")
         
-        # Page ke saare program images (downloaded-images) ka map banana
         prog_pics = {}
         for img in soup.find_all("img"):
             alt = img.get("alt", "").strip()
@@ -252,6 +254,14 @@ for ch in CHANNELS:
                 prog_pics[alt] = src
 
         full_text = "\n".join([line.strip() for line in soup.get_text("\n").split("\n") if line.strip()])
+        
+        # Page par likhi date extract karna (e.g., Schedule ( December 16, 2026))
+        date_match = re.search(r"Schedule\s*\(\s*([A-Za-z]+\s+\d{1,2},\s+\d{4})\s*\)", full_text)
+        if date_match:
+            base_date = datetime.strptime(date_match.group(1), "%B %d, %Y").date()
+        else:
+            base_date = default_date
+
         pattern = re.compile(r"(\d{2}:\d{2}\s*[AP]M)\s*-\s*(\d{2}:\d{2}\s*[AP]M)\s*\n+([^\n]+)")
         matches = pattern.findall(full_text)
 
@@ -260,33 +270,14 @@ for ch in CHANNELS:
                 s_clean = re.sub(r"\s+", " ", start_raw.strip())
                 e_clean = re.sub(r"\s+", " ", end_raw.strip())
                 
-                t_start = datetime.strptime(s_clean, "%I:%M %p").strftime("%H%M%S")
-                t_end = datetime.strptime(e_clean, "%I:%M %p").strftime("%H%M%S")
+                t_start_obj = datetime.strptime(s_clean, "%I:%M %p").time()
+                t_end_obj = datetime.strptime(e_clean, "%I:%M %p").time()
                 
-                safe_title = title.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
-                # Agar show ki pic mile toh woh lagayein, warna channel logo lagayein
-                pic_url = prog_pics.get(title.strip(), ch["logo"])
+                dt_start = datetime.combine(base_date, t_start_obj)
+                dt_end = datetime.combine(base_date, t_end_obj)
                 
-                xml.append(f'  <programme start="{today_str}{t_start} +0530" stop="{today_str}{t_end} +0530" channel="{ch["id"]}">')
-                xml.append(f'    <title>{safe_title}</title>')
-                xml.append(f'    <icon src="{pic_url}" />')
-                xml.append('  </programme>')
-            except Exception:
-                continue
+                # Agar show raat 12 baje ke baad khatam ho raha hai toh agle din ki date lagayein
+                if dt_end <= dt_start:
+                    dt_end += timedelta(days=1)
 
-        print(f"Total {len(matches)} programs added for {ch['name']}")
-    except Exception as e:
-        print(f"Error fetching {ch['name']}: {e}")
-
-xml.append('</tv>')
-final_xml = "\n".join(xml)
-
-# 1. epg.xml save karna
-with open("epg.xml", "w", encoding="utf-8") as f:
-    f.write(final_xml)
-
-# 2. epg.xml.gz save karna (same data)
-with gzip.open("epg.xml.gz", "wb") as f_gz:
-    f_gz.write(final_xml.encode("utf-8"))
-
-
+                
