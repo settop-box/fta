@@ -1,20 +1,32 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <tv>
   <channel id="aajtak.in">
-    <display-name>Aaj Tak</display-name>
-    <icon src="https://i.ibb.co/1t35k56t/Aaj-Tak.png" />
+    <display-name>Aaj Tak HD</display-name>
+    <icon src="https://ik.imagekit.io/settopboxfta/Aaj_Tak_HD.png" />
   </channel>
   <channel id="aajtak.in">
-    <display-name>Aaj Tak HD</display-name>
-    <icon src="https://i.ibb.co/S76GBpfv/Aaj-Tak-HD.png" />
+    <display-name>Aaj Tak</display-name>
+    <icon src="https://ik.imagekit.io/settopboxfta/Aaj_Tak.png" />
+  </channel>
+  <channel id="assamtalks.in">
+    <display-name>Assam Talks</display-name>
+    <icon src="https://ik.imagekit.io/settopboxfta/Assam_Talks.png" />
+  </channel>
+  <channel id="dy365.in">
+    <display-name>DY365</display-name>
+    <icon src="https://ik.imagekit.io/settopboxfta/DY_365.png" />
   </channel>
   <channel id="goodnewstoday.in">
     <display-name>Good News Today</display-name>
-    <icon src="https://i.ibb.co/KcpQ05xh/Good-News-Today.png" />
+    <icon src="https://ik.imagekit.io/settopboxfta/Good_News_Today.png" />
   </channel>
   <channel id="indiatoday.in">
     <display-name>India Today</display-name>
-    <icon src="https://i.ibb.co/BHDMKL98/India-Today.png" />
+    <icon src="https://ik.imagekit.io/settopboxfta/India_Today.png" />
+  </channel>
+  <channel id="jonacktv.in">
+    <display-name>Jonack TV</display-name>
+    <icon src="https://ik.imagekit.io/settopboxfta/Jonack.png" />
   </channel>
   <programme start="20261216000000 +0530" stop="20261216001000 +0530" channel="aajtak.in">
     <title>Non-Stop 100</title>
@@ -487,6 +499,390 @@
   <programme start="20261216233500 +0530" stop="20261216000000 +0530" channel="aajtak.in">
     <title>Mumbai Metro</title>
     <icon src="https://intvschedule.com/downloaded-images/aaj-tak/mumbai-metro.webp" />
+  </programme>
+  <programme start="20261216000000 +0530" stop="20261216003000 +0530" channel="assamtalks.in">
+    <title>Songs</title>
+    <icon src="https://intvschedule.com/downloaded-images/assam-talks/songs.webp" />
+  </programme>
+  <programme start="20261216003000 +0530" stop="20261216010000 +0530" channel="assamtalks.in">
+    <title>Songs</title>
+    <icon src="https://intvschedule.com/downloaded-images/assam-talks/songs.webp" />
+  </programme>
+  <programme start="20261216010000 +0530" stop="20261216013000 +0530" channel="assamtalks.in">
+    <title>Songs</title>
+    <icon src="https://intvschedule.com/downloaded-images/assam-talks/songs.webp" />
+  </programme>
+  <programme start="20261216013000 +0530" stop="20261216020000 +0530" channel="assamtalks.in">
+    <title>Songs</title>
+    <icon src="https://intvschedule.com/downloaded-images/assam-talks/songs.webp" />
+  </programme>
+  <programme start="20261216020000 +0530" stop="20261216023000 +0530" channel="assamtalks.in">
+    <title>Songs</title>
+    <icon src="https://intvschedule.com/downloaded-images/assam-talks/songs.webp" />
+  </programme>
+  <programme start="20261216023000 +0530" stop="20261216030000 +0530" channel="assamtalks.in">
+    <title>Songs</title>
+    <icon src="https://intvschedule.com/downloaded-images/assam-talks/songs.webp" />
+  </programme>
+  <programme start="20261216030000 +0530" stop="20261216033000 +0530" channel="assamtalks.in">
+    <title>Songs</title>
+    <icon src="https://intvschedule.com/downloaded-images/assam-talks/songs.webp" />
+  </programme>
+  <programme start="20261216033000 +0530" stop="20261216040000 +0530" channel="assamtalks.in">
+    <title>Songs</title>
+    <icon src="https://intvschedule.com/downloaded-images/assam-talks/songs.webp" />
+  </programme>
+  <programme start="20261216040000 +0530" stop="20261216043000 +0530" channel="assamtalks.in">
+    <title>Songs</title>
+    <icon src="https://intvschedule.com/downloaded-images/assam-talks/songs.webp" />
+  </programme>
+  <programme start="20261216043000 +0530" stop="20261216050000 +0530" channel="assamtalks.in">
+    <title>Songs</title>
+    <icon src="https://intvschedule.com/downloaded-images/assam-talks/songs.webp" />
+  </programme>
+  <programme start="20261216050000 +0530" stop="20261216053000 +0530" channel="assamtalks.in">
+    <title>Songs</title>
+    <icon src="https://intvschedule.com/downloaded-images/assam-talks/songs.webp" />
+  </programme>
+  <programme start="20261216053000 +0530" stop="20261216060000 +0530" channel="assamtalks.in">
+    <title>Songs</title>
+    <icon src="https://intvschedule.com/downloaded-images/assam-talks/songs.webp" />
+  </programme>
+  <programme start="20261216060000 +0530" stop="20261216063000 +0530" channel="assamtalks.in">
+    <title>Songs</title>
+    <icon src="https://intvschedule.com/downloaded-images/assam-talks/songs.webp" />
+  </programme>
+  <programme start="20261216063000 +0530" stop="20261216070000 +0530" channel="assamtalks.in">
+    <title>Songs</title>
+    <icon src="https://intvschedule.com/downloaded-images/assam-talks/songs.webp" />
+  </programme>
+  <programme start="20261216070000 +0530" stop="20261216073000 +0530" channel="assamtalks.in">
+    <title>Songs</title>
+    <icon src="https://intvschedule.com/downloaded-images/assam-talks/songs.webp" />
+  </programme>
+  <programme start="20261216073000 +0530" stop="20261216080000 +0530" channel="assamtalks.in">
+    <title>Songs</title>
+    <icon src="https://intvschedule.com/downloaded-images/assam-talks/songs.webp" />
+  </programme>
+  <programme start="20261216080000 +0530" stop="20261216083000 +0530" channel="assamtalks.in">
+    <title>Puar Rodali</title>
+    <icon src="https://intvschedule.com/downloaded-images/assam-talks/puar-rodali.webp" />
+  </programme>
+  <programme start="20261216083000 +0530" stop="20261216090000 +0530" channel="assamtalks.in">
+    <title>Puar Rodali</title>
+    <icon src="https://intvschedule.com/downloaded-images/assam-talks/puar-rodali.webp" />
+  </programme>
+  <programme start="20261216090000 +0530" stop="20261216093000 +0530" channel="assamtalks.in">
+    <title>Morning Prime</title>
+    <icon src="https://intvschedule.com/downloaded-images/assam-talks/morning-prime.webp" />
+  </programme>
+  <programme start="20261216093000 +0530" stop="20261216100000 +0530" channel="assamtalks.in">
+    <title>Morning Prime</title>
+    <icon src="https://intvschedule.com/downloaded-images/assam-talks/morning-prime.webp" />
+  </programme>
+  <programme start="20261216100000 +0530" stop="20261216103000 +0530" channel="assamtalks.in">
+    <title>Songs</title>
+    <icon src="https://intvschedule.com/downloaded-images/assam-talks/songs.webp" />
+  </programme>
+  <programme start="20261216103000 +0530" stop="20261216110000 +0530" channel="assamtalks.in">
+    <title>Songs</title>
+    <icon src="https://intvschedule.com/downloaded-images/assam-talks/songs.webp" />
+  </programme>
+  <programme start="20261216110000 +0530" stop="20261216113000 +0530" channel="assamtalks.in">
+    <title>11 Bojar Khabar</title>
+    <icon src="https://intvschedule.com/downloaded-images/assam-talks/11-bojar-khabar.webp" />
+  </programme>
+  <programme start="20261216113000 +0530" stop="20261216120000 +0530" channel="assamtalks.in">
+    <title>11 Bojar Khabar</title>
+    <icon src="https://intvschedule.com/downloaded-images/assam-talks/11-bojar-khabar.webp" />
+  </programme>
+  <programme start="20261216120000 +0530" stop="20261216123000 +0530" channel="assamtalks.in">
+    <title>Khabor Duporiya</title>
+    <icon src="https://intvschedule.com/downloaded-images/assam-talks/khabor-duporiya.webp" />
+  </programme>
+  <programme start="20261216123000 +0530" stop="20261216130000 +0530" channel="assamtalks.in">
+    <title>Khabor Duporiya</title>
+    <icon src="https://intvschedule.com/downloaded-images/assam-talks/khabor-duporiya.webp" />
+  </programme>
+  <programme start="20261216130000 +0530" stop="20261216133000 +0530" channel="assamtalks.in">
+    <title>Special Program</title>
+    <icon src="https://intvschedule.com/downloaded-images/assam-talks/special-program.webp" />
+  </programme>
+  <programme start="20261216133000 +0530" stop="20261216140000 +0530" channel="assamtalks.in">
+    <title>Special Program</title>
+    <icon src="https://intvschedule.com/downloaded-images/assam-talks/special-program.webp" />
+  </programme>
+  <programme start="20261216140000 +0530" stop="20261216143000 +0530" channel="assamtalks.in">
+    <title>Khabar 2 Bojar</title>
+    <icon src="https://intvschedule.com/downloaded-images/assam-talks/khabar-2-bojar.webp" />
+  </programme>
+  <programme start="20261216143000 +0530" stop="20261216150000 +0530" channel="assamtalks.in">
+    <title>Khabar 2 Bojar</title>
+    <icon src="https://intvschedule.com/downloaded-images/assam-talks/khabar-2-bojar.webp" />
+  </programme>
+  <programme start="20261216150000 +0530" stop="20261216153000 +0530" channel="assamtalks.in">
+    <title>Special Program</title>
+    <icon src="https://intvschedule.com/downloaded-images/assam-talks/special-program.webp" />
+  </programme>
+  <programme start="20261216153000 +0530" stop="20261216160000 +0530" channel="assamtalks.in">
+    <title>Special Program</title>
+    <icon src="https://intvschedule.com/downloaded-images/assam-talks/special-program.webp" />
+  </programme>
+  <programme start="20261216160000 +0530" stop="20261216163000 +0530" channel="assamtalks.in">
+    <title>Prime Daily</title>
+    <icon src="https://intvschedule.com/downloaded-images/assam-talks/prime-daily.webp" />
+  </programme>
+  <programme start="20261216163000 +0530" stop="20261216170000 +0530" channel="assamtalks.in">
+    <title>Prime Daily</title>
+    <icon src="https://intvschedule.com/downloaded-images/assam-talks/prime-daily.webp" />
+  </programme>
+  <programme start="20261216170000 +0530" stop="20261216173000 +0530" channel="assamtalks.in">
+    <title>Kolapristha</title>
+    <icon src="https://intvschedule.com/downloaded-images/assam-talks/kolapristha.webp" />
+  </programme>
+  <programme start="20261216173000 +0530" stop="20261216180000 +0530" channel="assamtalks.in">
+    <title>Kolapristha</title>
+    <icon src="https://intvschedule.com/downloaded-images/assam-talks/kolapristha.webp" />
+  </programme>
+  <programme start="20261216180000 +0530" stop="20261216183000 +0530" channel="assamtalks.in">
+    <title>Prime Daily @ 6PM</title>
+    <icon src="https://intvschedule.com/downloaded-images/assam-talks/prime-daily-6pm.webp" />
+  </programme>
+  <programme start="20261216183000 +0530" stop="20261216190000 +0530" channel="assamtalks.in">
+    <title>Prime Daily @ 6PM</title>
+    <icon src="https://intvschedule.com/downloaded-images/assam-talks/prime-daily-6pm.webp" />
+  </programme>
+  <programme start="20261216190000 +0530" stop="20261216193000 +0530" channel="assamtalks.in">
+    <title>7 Prime Daily</title>
+    <icon src="https://intvschedule.com/downloaded-images/assam-talks/7-prime-daily.webp" />
+  </programme>
+  <programme start="20261216193000 +0530" stop="20261216200000 +0530" channel="assamtalks.in">
+    <title>7 Prime Daily</title>
+    <icon src="https://intvschedule.com/downloaded-images/assam-talks/7-prime-daily.webp" />
+  </programme>
+  <programme start="20261216200000 +0530" stop="20261216203000 +0530" channel="assamtalks.in">
+    <title>Talks Show</title>
+    <icon src="https://intvschedule.com/downloaded-images/assam-talks/talks-show.webp" />
+  </programme>
+  <programme start="20261216203000 +0530" stop="20261216210000 +0530" channel="assamtalks.in">
+    <title>Talks Show</title>
+    <icon src="https://intvschedule.com/downloaded-images/assam-talks/talks-show.webp" />
+  </programme>
+  <programme start="20261216210000 +0530" stop="20261216213000 +0530" channel="assamtalks.in">
+    <title>Big News</title>
+    <icon src="https://intvschedule.com/downloaded-images/assam-talks/big-news.webp" />
+  </programme>
+  <programme start="20261216213000 +0530" stop="20261216220000 +0530" channel="assamtalks.in">
+    <title>Big News</title>
+    <icon src="https://intvschedule.com/downloaded-images/assam-talks/big-news.webp" />
+  </programme>
+  <programme start="20261216220000 +0530" stop="20261216223000 +0530" channel="assamtalks.in">
+    <title>8pm Talks Show</title>
+    <icon src="https://intvschedule.com/downloaded-images/assam-talks/8pm-talks-show.webp" />
+  </programme>
+  <programme start="20261216223000 +0530" stop="20261216230000 +0530" channel="assamtalks.in">
+    <title>8pm Talks Show</title>
+    <icon src="https://intvschedule.com/downloaded-images/assam-talks/8pm-talks-show.webp" />
+  </programme>
+  <programme start="20261216230000 +0530" stop="20261216233000 +0530" channel="assamtalks.in">
+    <title>Songs</title>
+    <icon src="https://intvschedule.com/downloaded-images/assam-talks/songs.webp" />
+  </programme>
+  <programme start="20261216233000 +0530" stop="20261216000000 +0530" channel="assamtalks.in">
+    <title>Songs</title>
+    <icon src="https://intvschedule.com/downloaded-images/assam-talks/songs.webp" />
+  </programme>
+  <programme start="20261216000000 +0530" stop="20261216003000 +0530" channel="dy365.in">
+    <title>24 Ghanta</title>
+    <icon src="https://intvschedule.com/downloaded-images/dy365/24-ghanta.webp" />
+  </programme>
+  <programme start="20261216003000 +0530" stop="20261216010000 +0530" channel="dy365.in">
+    <title>Siddhanta</title>
+    <icon src="https://intvschedule.com/downloaded-images/dy365/siddhanta.webp" />
+  </programme>
+  <programme start="20261216010000 +0530" stop="20261216013000 +0530" channel="dy365.in">
+    <title>Siddhanta</title>
+    <icon src="https://intvschedule.com/downloaded-images/dy365/siddhanta.webp" />
+  </programme>
+  <programme start="20261216013000 +0530" stop="20261216020000 +0530" channel="dy365.in">
+    <title>6 pm Prime Time</title>
+    <icon src="https://intvschedule.com/downloaded-images/dy365/6-pm-prime-time.webp" />
+  </programme>
+  <programme start="20261216020000 +0530" stop="20261216023000 +0530" channel="dy365.in">
+    <title>6 pm Prime Time</title>
+    <icon src="https://intvschedule.com/downloaded-images/dy365/6-pm-prime-time.webp" />
+  </programme>
+  <programme start="20261216023000 +0530" stop="20261216030000 +0530" channel="dy365.in">
+    <title>Xandhiya 7</title>
+    <icon src="https://intvschedule.com/downloaded-images/dy365/xandhiya-7.webp" />
+  </programme>
+  <programme start="20261216030000 +0530" stop="20261216033000 +0530" channel="dy365.in">
+    <title>Xandhiya 7</title>
+    <icon src="https://intvschedule.com/downloaded-images/dy365/xandhiya-7.webp" />
+  </programme>
+  <programme start="20261216033000 +0530" stop="20261216040000 +0530" channel="dy365.in">
+    <title>Pravati Aroti</title>
+    <icon src="https://intvschedule.com/downloaded-images/dy365/pravati-aroti.webp" />
+  </programme>
+  <programme start="20261216040000 +0530" stop="20261216043000 +0530" channel="dy365.in">
+    <title>Pravati Aroti</title>
+    <icon src="https://intvschedule.com/downloaded-images/dy365/pravati-aroti.webp" />
+  </programme>
+  <programme start="20261216043000 +0530" stop="20261216050000 +0530" channel="dy365.in">
+    <title>Pravati Aroti</title>
+    <icon src="https://intvschedule.com/downloaded-images/dy365/pravati-aroti.webp" />
+  </programme>
+  <programme start="20261216050000 +0530" stop="20261216053000 +0530" channel="dy365.in">
+    <title>Pravati Aroti</title>
+    <icon src="https://intvschedule.com/downloaded-images/dy365/pravati-aroti.webp" />
+  </programme>
+  <programme start="20261216053000 +0530" stop="20261216060000 +0530" channel="dy365.in">
+    <title>Pravati Aroti</title>
+    <icon src="https://intvschedule.com/downloaded-images/dy365/pravati-aroti.webp" />
+  </programme>
+  <programme start="20261216060000 +0530" stop="20261216063000 +0530" channel="dy365.in">
+    <title>Pravati Aroti</title>
+    <icon src="https://intvschedule.com/downloaded-images/dy365/pravati-aroti.webp" />
+  </programme>
+  <programme start="20261216063000 +0530" stop="20261216070000 +0530" channel="dy365.in">
+    <title>Pravati Aroti</title>
+    <icon src="https://intvschedule.com/downloaded-images/dy365/pravati-aroti.webp" />
+  </programme>
+  <programme start="20261216070000 +0530" stop="20261216073000 +0530" channel="dy365.in">
+    <title>Pravati Aroti</title>
+    <icon src="https://intvschedule.com/downloaded-images/dy365/pravati-aroti.webp" />
+  </programme>
+  <programme start="20261216073000 +0530" stop="20261216074500 +0530" channel="dy365.in">
+    <title>Pravati Aroti</title>
+    <icon src="https://intvschedule.com/downloaded-images/dy365/pravati-aroti.webp" />
+  </programme>
+  <programme start="20261216074500 +0530" stop="20261216083000 +0530" channel="dy365.in">
+    <title>News@8</title>
+    <icon src="https://intvschedule.com/downloaded-images/dy365/news-8.webp" />
+  </programme>
+  <programme start="20261216083000 +0530" stop="20261216090000 +0530" channel="dy365.in">
+    <title>News@8</title>
+    <icon src="https://intvschedule.com/downloaded-images/dy365/news-8.webp" />
+  </programme>
+  <programme start="20261216090000 +0530" stop="20261216093000 +0530" channel="dy365.in">
+    <title>Morning Prime Time</title>
+    <icon src="https://intvschedule.com/downloaded-images/dy365/morning-prime-time.webp" />
+  </programme>
+  <programme start="20261216093000 +0530" stop="20261216100000 +0530" channel="dy365.in">
+    <title>Morning Prime Time</title>
+    <icon src="https://intvschedule.com/downloaded-images/dy365/morning-prime-time.webp" />
+  </programme>
+  <programme start="20261216100000 +0530" stop="20261216103000 +0530" channel="dy365.in">
+    <title>Hindi Top News</title>
+    <icon src="https://intvschedule.com/downloaded-images/dy365/hindi-top-news.webp" />
+  </programme>
+  <programme start="20261216103000 +0530" stop="20261216110000 +0530" channel="dy365.in">
+    <title>Special Program.</title>
+    <icon src="https://intvschedule.com/downloaded-images/dy365/special-program.webp" />
+  </programme>
+  <programme start="20261216110000 +0530" stop="20261216113000 +0530" channel="dy365.in">
+    <title>Breaking News</title>
+    <icon src="https://intvschedule.com/downloaded-images/dy365/breaking-news.webp" />
+  </programme>
+  <programme start="20261216113000 +0530" stop="20261216120000 +0530" channel="dy365.in">
+    <title>Breaking News</title>
+    <icon src="https://intvschedule.com/downloaded-images/dy365/breaking-news.webp" />
+  </programme>
+  <programme start="20261216120000 +0530" stop="20261216123000 +0530" channel="dy365.in">
+    <title>Breaking News</title>
+    <icon src="https://intvschedule.com/downloaded-images/dy365/breaking-news.webp" />
+  </programme>
+  <programme start="20261216123000 +0530" stop="20261216130000 +0530" channel="dy365.in">
+    <title>Breaking News</title>
+    <icon src="https://intvschedule.com/downloaded-images/dy365/breaking-news.webp" />
+  </programme>
+  <programme start="20261216130000 +0530" stop="20261216133000 +0530" channel="dy365.in">
+    <title>Special Program.</title>
+    <icon src="https://intvschedule.com/downloaded-images/dy365/special-program.webp" />
+  </programme>
+  <programme start="20261216133000 +0530" stop="20261216140000 +0530" channel="dy365.in">
+    <title>Hindi Superfast</title>
+    <icon src="https://intvschedule.com/downloaded-images/dy365/hindi-superfast.webp" />
+  </programme>
+  <programme start="20261216140000 +0530" stop="20261216143000 +0530" channel="dy365.in">
+    <title>Mid Day Express</title>
+    <icon src="https://intvschedule.com/downloaded-images/dy365/mid-day-express.webp" />
+  </programme>
+  <programme start="20261216143000 +0530" stop="20261216150000 +0530" channel="dy365.in">
+    <title>Mid Day Express</title>
+    <icon src="https://intvschedule.com/downloaded-images/dy365/mid-day-express.webp" />
+  </programme>
+  <programme start="20261216150000 +0530" stop="20261216153000 +0530" channel="dy365.in">
+    <title>Siddhanta</title>
+    <icon src="https://intvschedule.com/downloaded-images/dy365/siddhanta.webp" />
+  </programme>
+  <programme start="20261216153000 +0530" stop="20261216161000 +0530" channel="dy365.in">
+    <title>Siddhanta</title>
+    <icon src="https://intvschedule.com/downloaded-images/dy365/siddhanta.webp" />
+  </programme>
+  <programme start="20261216161000 +0530" stop="20261216163000 +0530" channel="dy365.in">
+    <title>Afternoon Prime</title>
+    <icon src="https://intvschedule.com/downloaded-images/dy365/afternoon-prime.webp" />
+  </programme>
+  <programme start="20261216163000 +0530" stop="20261216165000 +0530" channel="dy365.in">
+    <title>Afternoon Prime</title>
+    <icon src="https://intvschedule.com/downloaded-images/dy365/afternoon-prime.webp" />
+  </programme>
+  <programme start="20261216165000 +0530" stop="20261216173000 +0530" channel="dy365.in">
+    <title>Assam @ 5</title>
+    <icon src="https://intvschedule.com/downloaded-images/dy365/assam-5.webp" />
+  </programme>
+  <programme start="20261216173000 +0530" stop="20261216175000 +0530" channel="dy365.in">
+    <title>Assam @ 5</title>
+    <icon src="https://intvschedule.com/downloaded-images/dy365/assam-5.webp" />
+  </programme>
+  <programme start="20261216175000 +0530" stop="20261216183000 +0530" channel="dy365.in">
+    <title>6 pm Prime Time</title>
+    <icon src="https://intvschedule.com/downloaded-images/dy365/6-pm-prime-time.webp" />
+  </programme>
+  <programme start="20261216183000 +0530" stop="20261216190000 +0530" channel="dy365.in">
+    <title>6 pm Prime Time</title>
+    <icon src="https://intvschedule.com/downloaded-images/dy365/6-pm-prime-time.webp" />
+  </programme>
+  <programme start="20261216190000 +0530" stop="20261216193000 +0530" channel="dy365.in">
+    <title>Xandhiya 7</title>
+    <icon src="https://intvschedule.com/downloaded-images/dy365/xandhiya-7.webp" />
+  </programme>
+  <programme start="20261216193000 +0530" stop="20261216194500 +0530" channel="dy365.in">
+    <title>Xandhiya 7</title>
+    <icon src="https://intvschedule.com/downloaded-images/dy365/xandhiya-7.webp" />
+  </programme>
+  <programme start="20261216194500 +0530" stop="20261216203000 +0530" channel="dy365.in">
+    <title>The Truth</title>
+    <icon src="https://intvschedule.com/downloaded-images/dy365/the-truth.webp" />
+  </programme>
+  <programme start="20261216203000 +0530" stop="20261216210000 +0530" channel="dy365.in">
+    <title>The Truth</title>
+    <icon src="https://intvschedule.com/downloaded-images/dy365/the-truth.webp" />
+  </programme>
+  <programme start="20261216210000 +0530" stop="20261216213000 +0530" channel="dy365.in">
+    <title>24 Ghanta</title>
+    <icon src="https://intvschedule.com/downloaded-images/dy365/24-ghanta.webp" />
+  </programme>
+  <programme start="20261216213000 +0530" stop="20261216220000 +0530" channel="dy365.in">
+    <title>24 Ghanta</title>
+    <icon src="https://intvschedule.com/downloaded-images/dy365/24-ghanta.webp" />
+  </programme>
+  <programme start="20261216220000 +0530" stop="20261216223000 +0530" channel="dy365.in">
+    <title>Nixar Khobor</title>
+    <icon src="https://intvschedule.com/downloaded-images/dy365/nixar-khobor.webp" />
+  </programme>
+  <programme start="20261216223000 +0530" stop="20261216230000 +0530" channel="dy365.in">
+    <title>Nixar Khobor</title>
+    <icon src="https://intvschedule.com/downloaded-images/dy365/nixar-khobor.webp" />
+  </programme>
+  <programme start="20261216230000 +0530" stop="20261216233000 +0530" channel="dy365.in">
+    <title>Nixar Khobor</title>
+    <icon src="https://intvschedule.com/downloaded-images/dy365/nixar-khobor.webp" />
+  </programme>
+  <programme start="20261216233000 +0530" stop="20261216000000 +0530" channel="dy365.in">
+    <title>24 Ghanta</title>
+    <icon src="https://intvschedule.com/downloaded-images/dy365/24-ghanta.webp" />
   </programme>
   <programme start="20261216000000 +0530" stop="20261216010000 +0530" channel="goodnewstoday.in">
     <title>Advt</title>
@@ -735,5 +1131,197 @@
   <programme start="20261216233000 +0530" stop="20261216000000 +0530" channel="indiatoday.in">
     <title>In Da Club</title>
     <icon src="https://intvschedule.com/downloaded-images/india-today/in-da-club.webp" />
+  </programme>
+  <programme start="20261216000000 +0530" stop="20261216003000 +0530" channel="jonacktv.in">
+    <title>Raagini MMS</title>
+    <icon src="https://intvschedule.com/downloaded-images/jonack-tv/raagini-mms.webp" />
+  </programme>
+  <programme start="20261216003000 +0530" stop="20261216010000 +0530" channel="jonacktv.in">
+    <title>Raagini MMS</title>
+    <icon src="https://intvschedule.com/downloaded-images/jonack-tv/raagini-mms.webp" />
+  </programme>
+  <programme start="20261216010000 +0530" stop="20261216013000 +0530" channel="jonacktv.in">
+    <title>Raagini MMS</title>
+    <icon src="https://intvschedule.com/downloaded-images/jonack-tv/raagini-mms.webp" />
+  </programme>
+  <programme start="20261216013000 +0530" stop="20261216020000 +0530" channel="jonacktv.in">
+    <title>Raagini MMS</title>
+    <icon src="https://intvschedule.com/downloaded-images/jonack-tv/raagini-mms.webp" />
+  </programme>
+  <programme start="20261216020000 +0530" stop="20261216023000 +0530" channel="jonacktv.in">
+    <title>Raagini MMS</title>
+    <icon src="https://intvschedule.com/downloaded-images/jonack-tv/raagini-mms.webp" />
+  </programme>
+  <programme start="20261216023000 +0530" stop="20261216030000 +0530" channel="jonacktv.in">
+    <title>Raagini MMS</title>
+    <icon src="https://intvschedule.com/downloaded-images/jonack-tv/raagini-mms.webp" />
+  </programme>
+  <programme start="20261216030000 +0530" stop="20261216033000 +0530" channel="jonacktv.in">
+    <title>Raagini MMS</title>
+    <icon src="https://intvschedule.com/downloaded-images/jonack-tv/raagini-mms.webp" />
+  </programme>
+  <programme start="20261216033000 +0530" stop="20261216040000 +0530" channel="jonacktv.in">
+    <title>Raagini MMS</title>
+    <icon src="https://intvschedule.com/downloaded-images/jonack-tv/raagini-mms.webp" />
+  </programme>
+  <programme start="20261216040000 +0530" stop="20261216043000 +0530" channel="jonacktv.in">
+    <title>Raagini MMS</title>
+    <icon src="https://intvschedule.com/downloaded-images/jonack-tv/raagini-mms.webp" />
+  </programme>
+  <programme start="20261216043000 +0530" stop="20261216050000 +0530" channel="jonacktv.in">
+    <title>Raagini MMS</title>
+    <icon src="https://intvschedule.com/downloaded-images/jonack-tv/raagini-mms.webp" />
+  </programme>
+  <programme start="20261216050000 +0530" stop="20261216053000 +0530" channel="jonacktv.in">
+    <title>Raagini MMS</title>
+    <icon src="https://intvschedule.com/downloaded-images/jonack-tv/raagini-mms.webp" />
+  </programme>
+  <programme start="20261216053000 +0530" stop="20261216060000 +0530" channel="jonacktv.in">
+    <title>Raagini MMS</title>
+    <icon src="https://intvschedule.com/downloaded-images/jonack-tv/raagini-mms.webp" />
+  </programme>
+  <programme start="20261216060000 +0530" stop="20261216063000 +0530" channel="jonacktv.in">
+    <title>Raagini MMS</title>
+    <icon src="https://intvschedule.com/downloaded-images/jonack-tv/raagini-mms.webp" />
+  </programme>
+  <programme start="20261216063000 +0530" stop="20261216070000 +0530" channel="jonacktv.in">
+    <title>TVC</title>
+    <icon src="https://intvschedule.com/downloaded-images/jonack-tv/tvc.webp" />
+  </programme>
+  <programme start="20261216070000 +0530" stop="20261216073000 +0530" channel="jonacktv.in">
+    <title>Raagini MMS</title>
+    <icon src="https://intvschedule.com/downloaded-images/jonack-tv/raagini-mms.webp" />
+  </programme>
+  <programme start="20261216073000 +0530" stop="20261216080000 +0530" channel="jonacktv.in">
+    <title>Raagini MMS</title>
+    <icon src="https://intvschedule.com/downloaded-images/jonack-tv/raagini-mms.webp" />
+  </programme>
+  <programme start="20261216080000 +0530" stop="20261216083000 +0530" channel="jonacktv.in">
+    <title>DY Medley</title>
+    <icon src="https://intvschedule.com/downloaded-images/jonack-tv/dy-medley.webp" />
+  </programme>
+  <programme start="20261216083000 +0530" stop="20261216090000 +0530" channel="jonacktv.in">
+    <title>DY Medley</title>
+    <icon src="https://intvschedule.com/downloaded-images/jonack-tv/dy-medley.webp" />
+  </programme>
+  <programme start="20261216090000 +0530" stop="20261216093000 +0530" channel="jonacktv.in">
+    <title>Maharani</title>
+    <icon src="https://intvschedule.com/downloaded-images/jonack-tv/maharani.webp" />
+  </programme>
+  <programme start="20261216093000 +0530" stop="20261216100000 +0530" channel="jonacktv.in">
+    <title>Raagini MMS</title>
+    <icon src="https://intvschedule.com/downloaded-images/jonack-tv/raagini-mms.webp" />
+  </programme>
+  <programme start="20261216100000 +0530" stop="20261216103000 +0530" channel="jonacktv.in">
+    <title>Kagojor phol</title>
+    <icon src="https://intvschedule.com/downloaded-images/jonack-tv/kagojor-phol.webp" />
+  </programme>
+  <programme start="20261216103000 +0530" stop="20261216110000 +0530" channel="jonacktv.in">
+    <title>Raagini MMS</title>
+    <icon src="https://intvschedule.com/downloaded-images/jonack-tv/raagini-mms.webp" />
+  </programme>
+  <programme start="20261216110000 +0530" stop="20261216113000 +0530" channel="jonacktv.in">
+    <title>Raagini MMS</title>
+    <icon src="https://intvschedule.com/downloaded-images/jonack-tv/raagini-mms.webp" />
+  </programme>
+  <programme start="20261216113000 +0530" stop="20261216120000 +0530" channel="jonacktv.in">
+    <title>Maharani</title>
+    <icon src="https://intvschedule.com/downloaded-images/jonack-tv/maharani.webp" />
+  </programme>
+  <programme start="20261216120000 +0530" stop="20261216123000 +0530" channel="jonacktv.in">
+    <title>Ghar Juwai</title>
+    <icon src="https://intvschedule.com/downloaded-images/jonack-tv/ghar-juwai.webp" />
+  </programme>
+  <programme start="20261216123000 +0530" stop="20261216130000 +0530" channel="jonacktv.in">
+    <title>Raagini MMS</title>
+    <icon src="https://intvschedule.com/downloaded-images/jonack-tv/raagini-mms.webp" />
+  </programme>
+  <programme start="20261216130000 +0530" stop="20261216133000 +0530" channel="jonacktv.in">
+    <title>Raagini MMS</title>
+    <icon src="https://intvschedule.com/downloaded-images/jonack-tv/raagini-mms.webp" />
+  </programme>
+  <programme start="20261216133000 +0530" stop="20261216140000 +0530" channel="jonacktv.in">
+    <title>Kagojor phol</title>
+    <icon src="https://intvschedule.com/downloaded-images/jonack-tv/kagojor-phol.webp" />
+  </programme>
+  <programme start="20261216140000 +0530" stop="20261216143000 +0530" channel="jonacktv.in">
+    <title>Movie To Be Announced</title>
+    <icon src="https://intvschedule.com/downloaded-images/jonack-tv/movie-to-be-announced.webp" />
+  </programme>
+  <programme start="20261216143000 +0530" stop="20261216150000 +0530" channel="jonacktv.in">
+    <title>Mur pakghar</title>
+    <icon src="https://intvschedule.com/downloaded-images/jonack-tv/mur-pakghar.webp" />
+  </programme>
+  <programme start="20261216150000 +0530" stop="20261216153000 +0530" channel="jonacktv.in">
+    <title>Mur pakghar</title>
+    <icon src="https://intvschedule.com/downloaded-images/jonack-tv/mur-pakghar.webp" />
+  </programme>
+  <programme start="20261216153000 +0530" stop="20261216160000 +0530" channel="jonacktv.in">
+    <title>Raagini MMS</title>
+    <icon src="https://intvschedule.com/downloaded-images/jonack-tv/raagini-mms.webp" />
+  </programme>
+  <programme start="20261216160000 +0530" stop="20261216163000 +0530" channel="jonacktv.in">
+    <title>Raagini MMS</title>
+    <icon src="https://intvschedule.com/downloaded-images/jonack-tv/raagini-mms.webp" />
+  </programme>
+  <programme start="20261216163000 +0530" stop="20261216170000 +0530" channel="jonacktv.in">
+    <title>Maharani</title>
+    <icon src="https://intvschedule.com/downloaded-images/jonack-tv/maharani.webp" />
+  </programme>
+  <programme start="20261216170000 +0530" stop="20261216173000 +0530" channel="jonacktv.in">
+    <title>Kagojor phol</title>
+    <icon src="https://intvschedule.com/downloaded-images/jonack-tv/kagojor-phol.webp" />
+  </programme>
+  <programme start="20261216173000 +0530" stop="20261216180000 +0530" channel="jonacktv.in">
+    <title>Satsang</title>
+    <icon src="https://intvschedule.com/downloaded-images/jonack-tv/satsang.webp" />
+  </programme>
+  <programme start="20261216180000 +0530" stop="20261216183000 +0530" channel="jonacktv.in">
+    <title>Satsang</title>
+    <icon src="https://intvschedule.com/downloaded-images/jonack-tv/satsang.webp" />
+  </programme>
+  <programme start="20261216183000 +0530" stop="20261216190000 +0530" channel="jonacktv.in">
+    <title>Satsang</title>
+    <icon src="https://intvschedule.com/downloaded-images/jonack-tv/satsang.webp" />
+  </programme>
+  <programme start="20261216190000 +0530" stop="20261216193000 +0530" channel="jonacktv.in">
+    <title>Maharani</title>
+    <icon src="https://intvschedule.com/downloaded-images/jonack-tv/maharani.webp" />
+  </programme>
+  <programme start="20261216193000 +0530" stop="20261216200000 +0530" channel="jonacktv.in">
+    <title>Tathastu</title>
+    <icon src="https://intvschedule.com/downloaded-images/jonack-tv/tathastu.webp" />
+  </programme>
+  <programme start="20261216200000 +0530" stop="20261216203000 +0530" channel="jonacktv.in">
+    <title>Kagojor phol</title>
+    <icon src="https://intvschedule.com/downloaded-images/jonack-tv/kagojor-phol.webp" />
+  </programme>
+  <programme start="20261216203000 +0530" stop="20261216210000 +0530" channel="jonacktv.in">
+    <title>Maharani</title>
+    <icon src="https://intvschedule.com/downloaded-images/jonack-tv/maharani.webp" />
+  </programme>
+  <programme start="20261216210000 +0530" stop="20261216213000 +0530" channel="jonacktv.in">
+    <title>Kagojor phol</title>
+    <icon src="https://intvschedule.com/downloaded-images/jonack-tv/kagojor-phol.webp" />
+  </programme>
+  <programme start="20261216213000 +0530" stop="20261216220000 +0530" channel="jonacktv.in">
+    <title>Maharani</title>
+    <icon src="https://intvschedule.com/downloaded-images/jonack-tv/maharani.webp" />
+  </programme>
+  <programme start="20261216220000 +0530" stop="20261216223000 +0530" channel="jonacktv.in">
+    <title>Kagojor phol</title>
+    <icon src="https://intvschedule.com/downloaded-images/jonack-tv/kagojor-phol.webp" />
+  </programme>
+  <programme start="20261216223000 +0530" stop="20261216230000 +0530" channel="jonacktv.in">
+    <title>TVC</title>
+    <icon src="https://intvschedule.com/downloaded-images/jonack-tv/tvc.webp" />
+  </programme>
+  <programme start="20261216230000 +0530" stop="20261216233000 +0530" channel="jonacktv.in">
+    <title>Tathastu</title>
+    <icon src="https://intvschedule.com/downloaded-images/jonack-tv/tathastu.webp" />
+  </programme>
+  <programme start="20261216233000 +0530" stop="20261216000000 +0530" channel="jonacktv.in">
+    <title>Raagini MMS</title>
+    <icon src="https://intvschedule.com/downloaded-images/jonack-tv/raagini-mms.webp" />
   </programme>
 </tv>
