@@ -173,7 +173,7 @@ CHANNELS = [
     {
         "id": "ALLTimeMOVIES.in",
         "name": "ALL Time MOVIES",
-        "logo": "https://intvschedule.com",
+        "logo": "https://ik.imagekit.io/settopboxfta/ALL_Time_MOVIES.png",
         "url": "https://intvschedule.com/channel/all-time-movies/"
     },
     {
