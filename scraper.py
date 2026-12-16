@@ -41,19 +41,19 @@ CHANNELS = [
     {
         "id": "9XJhakaas.in",
         "name": "9X Jhakaas",
-        "logo": "https://intvschedule.com",
+        "logo": "https://ik.imagekit.io/settopboxfta/9X_Jhakaas.png",
         "url": "https://intvschedule.com/channel/9x-jhakaas/"
     },
     {
         "id": "9XTashan.in",
         "name": "9X Tashan",
-        "logo": "https://intvschedule.com",
+        "logo": "https://ik.imagekit.io/settopboxfta/9X_Tashan.png",
         "url": "https://intvschedule.com/channel/9x-tashan/"
     },
     {
         "id": "9XM.in",
         "name": "9XM",
-        "logo": "https://intvschedule.com",
+        "logo": "https://ik.imagekit.io/settopboxfta/9XM.png",
         "url": "https://intvschedule.com/channel/9xm/"
     },
     {
