@@ -35,7 +35,7 @@ CHANNELS = [
     {
         "id": "4TVNews.in",
         "name": "4TV News",
-        "logo": "https://intvschedule.com",
+        "logo": "https://ik.imagekit.io/settopboxfta/4_TV_News.png",
         "url": "https://intvschedule.com/channel/4tv-news/"
     },
     {
@@ -65,7 +65,7 @@ CHANNELS = [
     {
         "id": "AajKiKhabar.in",
         "name": "Aaj Ki Khabar",
-        "logo": "https://intvschedule.com",
+        "logo": "https://ik.imagekit.io/settopboxfta/Aaj_Ki_Khabar.png",
         "url": "https://intvschedule.com/channel/aaj-ki-khabar/"
     },
     {
@@ -89,25 +89,25 @@ CHANNELS = [
     {
         "id": "AasthaBhajan.in",
         "name": "Aastha Bhajan",
-        "logo": "https://intvschedule.com",
+        "logo": "https://ik.imagekit.io/settopboxfta/Aastha_Bhajan.png",
         "url": "https://intvschedule.com/channel/aastha-bhajan/"
     },
     {
         "id": "AasthaGujarati.in",
         "name": "Aastha Gujarati",
-        "logo": "https://intvschedule.com",
+        "logo": "https://ik.imagekit.io/settopboxfta/Aastha_Gujarati.png",
         "url": "https://intvschedule.com/channel/aastha-gujarati/"
     },
     {
         "id": "AasthaKannada.in",
         "name": "Aastha Kannada",
-        "logo": "https://intvschedule.com",
+        "logo": "https://ik.imagekit.io/settopboxfta/Aastha_Kannada.png",
         "url": "https://intvschedule.com/channel/aastha-kannada/"
     },
     {
         "id": "AasthaTelugu.in",
         "name": "Aastha Telugu",
-        "logo": "https://intvschedule.com",
+        "logo": "https://ik.imagekit.io/settopboxfta/Aastha_Telugu.png",
         "url": "https://intvschedule.com/channel/aastha-telugu/"
     },
     {
@@ -125,7 +125,7 @@ CHANNELS = [
     {
         "id": "ABNAndhraJyothy.in",
         "name": "ABN Andhra Jyothy",
-        "logo": "https://intvschedule.com",
+        "logo": "https://ik.imagekit.io/settopboxfta/ABN_Andhra_Jyoti.png",
         "url": "https://intvschedule.com/channel/abn-andhra-jyothy/"
     },
     {
