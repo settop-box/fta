@@ -69,7 +69,7 @@ CHANNELS = [
         "url": "https://intvschedule.com/channel/aaj-ki-khabar/"
     },
     {
-        "id": "AajTak.in",
+        "id": "AajTakHD.in",
         "name": "Aaj Tak HD",
         "logo": "https://ik.imagekit.io/settopboxfta/Aaj_Tak_HD.png",
         "url": "https://intvschedule.com/channel/aaj-tak/"
