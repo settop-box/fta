@@ -3,6 +3,8 @@
 https://feeds.intoday.in/aajtak/api/aajtakhd/master.m3u8
 #EXTINF:-1 tvg-id="AajTak.in" tvg-name="Aaj Tak" tvg-logo="https://ik.imagekit.io/settopboxfta/Aaj_Tak.png" tvg-country="IN" tvg-language="Hindi" group-title="IN",Aaj Tak
 https://feeds.intoday.in/aajtak/api/master.m3u8
+#EXTINF:-1 tvg-id="ALLTimeMOVIES.in" tvg-name="ALL Time MOVIES" tvg-logo="https://ik.imagekit.io/settopboxfta/ALL_Time_MOVIES.png" tvg-country="IN" tvg-language="Hindi" group-title="IN",ALL Time MOVIES
+https://tvsen6.aynaott.com/a2cKGQtB/index.m3u8
 #EXTINF:-1 tvg-id="AssamTalks.in" tvg-name="Assam Talks" tvg-logo="https://ik.imagekit.io/settopboxfta/Assam_Talks.png" tvg-country="IN" tvg-language="Assamese" group-title="IN",Assam Talks
 https://cdn.pishow.tv/ott/live/258/master.m3u8
 #EXTINF:-1 tvg-id="DDAssam.in" tvg-name="DD Assam" tvg-logo="https://ik.imagekit.io/settopboxfta/DD_Assam.png" tvg-country="IN" tvg-language="Assamese"  group-title="IN",DD Assam

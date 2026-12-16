@@ -11,6 +11,8 @@ https://indianews-yupptv.vgcdn.net/vglive-sk-926943/index.m3u8
 https://d2lk5u59tns74c.cloudfront.net/out/v1/d380bf5c167b4319a46cdd8204bc26b2/index.m3u8
 #EXTINF:-1 tvg-id="JonackTV.in" tvg-name="Jonack TV" tvg-logo="https://ik.imagekit.io/settopboxfta/Jonack.png" tvg-country="IN" tvg-language="Assamese" group-title="General",Jonack TV
 https://cdn.pishow.tv/ott/live/10006/master.m3u8
+#EXTINF:-1 tvg-id="ALLTimeMOVIES.in" tvg-name="ALL Time MOVIES" tvg-logo="https://ik.imagekit.io/settopboxfta/ALL_Time_MOVIES.png" tvg-country="IN" tvg-language="Hindi" group-title="Movies",ALL Time MOVIES
+https://tvsen6.aynaott.com/a2cKGQtB/index.m3u8
 #EXTINF:-1 tvg-id="Ramdhenu.in" tvg-name="Ramdhenu" tvg-logo="https://ik.imagekit.io/settopboxfta/Ramdhenu.png" tvg-country="IN" tvg-language="Assamese" group-title="Music",Ramdhenu
 https://mumt01.tangotv.in/O5aw8Zn3RAMDHENU/index.m3u8
 #EXTINF:-1 tvg-id="AajTakHD.in" tvg-name="Aaj Tak HD" tvg-logo="https://ik.imagekit.io/settopboxfta/Aaj_Tak_HD.png" tvg-country="IN" tvg-language="Hindi" group-title="News",Aaj Tak HD

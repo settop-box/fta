@@ -37,5 +37,7 @@ https://indiatodaylive.akamaized.net/hls/live/2014320/indiatoday/indiatodaylive/
 https://feeds.intoday.in/aajtak/api/aajtakhd/master.m3u8
 #EXTINF:-1 tvg-id="AajTak.in" tvg-name="Aaj Tak" tvg-logo="https://ik.imagekit.io/settopboxfta/Aaj_Tak.png" tvg-country="IN" tvg-language="Hindi" group-title="Hindi",Aaj Tak
 https://feeds.intoday.in/aajtak/api/master.m3u8
+#EXTINF:-1 tvg-id="ALLTimeMOVIES.in" tvg-name="ALL Time MOVIES" tvg-logo="https://ik.imagekit.io/settopboxfta/ALL_Time_MOVIES.png" tvg-country="IN" tvg-language="Hindi" group-title="Hindi",ALL Time MOVIES
+https://tvsen6.aynaott.com/a2cKGQtB/index.m3u8
 #EXTINF:-1 tvg-id="GoodNewsToday.in" tvg-name="Good News Today" tvg-logo="https://ik.imagekit.io/settopboxfta/Good_News_Today.png" tvg-country="IN" tvg-language="Hindi" group-title="Hindi",Good News Today
 https://feeds.intoday.in/gnt/api/master.m3u8
