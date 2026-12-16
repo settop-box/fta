@@ -11,7 +11,7 @@ CHANNELS = [
     {
         "id": "AndPictures.in",
         "name": "& Pictures",
-        "logo": "https://intvschedule.com",
+        "logo": "https://ik.imagekit.io/settopboxfta/And_Pictures.png",
         "url": "https://intvschedule.com/channel/and-pictures/"
     },
     {
@@ -23,7 +23,7 @@ CHANNELS = [
     {
         "id": "AndTV.in",
         "name": "&TV",
-        "logo": "https://intvschedule.com",
+        "logo": "https://ik.imagekit.io/settopboxfta/And_TV.png",
         "url": "https://intvschedule.com/channel/and-tv/"
     },
     {
@@ -59,7 +59,7 @@ CHANNELS = [
     {
         "id": "Aadinath.in",
         "name": "Aadinath",
-        "logo": "https://intvschedule.com",
+        "logo": "https://ik.imagekit.io/settopboxfta/Aadinath_TV.png",
         "url": "https://intvschedule.com/channel/aadinath/"
     },
     {
@@ -111,9 +111,15 @@ CHANNELS = [
         "url": "https://intvschedule.com/channel/aastha-telugu/"
     },
     {
+        "id": "AasthaTVHD.in",
+        "name": "Aastha TV HD",
+        "logo": "https://ik.imagekit.io/settopboxfta/Aastha_TV_HD.png",
+        "url": "https://intvschedule.com/channel/aastha/"
+    },
+    {
         "id": "AasthaTV.in",
         "name": "Aastha TV",
-        "logo": "https://intvschedule.com",
+        "logo": "https://ik.imagekit.io/settopboxfta/Aastha_TV.png",
         "url": "https://intvschedule.com/channel/aastha/"
     },
     {
@@ -131,25 +137,25 @@ CHANNELS = [
     {
         "id": "ABPAnanda.in",
         "name": "ABP Ananda",
-        "logo": "https://intvschedule.com",
+        "logo": "https://ik.imagekit.io/settopboxfta/ABP_Ananda.png",
         "url": "https://intvschedule.com/channel/abp-ananda/"
     },
     {
         "id": "ABPAsmita.in",
         "name": "ABP Asmita",
-        "logo": "https://intvschedule.com",
+        "logo": "https://ik.imagekit.io/settopboxfta/ABP_Asmita.png",
         "url": "https://intvschedule.com/channel/abp-asmita/"
     },
     {
         "id": "ABPMajha.in",
         "name": "ABP Majha",
-        "logo": "https://intvschedule.com",
+        "logo": "https://ik.imagekit.io/settopboxfta/ABP_Majha.png",
         "url": "https://intvschedule.com/channel/abp-majha/"
     },
     {
         "id": "ABPNews.in",
         "name": "ABP News",
-        "logo": "https://intvschedule.com",
+        "logo": "https://ik.imagekit.io/settopboxfta/ABP_News.png",
         "url": "https://intvschedule.com/channel/abp-news/"
     },
     {
