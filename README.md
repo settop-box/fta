@@ -102,7 +102,7 @@ Same thing, but split up into separate files:
 
 ### Grouped by countries
 
-Playlists in which channels are grouped by broadcast area.
+Playlists in which channels are grouped by countries.
 
 <details>
 <summary>Expand</summary>
