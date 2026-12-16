@@ -1,9 +1,41 @@
 #EXTM3U x-tvg-url="https://settop-box.github.io/fta/epg.xml"
-#EXTINF:-1 tvg-id="AajTakHD.in" tvg-name="Aaj Tak HD" tvg-logo="https://i.ibb.co/S76GBpfv/Aaj-Tak-HD.png" tvg-country="IN" tvg-language="Hindi" group-title="IN",Aaj Tak HD
+#EXTINF:-1 tvg-id="AajTakHD.in" tvg-name="Aaj Tak HD" tvg-logo="https://ik.imagekit.io/settopboxfta/Aaj_Tak_HD.png" tvg-country="IN" tvg-language="Hindi" group-title="IN",Aaj Tak HD
 https://feeds.intoday.in/aajtak/api/aajtakhd/master.m3u8
-#EXTINF:-1 tvg-id="AajTak.in" tvg-name="Aaj Tak" tvg-logo="https://i.ibb.co/1t35k56t/Aaj-Tak.png" tvg-country="IN" tvg-language="Hindi" group-title="IN",Aaj Tak
+#EXTINF:-1 tvg-id="AajTak.in" tvg-name="Aaj Tak" tvg-logo="https://ik.imagekit.io/settopboxfta/Aaj_Tak.png" tvg-country="IN" tvg-language="Hindi" group-title="IN",Aaj Tak
 https://feeds.intoday.in/aajtak/api/master.m3u8
-#EXTINF:-1 tvg-id="GoodNewsToday.in" tvg-name="Good News Today" tvg-logo="https://i.ibb.co/KcpQ05xh/Good-News-Today.png" tvg-country="IN" tvg-language="Hindi" group-title="IN",Good News Today
+#EXTINF:-1 tvg-id="AssamTalks.in" tvg-name="Assam Talks" tvg-logo="https://ik.imagekit.io/settopboxfta/Assam_Talks.png" tvg-country="IN" tvg-language="Assamese" group-title="IN",Assam Talks
+https://cdn.pishow.tv/ott/live/258/master.m3u8
+#EXTINF:-1 tvg-id="DDAssam.in" tvg-name="DD Assam" tvg-logo="https://ik.imagekit.io/settopboxfta/DD_Assam.png" tvg-country="IN" tvg-language="Assamese"  group-title="IN",DD Assam
+https://fta.ektv.in/live/672/master.m3u8
+#EXTINF:-1 tvg-id="DY365.in" tvg-name="DY 365" tvg-logo="https://ik.imagekit.io/settopboxfta/DY_365.png" tvg-country="IN" tvg-language="Assamese" group-title="IN",DY 365
+https://cdn.smartstream.video/smartstream-us/dy365/dy365/playlist.m3u8
+#EXTINF:-1 tvg-id="GoodNewsToday.in" tvg-name="Good News Today" tvg-logo="https://ik.imagekit.io/settopboxfta/Good_News_Today.png" tvg-country="IN" tvg-language="Hindi" group-title="IN",Good News Today
 https://feeds.intoday.in/gnt/api/master.m3u8
-#EXTINF:-1 tvg-id="IndiaToday.in" tvg-name="India Today" tvg-logo="https://i.ibb.co/BHDMKL98/India-Today.png" tvg-country="IN" tvg-language="English" group-title="IN",India Today
+#EXTINF:-1 tvg-id="IndiaToday.in" tvg-name="India Today" tvg-logo="https://ik.imagekit.io/settopboxfta/India_Today.png" tvg-country="IN" tvg-language="English" group-title="IN",India Today
 https://indiatodaylive.akamaized.net/hls/live/2014320/indiatoday/indiatodaylive/playlist.m3u8
+#EXTINF:-1 tvg-id="Jonack.in" tvg-name="Jonack" tvg-logo="https://ik.imagekit.io/settopboxfta/Jonack.png" tvg-country="IN" tvg-language="Assamese" group-title="IN",Jonack
+https://cdn.pishow.tv/ott/live/10006/master.m3u8
+#EXTINF:-1 tvg-id="NEBharat24.in" tvg-name="NE Bharat24" tvg-logo="https://ik.imagekit.io/settopboxfta/NE_Bharat_24.png" tvg-country="IN" tvg-language="Assamese" group-title="IN",NE Bharat24
+https://stream.ottlive.co.in/nebharat24/index.m3u8
+#EXTINF:-1 tvg-id="News18AssamNorthEast.in" tvg-name="News18 Assam North-East" tvg-logo="https://ik.imagekit.io/settopboxfta/News18_Assam_North_East.png" tvg-country="IN" tvg-language="Assamese" group-title="IN",News18 Assam North-East
+https://n18syndication.akamaized.net/bpk-tv/News18_Assam_North_East_NW18_MOB/output01/master.m3u8
+#EXTINF:-1 tvg-id="NewsLive.in" tvg-name="News Live" tvg-logo="https://ik.imagekit.io/settopboxfta/News_Live.png" tvg-country="IN" tvg-language="Assamese" group-title="IN",News Live
+https://mumt01.tangotv.in/O5aw8Zn3NEWSLIVE24X7/index.m3u8
+#EXTINF:-1 tvg-id="NKTV24x7.in" tvg-name="NK TV 24x7" tvg-logo="https://ik.imagekit.io/settopboxfta/NK_TV_Plus.png" tvg-country="IN" tvg-language="Assamese" group-title="IN",NK TV 24x7
+https://stream.ottlive.co.in/nktv/index.m3u8
+#EXTINF:-1 tvg-id="PearTV.in" tvg-name="Pear TV" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_PEARS_TV/images/LOGO_HD/image.png" tvg-country="IN" tvg-language="Assamese" group-title="IN",Pear TV
+https://fta.ektv.in/live/695/master.m3u8
+#EXTINF:-1 tvg-id="PragNews.in" tvg-name="Prag News" tvg-logo="https://ik.imagekit.io/settopboxfta/Prag_News.png" tvg-country="IN" tvg-language="Assamese" group-title="IN",Prag News
+https://d1msejlow1t3l4.cloudfront.net/fta/pragnews/playlist.m3u8
+#EXTINF:-1 tvg-id="PrathamKhabar24x7.in" tvg-name="Pratham Khabar 24x7" tvg-logo="https://ik.imagekit.io/settopboxfta/Pratham_Khabar_24x7.png" tvg-country="IN" tvg-language="Assamese" group-title="IN",Pratham Khabar 24x7
+https://livelegitpro.in/hls2/newstime/index.m3u8
+#EXTINF:-1 tvg-id="PratidinTime.in" tvg-name="Pratidin Time" tvg-logo="https://ik.imagekit.io/settopboxfta/Pratidin_Time.png" tvg-country="IN" tvg-language="Assamese" group-title="IN",Pratidin Time
+https://cdn.pishow.tv/ott/live/1437/master.m3u8
+#EXTINF:-1 tvg-id="Ramdhenu.in" tvg-name="Ramdhenu" tvg-logo="https://ik.imagekit.io/settopboxfta/Ramdhenu.png" tvg-country="IN" tvg-language="Assamese" group-title="IN",Ramdhenu
+https://mumt01.tangotv.in/O5aw8Zn3RAMDHENU/index.m3u8
+#EXTINF:-1 tvg-id="Rang.in" tvg-name="Rang" tvg-logo="https://ik.imagekit.io/settopboxfta/Rang.png" tvg-country="IN" tvg-language="Assamese" group-title="IN",Rang
+https://cdn.pishow.tv/ott/live/10017/master.m3u8
+#EXTINF:-1 tvg-id="Rengoni.in" tvg-name="Rengoni" tvg-logo="https://ik.imagekit.io/settopboxfta/Rengoni.png" tvg-country="IN" tvg-language="Assamese" group-title="IN",Rengoni
+https://fta.ektv.in/live/709/master.m3u8
+#EXTINF:-1 tvg-id="Spondon.in" tvg-name="Spondon" tvg-logo="https://ik.imagekit.io/settopboxfta/Spondon.png" tvg-country="IN" tvg-language="Assamese" group-title="IN",Spondon
+https://indianews-yupptv.vgcdn.net/vglive-sk-926943/index.m3u8

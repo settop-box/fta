@@ -1,0 +1,9 @@
+#EXTM3U x-tvg-url="https://settop-box.github.io/fta/epg.xml"
+#EXTINF:-1 tvg-id="PearTV.in" tvg-name="Pear TV" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_PEARS_TV/images/LOGO_HD/image.png" tvg-country="IN" tvg-language="Assamese" group-title="Entertainment",Pear TV
+https://fta.ektv.in/live/695/master.m3u8
+#EXTINF:-1 tvg-id="Rang.in" tvg-name="Rang" tvg-logo="https://ik.imagekit.io/settopboxfta/Rang.png" tvg-country="IN" tvg-language="Assamese" group-title="Entertainment",Rang
+https://cdn.pishow.tv/ott/live/10017/master.m3u8
+#EXTINF:-1 tvg-id="Rengoni.in" tvg-name="Rengoni" tvg-logo="https://ik.imagekit.io/settopboxfta/Rengoni.png" tvg-country="IN" tvg-language="Assamese" group-title="Entertainment",Rengoni
+https://fta.ektv.in/live/709/master.m3u8
+#EXTINF:-1 tvg-id="Spondon.in" tvg-name="Spondon" tvg-logo="https://ik.imagekit.io/settopboxfta/Spondon.png" tvg-country="IN" tvg-language="Assamese" group-title="Entertainment",Spondon
+https://indianews-yupptv.vgcdn.net/vglive-sk-926943/index.m3u8
