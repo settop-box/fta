@@ -6,7 +6,7 @@
   </channel>
   <channel id="AndFlixHD.in">
     <display-name>&flix HD</display-name>
-    <icon src="https://intvschedule.com" />
+    <icon src="https://ik.imagekit.io/settopboxfta/And_Flix_HD.png" />
   </channel>
   <channel id="AndTV.in">
     <display-name>&TV</display-name>
@@ -102,7 +102,7 @@
   </channel>
   <channel id="AdithyaTV.in">
     <display-name>Adithya TV</display-name>
-    <icon src="https://intvschedule.com" />
+    <icon src="https://ik.imagekit.io/settopboxfta/Adithya_TV.png" />
   </channel>
   <channel id="AlJazeeraEnglish.in">
     <display-name>Al Jazeera English</display-name>
