@@ -2,7 +2,7 @@ import re
 import requests
 
 M3U_URL = ""https://iptv-org.github.io/iptv/countries/in.m3u"
-CHANNELS_API_URL = ""https://iptv-org.github.io/iptv/countries/in.m3u"
+CHANNELS_API_URL = ""https://iptv-org.github.io/api/channels.json"
 
 # 1. IPTV-Org API से चैनलों की भाषा (Language) और देश (Country) का डेटा लाना
 api_response = requests.get(CHANNELS_API_URL)
