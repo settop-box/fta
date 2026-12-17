@@ -276,8 +276,8 @@ CHANNELS = [
         "url": "https://intvschedule.com/channel/alankar/"
     },
     {
-        "id": "ALLTimeMOVIES.in",
-        "name": "ALL Time MOVIES",
+        "id": "AllTimeMovies.in",
+        "name": "All Time Movies",
         "logo": "https://ik.imagekit.io/settopboxfta/ALL_Time_MOVIES.png",
         "url": "https://intvschedule.com/channel/all-time-movies/"
     },
