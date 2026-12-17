@@ -2,7 +2,7 @@ import re
 import requests
 
 M3U_URL = ""https://iptv-org.github.io/iptv/countries/in.m3u"
-CHANNELS_API_URL = ""https://iptv-org.github.io/api/channels.json"
+CHANNELS_API_URL = "https://iptv-org.github.io/api/channels.json"
 EPG_URL = "https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz"
 
 # 1. IPTV-Org API से देश (Country) का डेटा लाना
