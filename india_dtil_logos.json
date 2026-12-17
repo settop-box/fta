@@ -1,1 +1,677 @@
-[]
+[
+  {
+    "tvg_name": "9X Jhakaas",
+    "tvg_id": "9XJhakaas.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s90012_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "Aakaash Aath",
+    "tvg_id": "AakaashAath.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s142510_ld_h15_ab.png"
+  },
+  {
+    "tvg_name": "Aastha Bhajan",
+    "tvg_id": "AasthaBhajan.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s142514_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "Aastha Kannada",
+    "tvg_id": "AasthaKannada.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s158134_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "Aastha Telugu",
+    "tvg_id": "AasthaTelugu.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s158136_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "ABN Andhra Jyoti",
+    "tvg_id": "ABNAndhraJyoti.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s142517_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "ABP Ananda",
+    "tvg_id": "ABPAnanda.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s142518_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "ABP Majha",
+    "tvg_id": "ABPMajha.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s142521_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "ABP News",
+    "tvg_id": "ABPNews.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s158138_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "like Gecko) Chrome/154.0.0.0 Safari/537.36\" group-title=\"Movies\",Anmol Cinema",
+    "tvg_id": "AnmolCinema.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/GNLZZGG00260YG8.png"
+  },
+  {
+    "tvg_name": "Aradana TV",
+    "tvg_id": "AradanaTV.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s142649_ld_h9_aa.png"
+  },
+  {
+    "tvg_name": "Asianet Suvarna News",
+    "tvg_id": "AsianetSuvarnaNews.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s142682_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "Assam Talks",
+    "tvg_id": "AssamTalks.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s142683_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "Ayush TV",
+    "tvg_id": "AyushTV.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s142692_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "B4U Kadak",
+    "tvg_id": "B4UKadak.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s142695_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "B4U Music",
+    "tvg_id": "B4UMusic.in@India",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s158141_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "Bharat24",
+    "tvg_id": "Bharat24.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s142710_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "like Gecko) Chrome/154.0.0.0 Safari/537.36\" group-title=\"Entertainment\",Big Magic",
+    "tvg_id": "BigMagic.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/GNLZZGG002YJ850.png"
+  },
+  {
+    "tvg_name": "Channel Divya",
+    "tvg_id": "ChannelDivya.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s143010_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "CNN News 18",
+    "tvg_id": "CNNNews18.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s142747_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "CTVN AKD Plus",
+    "tvg_id": "CTVNAKDPlus.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s142754_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "Darshana TV",
+    "tvg_id": "DarshanaTV.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s142774_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "like Gecko) Chrome/147.0.0.0 Safari/537.36\" group-title=\"General\",DD Assam",
+    "tvg_id": "DDAssam.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s142777_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "DD Bangla",
+    "tvg_id": "DDBangla.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s142778_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "like Gecko) Chrome/147.0.0.0 Safari/537.36\" group-title=\"General\",DD Girnar",
+    "tvg_id": "DDGirnar.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s142782_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "like Gecko) Chrome/147.0.0.0 Safari/537.36\" group-title=\"General\",DD Himachal Pradesh",
+    "tvg_id": "DDHimachalPradesh.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s142785_ld_h9_aa.png"
+  },
+  {
+    "tvg_name": "like Gecko) Chrome/147.0.0.0 Safari/537.36\" group-title=\"General\",DD India",
+    "tvg_id": "DDIndia.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s158251_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "DD Jharkhand",
+    "tvg_id": "DDJharkhand.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s142787_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "DD Madhya Pradesh",
+    "tvg_id": "DDMadhyaPradesh.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s142790_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "DD Punjabi",
+    "tvg_id": "DDPunjabi.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s142800_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "DD Sports",
+    "tvg_id": "DDSports.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s158255_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "DD Sports HD",
+    "tvg_id": "DDSports.in@HD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s158255_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "DD Uttar Pradesh",
+    "tvg_id": "DDUttarPradesh.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s142807_ld_h9_ab.png"
+  },
+  {
+    "tvg_name": "DD Uttarakhand",
+    "tvg_id": "DDUttarakhand.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s142809_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "DY 365",
+    "tvg_id": "DY365.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s143015_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "like Gecko) Chrome/147.0.0.0 Safari/537.36\" group-title=\"Entertainment\",Epic Bharat",
+    "tvg_id": "EpicBharat.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/GNLZZGG0032BW6T.png"
+  },
+  {
+    "tvg_name": "Epic Bharat Digital",
+    "tvg_id": "EpicBharat.in@Digital",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/GNLZZGG0032BW6T.png"
+  },
+  {
+    "tvg_name": "like Gecko) Chrome/147.0.0.0 Safari/537.36\" group-title=\"Movies\",Epic Bhojpuri",
+    "tvg_id": "EpicBhojpuri.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/GNLZZGG0032BVJ8.png"
+  },
+  {
+    "tvg_name": "Epic Bhojpuri Digital",
+    "tvg_id": "EpicBhojpuri.in@Digital",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/GNLZZGG0032BVJ8.png"
+  },
+  {
+    "tvg_name": "ETV Cinema",
+    "tvg_id": "ETVCinema.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s143026_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "ETV Cinema HD",
+    "tvg_id": "ETVCinema.in@HD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s143026_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "ETV Telangana",
+    "tvg_id": "ETVTelangana.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s143032_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "like Gecko) Chrome/147.0.0.0 Safari/537.36\" group-title=\"Entertainment\",Fakt Marathi",
+    "tvg_id": "FaktMarathi.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s143038_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "Goldmines Movies",
+    "tvg_id": "GoldminesMovies.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s142881_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "like Gecko) Chrome/147.0.0.0 Safari/537.36\" group-title=\"Religious\",Goodness TV",
+    "tvg_id": "GoodnessTV.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s143091_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "Gulistan News",
+    "tvg_id": "GulistanNews.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s143097_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "Hare Krsna TV",
+    "tvg_id": "HareKrsnaTV.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s143102_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "Hindu Dharmam",
+    "tvg_id": "HinduDharmam.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s143131_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "History TV18 HD",
+    "tvg_id": "HistoryTV18.in@HD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s143133_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "HMTV (India)",
+    "tvg_id": "HMTV.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s143136_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "like Gecko) Chrome/147.0.0.0 Safari/537.36\" group-title=\"News\",India News",
+    "tvg_id": "IndiaNews.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s143190_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "like Gecko) Chrome/147.0.0.0 Safari/537.36\" group-title=\"News\",India News Haryana",
+    "tvg_id": "IndiaNewsHaryana.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s143192_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "Janam TV",
+    "tvg_id": "JanamTV.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s143221_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "Jinvani Channel",
+    "tvg_id": "JinvaniChannel.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s143230_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "JK 24x7 News",
+    "tvg_id": "JK24x7News.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s143237_ld_h9_aa.png"
+  },
+  {
+    "tvg_name": "Kairali News",
+    "tvg_id": "KairaliNews.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s143246_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "Kalaignar Murasu",
+    "tvg_id": "KalaignarMurasu.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s143561_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "Kalaignar Seithigal",
+    "tvg_id": "KalaignarSeithigal.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s143769_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "Kaumudy TV",
+    "tvg_id": "KaumudyTV.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s143259_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "like Gecko) Chrome/147.0.0.0 Safari/537.36\" group-title=\"News\",Khabrain Abhi Tak",
+    "tvg_id": "KhabrainAbhiTak.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s143262_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "Kolkata TV",
+    "tvg_id": "KolkataTV.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s143271_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "Madha TV",
+    "tvg_id": "MadhaTV.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s143287_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "Manoranjan Grand",
+    "tvg_id": "ManoranjanGrand.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s143302_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "like Gecko) Chrome/147.0.0.0 Safari/537.36\" group-title=\"Movies\",Manoranjan Movies",
+    "tvg_id": "ManoranjanMovies.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s143303_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "MBC TV",
+    "tvg_id": "MBCTV.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s135691_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "Mh 1 Music",
+    "tvg_id": "Mh1Music.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s143539_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "like Gecko) Chrome/147.0.0.0 Safari/537.36\" group-title=\"News\",Mh 1 News",
+    "tvg_id": "Mh1News.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s143540_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "like Gecko) Chrome/147.0.0.0 Safari/537.36\" group-title=\"Music\",Music India",
+    "tvg_id": "MusicIndia.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s143563_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "NDTV 24x7",
+    "tvg_id": "NDTV24x7.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s154895_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "News 1st",
+    "tvg_id": "News1st.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s143587_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "News 24 (India)",
+    "tvg_id": "News24.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s90009_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "News India 24x7",
+    "tvg_id": "NewsIndia24x7.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/GNLZZGG002N1TXH.png"
+  },
+  {
+    "tvg_name": "News Nation",
+    "tvg_id": "NewsNation.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s143596_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "NewsX",
+    "tvg_id": "NewsX.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s143624_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "Odisha TV",
+    "tvg_id": "OdishaTV.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s143639_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "Oscar Movies Bhojpuri",
+    "tvg_id": "OscarMoviesBhojpuri.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s143638_ld_h9_ab.png"
+  },
+  {
+    "tvg_name": "Pasand TV",
+    "tvg_id": "PasandTV.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/GNLZZGG002NFYY1.png"
+  },
+  {
+    "tvg_name": "Polimer News",
+    "tvg_id": "PolimerNews.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s143664_ld_h9_aa.png"
+  },
+  {
+    "tvg_name": "Polimer TV",
+    "tvg_id": "PolimerTV.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s143665_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "Powervision TV",
+    "tvg_id": "PowervisionTV.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s143670_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "Prag News",
+    "tvg_id": "PragNews.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s143671_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "Prameya News7",
+    "tvg_id": "PrameyaNews7.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s143578_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "PTC Simran",
+    "tvg_id": "PTCSimran.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/GNLZZGG002NG05K.png"
+  },
+  {
+    "tvg_name": "Punjabi Hits",
+    "tvg_id": "PunjabiHits.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s143691_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "Puthiya Thalaimurai",
+    "tvg_id": "PuthiyaThalaimurai.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s143692_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "Puthuyugam TV",
+    "tvg_id": "PuthuyugamTV.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s143693_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "Ramdhenu",
+    "tvg_id": "Ramdhenu.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s143717_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "like Gecko) Chrome/147.0.0.0 Safari/537.36\" group-title=\"Undefined\",Rengoni",
+    "tvg_id": "Rengoni.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s143722_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "Reporter TV",
+    "tvg_id": "ReporterTV.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s85096_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "Republic Bharat",
+    "tvg_id": "RepublicBharat.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s143724_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "Republic TV",
+    "tvg_id": "RepublicTV.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s143723_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "Rupasi Bangla",
+    "tvg_id": "RupasiBangla.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s143733_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "Sach Bedhadak",
+    "tvg_id": "SachBedhadak.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s158864_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "Sadhna TV",
+    "tvg_id": "SadhnaTV.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s143736_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "Salaam TV",
+    "tvg_id": "SalaamTV.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s144466_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "Sandesh News",
+    "tvg_id": "SandeshNews.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s143755_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "like Gecko) Chrome/147.0.0.0 Safari/537.36\" group-title=\"Music\",Sangeet Bhojpuri",
+    "tvg_id": "SangeetBhojpuri.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s143757_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "Sansad TV 2",
+    "tvg_id": "SansadTV2.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s143761_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "Sansad TV 2 HD",
+    "tvg_id": "SansadTV2.in@HD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s143761_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "Santvani Channel",
+    "tvg_id": "SantvaniChannel.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s143763_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "Sathiyam TV",
+    "tvg_id": "SathiyamTV.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s143765_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "Shalom",
+    "tvg_id": "Shalom.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s143774_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "Shemaroo Josh",
+    "tvg_id": "ShemarooJosh.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/GNLZZGG00297P3E.png"
+  },
+  {
+    "tvg_name": "Shemaroo Umang",
+    "tvg_id": "ShemarooUmang.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s143779_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "Siri Kannada",
+    "tvg_id": "SiriKannada.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s143790_ld_h9_aa.png"
+  },
+  {
+    "tvg_name": "Sirippoli TV",
+    "tvg_id": "SirippoliTV.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s143791_ld_h9_aa.png"
+  },
+  {
+    "tvg_name": "Songdew TV",
+    "tvg_id": "SongdewTV.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s142920_ld_h9_aa.png"
+  },
+  {
+    "tvg_name": "Sony Entertainment Television HD",
+    "tvg_id": "SonyEntertainmentTelevision.in@HD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s159096_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "Sony Max",
+    "tvg_id": "SonyMax.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s157590_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "Star Maa Movies HD",
+    "tvg_id": "StarMaaMovies.in@HD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s143826_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "SVBC 2",
+    "tvg_id": "SVBC2.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s143890_ld_h9_aa.png"
+  },
+  {
+    "tvg_name": "SVBC",
+    "tvg_id": "SVBC.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s143889_ld_h9_ab.png"
+  },
+  {
+    "tvg_name": "T News",
+    "tvg_id": "TNews.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s143919_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "Tarang TV",
+    "tvg_id": "TarangTV.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s143927_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "Thanthi One",
+    "tvg_id": "ThanthiOne.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s158791_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "Thanthi TV",
+    "tvg_id": "ThanthiTV.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s144000_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "like Gecko) Chrome/147.0.0.0 Safari/537.36\" group-title=\"Undefined\",The Q India",
+    "tvg_id": "TheQIndia.us@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s144002_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "TV5 Kannada",
+    "tvg_id": "TV5Kannada.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s144024_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "V6 News",
+    "tvg_id": "V6News.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s144047_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "like Gecko) Chrome/147.0.0.0 Safari/537.36\" group-title=\"Entertainment\",Vasanth TV",
+    "tvg_id": "VasanthTV.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s144068_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "Vedic",
+    "tvg_id": "Vedic.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/s144069_ld_h15_aa.png"
+  },
+  {
+    "tvg_name": "Zee 24 Ghanta",
+    "tvg_id": "Zee24Ghanta.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/GNLZZGG0022KGXP.png"
+  },
+  {
+    "tvg_name": "Zee 24 Kalak",
+    "tvg_id": "Zee24Kalak.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/GNLZZGG00230P1R.png"
+  },
+  {
+    "tvg_name": "Zee 24 Taas",
+    "tvg_id": "Zee24Taas.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/GNLZZGG00230LKE.png"
+  },
+  {
+    "tvg_name": "like Gecko) Chrome/154.0.0.0 Safari/537.36\" group-title=\"Movies\",Zee Action",
+    "tvg_id": "ZeeAction.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/GNLZZGG0022K5ZV.png"
+  },
+  {
+    "tvg_name": "Zee Bharat",
+    "tvg_id": "ZeeBharat.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/GNLZZGG00230QBL.png"
+  },
+  {
+    "tvg_name": "Zee Bihar Jharkhand",
+    "tvg_id": "ZeeBiharJharkhand.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/GNLZZGG00230Y44.png"
+  },
+  {
+    "tvg_name": "Zee Business",
+    "tvg_id": "ZeeBusiness.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/GNLZZGG00230YYJ.png"
+  },
+  {
+    "tvg_name": "Zee Delhi NCR Haryana",
+    "tvg_id": "ZeeDelhiNCRHaryana.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/GNLZZGG0023166M.png"
+  },
+  {
+    "tvg_name": "Zee Madhya Pradesh Chhattisgarh",
+    "tvg_id": "ZeeMadhyaPradeshChhattisgarh.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/GNLZZGG002316X5.png"
+  },
+  {
+    "tvg_name": "Zee News",
+    "tvg_id": "ZeeNews.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/GNLZZGG0023VWYC.png"
+  },
+  {
+    "tvg_name": "Zee Punjab Haryana Himachal",
+    "tvg_id": "ZeePunjabHaryanaHimachal.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/GNLZZGG0022KHKS.png"
+  },
+  {
+    "tvg_name": "Zee Rajasthan",
+    "tvg_id": "ZeeRajasthan.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/GNLZZGG00231732.png"
+  },
+  {
+    "tvg_name": "Zee Telugu News",
+    "tvg_id": "ZeeTeluguNews.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/GNLZZGG0023178R.png"
+  },
+  {
+    "tvg_name": "Zee Uttar Pradesh/Uttarakhand",
+    "tvg_id": "ZeeUttarPradeshUttarakhand.in@SD",
+    "original_logo_url": "https://dtil.tmsimg.com/assets/GNLZZGG002317GQ.png"
+  }
+]
