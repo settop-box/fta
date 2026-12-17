@@ -129,7 +129,7 @@ https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/70d4f6874fa64032a685e3123520f07d/in
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/a70323c56ac647c2a8c8fc34e4c73912/index.m3u8
 #EXTINF:-1 tvg-id="GoodNewsToday.in" tvg-name="Good News Today" tvg-logo="https://ik.imagekit.io/settopboxfta/Good_News_Today.png" tvg-country="IN" tvg-language="Hindi" group-title="Hindi",Good News Today
 https://feeds.intoday.in/gnt/api/master.m3u8
-#EXTINF:-1 tvg-id="Sony.Kal.us2" tvg-name="Sony Kal" tvg-logo="https://ik.imagekit.io/settopboxfta/Sony_Kal.png" tvg-country="US" tvg-language="Hindi" group-title="Hindi",Sony Kal
+#EXTINF:-1 tvg-id="Sony.KAL.us2" tvg-name="Sony KAL" tvg-logo="https://ik.imagekit.io/settopboxfta/Sony_Kal.png" tvg-country="US" tvg-language="Hindi" group-title="Hindi",Sony Kal
 https://wurlsonypicturestv.global.transmit.live/hls/68deeb1c0238cda82df543dd/v1/spt_sonykal_1/lg_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 tvg-id="Zee.TV.us2" tvg-name="Zee TV HD UK" tvg-logo="https://ik.imagekit.io/settopboxfta/Zee_TV_HD.png" tvg-country="UK" tvg-language="Hindi" group-title="Hindi",Zee TV HD UK
 https://d47ddb99.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1kZV9aZWVUVkhEVUtHZXJtYW55X0hMUw/playlist.m3u8
