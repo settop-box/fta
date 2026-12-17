@@ -4,9 +4,11 @@ from datetime import datetime, timezone, timedelta
 import re
 import gzip
 import html
+import xml.etree.ElementTree as ET
+import io
 
 # ==========================================
-# YAHAN CHANNELS ADD KAREIN (TVGenie + INTV)
+# 1. TVGENIE + INTV CHANNELS
 # ==========================================
 CHANNELS = [
     {
@@ -312,10 +314,20 @@ CHANNELS = [
     {
         "id": "JonackTV.in",
         "name": "Jonack TV",
-        "logo": "https://ik.imagekit.io/settopboxfta/Jonack.png",
-        "url": "https://intvschedule.com/channel/jonack-tv/"
+        "logo": "https://imagekit.io",
+        "url": "https://intvschedule.com"
     }
 ]
+
+# ==========================================
+# 2. EPGSHARE01 (US2) CHANNELS
+# ==========================================
+EPGSHARE_URL = "https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz"
+EPGSHARE_CHANNELS = {
+    "Sony.KAL.us2",
+    "and.TV.us2",
+    "Zee.TV.us2"
+}
 
 def safe_xml(text):
     return html.escape(str(text), quote=True)
@@ -338,30 +350,30 @@ headers = {
 ist = timezone(timedelta(hours=5, minutes=30))
 default_date = datetime.now(ist).date()
 
-xml = ['<?xml version="1.0" encoding="UTF-8"?>', '<tv>']
+channel_tags = []
+programme_tags = []
 
+# 1. TVGenie + INTV Channel Tags Add Karna
 for ch in CHANNELS:
-    xml.append(f'  <channel id="{safe_xml(ch["id"])}">')
-    xml.append(f'    <display-name>{safe_xml(ch["name"])}</display-name>')
-    xml.append(f'    <icon src="{safe_xml(ch["logo"])}" />')
-    xml.append('  </channel>')
+    channel_tags.append(f'  <channel id="{safe_xml(ch["id"])}">')
+    channel_tags.append(f'    <display-name>{safe_xml(ch["name"])}</display-name>')
+    channel_tags.append(f'    <icon src="{safe_xml(ch["logo"])}" />')
+    channel_tags.append('  </channel>')
 
 page_cache = {}
 
+# 2. TVGenie + INTV Schedule Scrape Karna
 for ch in CHANNELS:
     try:
         url = ch["url"]
         if url not in page_cache:
             res = requests.get(url, headers=headers, timeout=15)
             page_cache[url] = res.text
-        
+
         soup = BeautifulSoup(page_cache[url], "html.parser")
         full_text = "\n".join([line.strip() for line in soup.get_text("\n").split("\n") if line.strip()])
         count = 0
 
-        # ==========================================
-        # PARSER 1: TVGENIE.IN (Complete List Table)
-        # ==========================================
         if "tvgenie.in" in url:
             date_match = re.search(r"Last updated:\s*([A-Za-z]+\s+\d{1,2},\s+\d{4})", full_text)
             if date_match:
@@ -386,15 +398,11 @@ for ch in CHANNELS:
                             dur_delta = timedelta(minutes=30)
                         dt_end = dt_start + dur_delta
 
-                        xml.append(f'  <programme start="{dt_start.strftime("%Y%m%d%H%M%S")} +0530" stop="{dt_end.strftime("%Y%m%d%H%M%S")} +0530" channel="{safe_xml(ch["id"])}">')
-                        xml.append(f'    <title>{safe_xml(title)}</title>')
-                        xml.append(f'    <icon src="{safe_xml(ch["logo"])}" />')
-                        xml.append('  </programme>')
+                        programme_tags.append(f'  <programme start="{dt_start.strftime("%Y%m%d%H%M%S")} +0530" stop="{dt_end.strftime("%Y%m%d%H%M%S")} +0530" channel="{safe_xml(ch["id"])}">')
+                        programme_tags.append(f'    <title>{safe_xml(title)}</title>')
+                        programme_tags.append(f'    <icon src="{safe_xml(ch["logo"])}" />')
+                        programme_tags.append('  </programme>')
                         count += 1
-
-        # ==========================================
-        # PARSER 2: INTVSCHEDULE.COM
-        # ==========================================
         else:
             prog_pics = {}
             for img in soup.find_all("img"):
@@ -413,22 +421,22 @@ for ch in CHANNELS:
                 try:
                     s_clean = re.sub(r"\s+", " ", start_raw.strip())
                     e_clean = re.sub(r"\s+", " ", end_raw.strip())
-                    
+
                     t_start_obj = datetime.strptime(s_clean, "%I:%M %p").time()
                     t_end_obj = datetime.strptime(e_clean, "%I:%M %p").time()
-                    
+
                     dt_start = datetime.combine(base_date, t_start_obj)
                     dt_end = datetime.combine(base_date, t_end_obj)
-                    
+
                     if dt_end <= dt_start:
                         dt_end += timedelta(days=1)
-                    
+
                     pic_url = safe_xml(prog_pics.get(title.strip(), ch["logo"]))
-                    
-                    xml.append(f'  <programme start="{dt_start.strftime("%Y%m%d%H%M%S")} +0530" stop="{dt_end.strftime("%Y%m%d%H%M%S")} +0530" channel="{safe_xml(ch["id"])}">')
-                    xml.append(f'    <title>{safe_xml(title.strip())}</title>')
-                    xml.append(f'    <icon src="{pic_url}" />')
-                    xml.append('  </programme>')
+
+                    programme_tags.append(f'  <programme start="{dt_start.strftime("%Y%m%d%H%M%S")} +0530" stop="{dt_end.strftime("%Y%m%d%H%M%S")} +0530" channel="{safe_xml(ch["id"])}">')
+                    programme_tags.append(f'    <title>{safe_xml(title.strip())}</title>')
+                    programme_tags.append(f'    <icon src="{pic_url}" />')
+                    programme_tags.append('  </programme>')
                     count += 1
                 except Exception:
                     continue
@@ -437,8 +445,43 @@ for ch in CHANNELS:
     except Exception as e:
         print(f"Error fetching {ch['name']}: {e}")
 
-xml.append('</tv>')
-final_xml = "\n".join(xml)
+# 3. EPGShare01 (US2) Channels Filter Karke Merge Karna
+try:
+    print(f"Downloading US2 EPG from {EPGSHARE_URL}...")
+    res_us2 = requests.get(EPGSHARE_URL, headers=headers, stream=True, timeout=60)
+    res_us2.raise_for_status()
+    gz_file = gzip.GzipFile(fileobj=io.BytesIO(res_us2.content))
+
+    us2_counts = {ch: 0 for ch in EPGSHARE_CHANNELS}
+    context = ET.iterparse(gz_file, events=("end",))
+
+    for event, elem in context:
+        if elem.tag == "channel":
+            ch_id = elem.get("id")
+            if ch_id in EPGSHARE_CHANNELS:
+                ET.indent(elem, space="  ", level=1)
+                channel_tags.append("  " + ET.tostring(elem, encoding="unicode").strip())
+            elem.clear()
+        elif elem.tag == "programme":
+            ch_id = elem.get("channel")
+            if ch_id in EPGSHARE_CHANNELS:
+                ET.indent(elem, space="  ", level=1)
+                programme_tags.append("  " + ET.tostring(elem, encoding="unicode").strip())
+                us2_counts[ch_id] += 1
+            elem.clear()
+
+    for ch_id, cnt in us2_counts.items():
+        print(f"Total {cnt} programs added for {ch_id}")
+except Exception as e:
+    print(f"Error fetching US2 EPG: {e}")
+
+# 4. Final XML Combine Karna (XMLTV standard)
+final_xml = "\n".join(
+    ['<?xml version="1.0" encoding="UTF-8"?>', '<tv generator-info-name="MergedEPG">']
+    + channel_tags
+    + programme_tags
+    + ['</tv>']
+)
 
 with open("epg.xml", "w", encoding="utf-8") as f:
     f.write(final_xml)
@@ -446,3 +489,4 @@ with open("epg.xml", "w", encoding="utf-8") as f:
 with gzip.open("epg.xml.gz", "wb") as f_gz:
     f_gz.write(final_xml.encode("utf-8"))
 
+print("Successfully saved merged epg.xml and epg.xml.gz!")
