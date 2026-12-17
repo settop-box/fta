@@ -330,116 +330,22 @@ EPGSHARE_CHANNELS = {
 }
 
 # ==========================================
-# 2. MULTIPLE EPGSHARE01 SOURCES & CHANNELS
+# 3. EPGSHARE01 (HK1) CHANNELS
 # ==========================================
-EPGSHARE_SOURCES = [
-    {
-        "name": "HK1",
-        "url": "https://epgshare01.online/epgshare01/epg_ripper_HK1.xml.gz",
-        "channels": {
-            "COLORS.hk",
-            "Sony.MAX.hk",
-            "Sony.SAB.hk",
-            "Sony.TV.(India).hk",
-            "Star.Bharat.hk",
-            "Star.Gold.hk",
-            "STAR.PLUS.hk",
-            "Zee.Cinema.International.hk",
-            "Zee.TV.hk"
-        }
-    },
-    {
-        "name": "IN1",
-        "url": "https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz",
-        "channels": {
-            "22Scope.News.in"
-        }
-    },
-    {
-        "name": "IN2",
-        "url": "https://epgshare01.online/epgshare01/epg_ripper_IN2.xml.gz",
-        "channels": {
-            "And.Pictures.Tv.Channel.Today.in2"
-        }
-    },
-    {
-        "name": "IN4",
-        "url": "https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz",
-        "channels": {
-            "10.TV.in",
-            "24.GHANTA.in",
-            "7S.MUSIC.in",
-            "9X.Jalwa.in",
-            "9X.JHAKAAS.in",
-            "9XM.in",
-            "9X.TASHAN.in"
-        }
-    },
-    {
-        "name": "SG1",
-        "url": "https://epgshare01.online/epgshare01/epg_ripper_SG1.xml.gz",
-        "channels": {
-            "Colors.sg",
-            "Colors.Tamil.HD.sg",
-            "MTV.India.sg",
-            "SAB.TV.sg",
-            "SET.(HINDI).sg",
-            "SONY.MAX.sg",
-            "Sony.YAY!.sg",
-            "Star.Bharat.sg",
-            "STAR.Gold.sg",
-            "Star.Maa.sg",
-            "STAR.Plus.sg",
-            "Sun.Life.sg",
-            "Sun.Music.sg",
-            "Sun.News.sg",
-            "Sun.TV.sg",
-            "TVBS.Asia.sg",
-            "TVBS.News.sg",
-            "Vijay.sg",
-            "Zee.Tamil.sg",
-            "Zee.Thirai.sg",
-            "ZEE.TV.sg",
-            "Zoom.TV.sg"
-        }
-    },
-    {
-        "name": "UK1",
-        "url": "https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz",
-        "channels": {
-            "Aastha.uk"
-            "B4U.Movies.uk"
-            "B4U.Music.uk"
-            "ColorsCineplex.uk",
-            "ColorsGujarati.uk",
-            "COLORS.HD.uk",
-            "ColorsRishtey.uk",
-            "Sanskar.uk",
-            "SONY.MAX.2.uk",
-            "SONY.MAX.HD.uk",
-            "SONY.SAB.uk",
-            "SONY.TV.HD.uk",
-            "Travelxp.uk",
-            "Utsav.Bharat.uk",
-            "Utsav.Gold.HD.uk",
-            "Utsav.GOLD.uk",
-            "Utsav.Plus.HD.uk",
-            "UTV.uk",
-            "WildEarth.uk",
-            "Zee.Cinema.uk",
-            "Zee.TV.HD.uk"
-        }
-    },
-    {
-        "name": "US2",
-        "url": "https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz",
-        "channels": {
-            "Sony.KAL.us2",
-            "and.TV.us2",
-            "Zee.TV.us2"
-        }
-    }
-]
+EPGSHARE_URL = "https://epgshare01.online/epgshare01/epg_ripper_HK1.xml.gz"
+EPGSHARE_CHANNELS = {
+    "COLORS.hk",
+    "Sony.MAX.hk",
+    "Sony.SAB.hk",
+    "Sony.TV.(India).hk",
+    "Star.Bharat.hk",
+    "Star.Gold.hk",
+    "STAR.PLUS.hk",
+    "Zee.Cinema.International.hk",
+    "Zee.TV.hk"
+}
+    
+
 
 
 def safe_xml(text):
