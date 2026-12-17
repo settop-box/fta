@@ -2,7 +2,7 @@ import re
 import requests
 
 # अपना सोर्स M3U या EPG लिंक यहाँ डालें
-SOURCE_URL = "https://github.io"
+SOURCE_URL = "https://iptv-org.github.io/iptv/countries/in.m3u"
 
 response = requests.get(SOURCE_URL)
 content = response.text
