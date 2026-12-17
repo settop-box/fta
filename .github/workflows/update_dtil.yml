@@ -1,15 +1,15 @@
-name: Auto Update India DTIL Logos
+name: Auto Update India DTIL M3U
 
 on:
   schedule:
-    - cron: '0 3 * * *' # हर दिन सुबह 3:00 UTC (8:30 AM IST) पर अपने आप चलेगा
-  workflow_dispatch: # GitHub के Actions टैब से कभी भी तुरंत चलाने के लिए बटन
+    - cron: '0 3 * * *' # हर दिन सुबह 8:30 AM IST पर अपने आप चलेगा
+  workflow_dispatch:
 
 permissions:
-  contents: write # रिपॉजिटरी में फाइलें सेव/पुश करने की अनुमति के लिए
+  contents: write
 
 jobs:
-  update-logos:
+  update-m3u:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -23,13 +23,16 @@ jobs:
       - name: Install dependencies
         run: pip install requests
 
-      - name: Run DTIL logo extraction script
+      - name: Run M3U generator script
         run: python get_dtil_logos.py
 
-      - name: Commit and push updated files
+      - name: Commit and push updated M3U
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@https://github.com"
-          git add india_dtil_logos.csv india_dtil_logos.json
-          git diff --quiet && git diff --staged --quiet || (git commit -m "Auto-update India dtil.tmsimg logos" && git push)
-          
+          git add india_dtil.m3u
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Auto-update india_dtil.m3u" && git push)
+
+
+
+
