@@ -1,7 +1,7 @@
 import re
 import requests
 
-M3U_URL = ""https://iptv-org.github.io/iptv/countries/in.m3u"
+M3U_URL = "https://iptv-org.github.io/iptv/countries/in.m3u"
 CHANNELS_API_URL = "https://iptv-org.github.io/api/channels.json"
 EPG_URL = "https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz"
 
@@ -25,7 +25,7 @@ m3u_output = [f'#EXTM3U x-tvg-url="{EPG_URL}"']
 i = 0
 while i < len(lines):
   line = lines[i]
-  # ठीक आपके भेजे गए लिंक (dtil.tmsimg.com/assets/) को मैच करना
+  # केवल dtil.tmsimg.com/assets/ वाले चैनलों को मैच करना
   if line.startswith("#EXTINF:") and "dtil.tmsimg.com/assets/" in line:
     # 1. tvg-id
     tvg_id_match = re.search(r'tvg-id="([^"]*)"', line)
@@ -86,4 +86,3 @@ with open("india_dtil.m3u", "w", encoding="utf-8") as f:
   f.write("\n".join(m3u_output) + "\n")
 
 print(f"Success! Total {len(m3u_output)} lines saved in india_dtil.m3u")
-
