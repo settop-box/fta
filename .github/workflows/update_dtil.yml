@@ -2,7 +2,7 @@ name: Auto Update India DTIL M3U
 
 on:
   schedule:
-    - cron: '0 3 * * *' # हर दिन सुबह 8:30 AM IST पर अपने आप चलेगा
+    - cron: '0 3 * * *'
   workflow_dispatch:
 
 permissions:
@@ -29,10 +29,7 @@ jobs:
       - name: Commit and push updated M3U
         run: |
           git config --global user.name "github-actions[bot]"
-          git config --global user.email "github-actions[bot]@https://github.com"
-          git add india_dtil.m3u
+          git config --global user.email "41898282+github-actions[bot]@https://github.com"
+          git add -f india_dtil.m3u
           git diff --quiet && git diff --staged --quiet || (git commit -m "Auto-update india_dtil.m3u" && git push)
-
-
-
-
+          
