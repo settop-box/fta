@@ -3,15 +3,15 @@
 https://3f56f997.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9BbmRUVl9ITFM/playlist.m3u8
 #EXTINF:-1 tvg-id="AakashAath.in" tvg-name="Aakash Aath" tvg-logo="https://ik.imagekit.io/settopboxfta/Aakash_Aath.png" tvg-country="IN" tvg-language="Bengali" group-title="Entertainment",Aakaash Aath
 https://cdn.pishow.tv/ott/live/969/master.m3u8
-#EXTINF:-1 tvg-id="DangalTV.in@SD" tvg-name="Dangal TV" tvg-logo="https://ik.imagekit.io/settopboxfta/Dangal_TV.png" tvg-country="IN" tvg-language="Hindi"  group-title="Entertainment",Dangal TV
+#EXTINF:-1 tvg-id="DangalTV.in" tvg-name="Dangal TV" tvg-logo="https://ik.imagekit.io/settopboxfta/Dangal_TV.png" tvg-country="IN" tvg-language="Hindi"  group-title="Entertainment",Dangal TV
 https://live-dangal.akamaized.net/liveabr/playlist.m3u8
-#EXTINF:-1 tvg-id="Dangal2.in@SD" tvg-name="Dangal 2" tvg-logo="https://ik.imagekit.io/settopboxfta/Dangal_2.png" tvg-country="IN" tvg-language="Hindi" group-title="Entertainment",Dangal 2
+#EXTINF:-1 tvg-id="Dangal2.in" tvg-name="Dangal 2" tvg-logo="https://ik.imagekit.io/settopboxfta/Dangal_2.png" tvg-country="IN" tvg-language="Hindi" group-title="Entertainment",Dangal 2
 https://live-dangal2.akamaized.net/liveabr/playlist.m3u8
-#EXTINF:-1 tvg-id="DarshanaTV.in@SD" tvg-name="Darshana TV" tvg-logo="https://ik.imagekit.io/settopboxfta/Darshana_TV.png" tvg-country="IN" tvg-language="Malayalam" group-title="Entertainment",Darshana TV
+#EXTINF:-1 tvg-id="DarshanaTV.in" tvg-name="Darshana TV" tvg-logo="https://ik.imagekit.io/settopboxfta/Darshana_TV.png" tvg-country="IN" tvg-language="Malayalam" group-title="Entertainment",Darshana TV
 https://cdn.pishow.tv/ott/live/1453/master.m3u8
-#EXTINF:-1 tvg-id="DDNational.in@HD" tvg-tvg-name="DD National HD" tvg-logo="https://ik.imagekit.io/settopboxfta/DD_National_HD.png" tvg-country="IN" tvg-language="Hindi" group-title="Entertainment",DD National HD
+#EXTINF:-1 tvg-id="DDNationalHD.in" tvg-tvg-name="DD National HD" tvg-logo="https://ik.imagekit.io/settopboxfta/DD_National_HD.png" tvg-country="IN" tvg-language="Hindi" group-title="Entertainment",DD National HD
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/40492a64c1db4a1385ba1a397d357d3a/index.m3u8
-#EXTINF:-1 tvg-id="DDNational.in@SD" tvg-tvg-name="DD National" tvg-logo="https://ik.imagekit.io/settopboxfta/DD_National.png" tvg-country="IN" tvg-language="Hindi" group-title="Entertainment",DD National
+#EXTINF:-1 tvg-id="DDNational.in" tvg-tvg-name="DD National" tvg-logo="https://ik.imagekit.io/settopboxfta/DD_National.png" tvg-country="IN" tvg-language="Hindi" group-title="Entertainment",DD National
 https://cdn.pishow.tv/ott/live/11/master.m3u8
 #EXTINF:-1 tvg-id="PearTV.in" tvg-name="Pear TV" tvg-logo="https://ik.imagekit.io/settopboxfta/Pear_TV.png" tvg-country="IN" tvg-language="Assamese" group-title="Entertainment",Pear TV
 https://fta.ektv.in/live/695/master.m3u8

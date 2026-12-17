@@ -1,11 +1,9 @@
 #EXTM3U x-tvg-url="https://settop-box.github.io/fta/epg.xml"
 #EXTINF:-1 tvg-id="AasthaTelugu.in" tvg-name="Aastha Telugu" tvg-logo="https://ik.imagekit.io/settopboxfta/Aastha_Telugu.png" tvg-country="IN" tvg-language="Telugu" group-title="Religious",Aastha Telugu
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/a3e6a5fec4354ec4ae0ca5ed539ff641/index.m3u8
-#EXTINF:-1 tvg-id="ABNAndhraJyoti.in@HD" tvg-name="ABN Andhra Jyoti" tvg-logo="https://ik.imagekit.io/settopboxfta/ABN_Andhra_Jyoti_HD.png" tvg-country="IN" tvg-language="Telugu" group-title="News",ABN Andhra Jyoti HD
+#EXTINF:-1 tvg-id="ABNAndhraJyoti.in" tvg-name="ABN Andhra Jyoti" tvg-logo="https://ik.imagekit.io/settopboxfta/ABN_Andhra_Jyoti.png" tvg-country="IN" tvg-language="Telugu" group-title="News",ABN Andhra Jyoti HD
 https://stream.ottlive.co.in/abnandhrajyothycdn/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 tvg-id="ABNAndhraJyoti.in@SD" tvg-name="ABN Andhra Jyoti" tvg-logo="https://ik.imagekit.io/settopboxfta/ABN_Andhra_Jyoti.png" tvg-country="IN" tvg-language="Telugu" group-title="News",ABN Andhra Jyoti
-https://stream.ottlive.co.in/abnandhrajyothycdn/tracks-v3a1/mono.ts.m3u8
-#EXTINF:-1 tvg-id="DDSaptagiri.in@SD" tvg-tvg-name="DD Saptagiri" tvg-logo="https://ik.imagekit.io/settopboxfta/DD_Saptagiri.png" tvg-country="IN" tvg-language="Telugu" group-title="General",DD Saptagiri
+#EXTINF:-1 tvg-id="DDSaptagiri.in" tvg-tvg-name="DD Saptagiri" tvg-logo="https://ik.imagekit.io/settopboxfta/DD_Saptagiri.png" tvg-country="IN" tvg-language="Telugu" group-title="General",DD Saptagiri
 https://d2lk5u59tns74c.cloudfront.net/out/v1/26e915d6d12b4a06822c5e33c088ed56/index.m3u8
-#EXTINF:-1 tvg-id="DDYadagiri.in@SD" tvg-tvg-name="DD Yadagiri" tvg-logo="https://ik.imagekit.io/settopboxfta/DD_Yadagiri.png" tvg-country="IN" tvg-language="Telugu" group-title="General",DD Yadagiri
+#EXTINF:-1 tvg-id="DDYadagiri.in" tvg-tvg-name="DD Yadagiri" tvg-logo="https://ik.imagekit.io/settopboxfta/DD_Yadagiri.png" tvg-country="IN" tvg-language="Telugu" group-title="General",DD Yadagiri
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/c89fa6d6f5864ac29670d6f91cb7e32a/index.m3u8

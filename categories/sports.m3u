@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url="https://settop-box.github.io/fta/epg.xml"
-#EXTINF:-1 tvg-id="DDSports.in@HD" tvg-tvg-name="DD Sports HD" tvg-logo="https://ik.imagekit.io/settopboxfta/DD_Sports_HD.png" tvg-country="IN" tvg-language="Hindi" group-title="Sports",DD Sports HD
+#EXTINF:-1 tvg-id="DDSportsHD.in tvg-tvg-name="DD Sports HD" tvg-logo="https://ik.imagekit.io/settopboxfta/DD_Sports_HD.png" tvg-country="IN" tvg-language="Hindi" group-title="Sports",DD Sports HD
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8
-#EXTINF:-1 tvg-id="DDSports.in@SD" tvg-tvg-name="DD Sports" tvg-logo="https://ik.imagekit.io/settopboxfta/DD_Sports.png" tvg-country="IN" tvg-language="Hindi" group-title="Sports",DD Sports
+#EXTINF:-1 tvg-id="DDSports.in" tvg-tvg-name="DD Sports" tvg-logo="https://ik.imagekit.io/settopboxfta/DD_Sports.png" tvg-country="IN" tvg-language="Hindi" group-title="Sports",DD Sports
 https://cdn.pishow.tv/ott/live/13/master.m3u8

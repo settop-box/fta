@@ -1,7 +1,7 @@
 #EXTM3U x-tvg-url="https://settop-box.github.io/fta/epg.xml"
 #EXTINF:-1 tvg-id="AasthaGujarati.in" tvg-name="Aastha Gujarati" tvg-logo="https://ik.imagekit.io/settopboxfta/Aastha_Gujarati.png" tvg-country="IN" tvg-language="Gujarati" group-title="Religious",Aastha Gujarati
 https://aasthaott.akamaized.net/110923/smil:aasthagujrati.smil/index.m3u8
-#EXTINF:-1 tvg-id="ABPAsmita.in@HD" tvg-name="ABP Asmita" tvg-logo="https://ik.imagekit.io/settopboxfta/ABP_Asmita.png" tvg-country="IN" tvg-language="Gujarati" group-title="News",ABP Asmita
+#EXTINF:-1 tvg-id="ABPAsmita.in" tvg-name="ABP Asmita" tvg-logo="https://ik.imagekit.io/settopboxfta/ABP_Asmita.png" tvg-country="IN" tvg-language="Gujarati" group-title="News",ABP Asmita
 https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/asmita-livetv/master.m3u8
-#EXTINF:-1 tvg-id="DDGirnar.in@SD" tvg-name="DD Girnar" tvg-logo="https://ik.imagekit.io/settopboxfta/DD_Gujarati.png" tvg-country="IN" tvg-language="Gujarati" group-title="General",DD Girnar
+#EXTINF:-1 tvg-id="DDGirnarHD.in" tvg-name="DD Girnar" tvg-logo="https://ik.imagekit.io/settopboxfta/DD_Girnar_HD.png" tvg-country="IN" tvg-language="Gujarati" group-title="General",DD Girnar HD
 https://d2lk5u59tns74c.cloudfront.net/out/v1/558fdb9aebb54bb5bbbf0ced03686148/index.m3u8

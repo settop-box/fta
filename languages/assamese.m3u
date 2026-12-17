@@ -1,7 +1,7 @@
 #EXTM3U x-tvg-url="https://settop-box.github.io/fta/epg.xml"
-#EXTINF:-1 tvg-id="AssamTalks.in@SD" tvg-name="Assam Talks" tvg-logo="https://ik.imagekit.io/settopboxfta/Assam_Talks.png" tvg-country="IN" tvg-language="Assamese" group-title="News",Assam Talks
+#EXTINF:-1 tvg-id="AssamTalks.in" tvg-name="Assam Talks" tvg-logo="https://ik.imagekit.io/settopboxfta/Assam_Talks.png" tvg-country="IN" tvg-language="Assamese" group-title="News",Assam Talks
 https://cdn.pishow.tv/ott/live/258/master.m3u8
-#EXTINF:-1 tvg-id="DDAssam.in@SD" tvg-name="DD Assam" tvg-logo="https://ik.imagekit.io/settopboxfta/DD_Assam.png" tvg-country="IN" tvg-language="Assamese" group-title="General",DD Assam
+#EXTINF:-1 tvg-id="DDAssam.in" tvg-name="DD Assam" tvg-logo="https://ik.imagekit.io/settopboxfta/DD_Assam.png" tvg-country="IN" tvg-language="Assamese" group-title="General",DD Assam
 https://d2lk5u59tns74c.cloudfront.net/out/v1/d380bf5c167b4319a46cdd8204bc26b2/index.m3u8
 #EXTINF:-1 tvg-id="DY365.in" tvg-name="DY 365" tvg-logo="https://ik.imagekit.io/settopboxfta/DY_365.png" tvg-country="IN" tvg-language="Assamese" group-title="News",DY 365
 https://cdn.smartstream.video/smartstream-us/dy365/dy365/playlist.m3u8

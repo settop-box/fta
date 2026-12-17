@@ -1,15 +1,15 @@
 #EXTM3U x-tvg-url="https://settop-box.github.io/fta/epg.xml"
-#EXTINF:-1 tvg-id="DDIndia.in@HD" tvg-name="DD India HD" tvg-logo="https://ik.imagekit.io/settopboxfta/DD_India_HD.png" tvg-country="IN" tvg-language="English" group-title="General",DD India HD
+#EXTINF:-1 tvg-id="DDIndiaHD.in" tvg-name="DD India HD" tvg-logo="https://ik.imagekit.io/settopboxfta/DD_India_HD.png" tvg-country="IN" tvg-language="English" group-title="General",DD India HD
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/ceda14583477426aa162a65392d8ea07/index.m3u8
-#EXTINF:-1 tvg-id="DDIndia.in@SD" tvg-name="DD India" tvg-logo="https://ik.imagekit.io/settopboxfta/DD_India.png" tvg-country="IN" tvg-language="English" group-title="General",DD India
+#EXTINF:-1 tvg-id="DDIndia.in" tvg-name="DD India" tvg-logo="https://ik.imagekit.io/settopboxfta/DD_India.png" tvg-country="IN" tvg-language="English" group-title="General",DD India
 https://cdn.pishow.tv/ott/live/23/master.m3u8
-#EXTINF:-1 tvg-id="DDManipur.in@SD" tvg-name="DD Manipur" tvg-logo="https://ik.imagekit.io/settopboxfta/DD_Manipur.png" tvg-country="IN" tvg-language="English" group-title="General",DD Manipur
+#EXTINF:-1 tvg-id="DDManipur.in" tvg-name="DD Manipur" tvg-logo="https://ik.imagekit.io/settopboxfta/DD_Manipur.png" tvg-country="IN" tvg-language="English" group-title="General",DD Manipur
 https://d2lk5u59tns74c.cloudfront.net/out/v1/8b75afc6576f450e8f554b6c877681d2/index.m3u8
-#EXTINF:-1 tvg-id="DDMeghalaya.in@SD" tvg-name="DD Meghalaya" tvg-logo="https://ik.imagekit.io/settopboxfta/DD_Meghalaya.png" tvg-country="IN" tvg-language="English" group-title="General",DD Meghalaya
+#EXTINF:-1 tvg-id="DDMeghalaya.in" tvg-name="DD Meghalaya" tvg-logo="https://ik.imagekit.io/settopboxfta/DD_Meghalaya.png" tvg-country="IN" tvg-language="English" group-title="General",DD Meghalaya
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/4f81bc8d13dd49b484da35988abb8729/index.m3u8
-#EXTINF:-1 tvg-id="DDMizoram.in@SD" tvg-name="DD Mizoram" tvg-logo="https://ik.imagekit.io/settopboxfta/DD_Mizoram.png" tvg-country="IN" tvg-language="English" group-title="General",DD Mizoram
+#EXTINF:-1 tvg-id="DDMizoram.in" tvg-name="DD Mizoram" tvg-logo="https://ik.imagekit.io/settopboxfta/DD_Mizoram.png" tvg-country="IN" tvg-language="English" group-title="General",DD Mizoram
 https://d2lk5u59tns74c.cloudfront.net/out/v1/eea48c6b61074052a2fa8532ff795ff1/index.m3u8
-#EXTINF:-1 tvg-id="DDNagaland.in@SD" tvg-name="DD Nagaland" tvg-logo="https://ik.imagekit.io/settopboxfta/DD_Nagaland.png" tvg-country="IN" tvg-language="English" group-title="General",DD Nagaland
+#EXTINF:-1 tvg-id="DDNagaland.in" tvg-name="DD Nagaland" tvg-logo="https://ik.imagekit.io/settopboxfta/DD_Nagaland.png" tvg-country="IN" tvg-language="English" group-title="General",DD Nagaland
 https://d2lk5u59tns74c.cloudfront.net/out/v1/29c92e0bef954a6d9b0908d1be29c1f0/index.m3u8
 #EXTINF:-1 tvg-id="IndiaToday.in" tvg-name="India Today" tvg-logo="https://ik.imagekit.io/settopboxfta/India_Today.png" tvg-country="IN" tvg-language="English" group-title="News",India Today
 https://indiatodaylive.akamaized.net/hls/live/2014320/indiatoday/indiatodaylive/playlist.m3u8

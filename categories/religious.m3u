@@ -17,5 +17,5 @@ https://aasthaott.akamaized.net/110923/smil:aasthatv.smil/index.m3u8
 https://aasthaott.akamaized.net/110923/smil:aasthauk.smil/index.m3u8
 #EXTINF:-1 tvg-id="AasthaUSACanada.in" tvg-name="Aastha USA Canada" tvg-logo="https://ik.imagekit.io/settopboxfta/Aastha_USA_Canada.png" tvg-country="IN" tvg-language="Hindi" group-title="Religious",Aastha USA Canada
 https://aasthaott.akamaized.net/110923/smil:aasthausa.smil/index.m3u8
-#EXTINF:-1 tvg-id="Darshan24.in@SD" tvg-name="Darshan 24" tvg-logo="https://ik.imagekit.io/settopboxfta/Darshan_24.png" tvg-country="IN" tvg-language="Hindi" group-title="Religious",Darshan 24
+#EXTINF:-1 tvg-id="Darshan24.in" tvg-name="Darshan 24" tvg-logo="https://ik.imagekit.io/settopboxfta/Darshan_24.png" tvg-country="IN" tvg-language="Hindi" group-title="Religious",Darshan 24
 https://mumt05.tangotv.in/87NeALx2DARSHAN24/index.m3u8
