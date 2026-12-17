@@ -21,7 +21,7 @@ https://aasthaott.akamaized.net/110923/smil:aasthatamil.smil/index.m3u8
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/a3e6a5fec4354ec4ae0ca5ed539ff641/index.m3u8
 #EXTINF:-1 tvg-id="AasthaTVHD.in" tvg-name="Aastha TV HD" tvg-logo="https://ik.imagekit.io/settopboxfta/Aastha_TV_HD.png" tvg-country="IN" tvg-language="Hindi" group-title="Religious",Aastha TV HD
 https://aasthaott.akamaized.net/110923/smil:aasthatv.smil/index.m3u8
-#EXTINF:-1 tvg-id="AasthaUKEurope.in" tvg-name="Aastha UK Europe" tvg-logo="https://ik.imagekit.io/settopboxfta/Aastha_UK_Europe.png" tvg-country="IN" tvg-language="Hindi" group-title="Religious",Aastha UK Europe
+#EXTINF:-1 tvg-id="Aastha.uk" tvg-name="Aastha UK Europe" tvg-logo="https://ik.imagekit.io/settopboxfta/Aastha_UK_Europe.png" tvg-country="IN" tvg-language="Hindi" group-title="Religious",Aastha UK Europe
 https://aasthaott.akamaized.net/110923/smil:aasthauk.smil/index.m3u8
 #EXTINF:-1 tvg-id="AasthaUSACanada.in" tvg-name="Aastha USA Canada" tvg-logo="https://ik.imagekit.io/settopboxfta/Aastha_USA_Canada.png" tvg-country="IN" tvg-language="Hindi" group-title="Religious",Aastha USA Canada
 https://aasthaott.akamaized.net/110923/smil:aasthausa.smil/index.m3u8

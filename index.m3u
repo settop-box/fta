@@ -23,7 +23,7 @@ https://aasthaott.akamaized.net/110923/smil:aasthatamil.smil/index.m3u8
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/a3e6a5fec4354ec4ae0ca5ed539ff641/index.m3u8
 #EXTINF:-1 tvg-id="AasthaTVHD.in" tvg-name="Aastha TV HD" tvg-logo="https://ik.imagekit.io/settopboxfta/Aastha_TV_HD.png" tvg-country="IN" tvg-language="Hindi" group-title="Religious",Aastha TV HD
 https://aasthaott.akamaized.net/110923/smil:aasthatv.smil/index.m3u8
-#EXTINF:-1 tvg-id="AasthaUKEurope.in" tvg-name="Aastha UK Europe" tvg-logo="https://ik.imagekit.io/settopboxfta/Aastha_UK_Europe.png" tvg-country="IN" tvg-language="Hindi" group-title="Religious",Aastha UK Europe
+#EXTINF:-1 tvg-id="Aastha.uk" tvg-name="Aastha UK Europe" tvg-logo="https://ik.imagekit.io/settopboxfta/Aastha_UK_Europe.png" tvg-country="IN" tvg-language="Hindi" group-title="Religious",Aastha UK Europe
 https://aasthaott.akamaized.net/110923/smil:aasthauk.smil/index.m3u8
 #EXTINF:-1 tvg-id="AasthaUSACanada.in" tvg-name="Aastha USA Canada" tvg-logo="https://ik.imagekit.io/settopboxfta/Aastha_USA_Canada.png" tvg-country="IN" tvg-language="Hindi" group-title="Religious",Aastha USA Canada
 https://aasthaott.akamaized.net/110923/smil:aasthausa.smil/index.m3u8
@@ -177,5 +177,5 @@ https://fta.ektv.in/live/709/master.m3u8
 https://wurlsonypicturestv.global.transmit.live/hls/68deeb1c0238cda82df543dd/v1/spt_sonykal_1/lg_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 tvg-id="Spondon.in" tvg-name="Spondon" tvg-logo="https://ik.imagekit.io/settopboxfta/Spondon.png" tvg-country="IN" tvg-language="Assamese" group-title="Entertainment",Spondon
 https://indianews-yupptv.vgcdn.net/vglive-sk-926943/index.m3u8
-#EXTINF:-1 tvg-id="Zee.TV.us2" tvg-name="Zee TV HD UK" tvg-logo="https://ik.imagekit.io/settopboxfta/Zee_TV_HD.png" tvg-country="UK" tvg-language="Hindi" group-title="Entertainment",Zee TV HD UK
+#EXTINF:-1 tvg-id="Zee.TV.HD.uk" tvg-name="Zee TV HD UK" tvg-logo="https://ik.imagekit.io/settopboxfta/Zee_TV_HD.png" tvg-country="UK" tvg-language="Hindi" group-title="Entertainment",Zee TV HD UK
 https://d47ddb99.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1kZV9aZWVUVkhEVUtHZXJtYW55X0hMUw/playlist.m3u8
