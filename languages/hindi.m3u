@@ -19,8 +19,8 @@ https://aasthaott.akamaized.net/110923/smil:aasthausa.smil/index.m3u8
 https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/ganga-livetv/master.m3u8
 #EXTINF:-1 tvg-id="ABPNews.in" tvg-name="ABP News" tvg-logo="https://ik.imagekit.io/settopboxfta/ABP_News.png" tvg-country="IN" tvg-language="Hindi" group-title="News",ABP News
 https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/abpnews-livetv/master.m3u8
-#EXTINF:-1 tvg-id="ALLTimeMOVIES.in" tvg-name="ALL Time MOVIES" tvg-logo="https://ik.imagekit.io/settopboxfta/ALL_Time_MOVIES.png" tvg-country="IN" tvg-language="Hindi" group-title="Movies",ALL Time MOVIES
-https://tvsen6.aynaott.com/a2cKGQtB/index.m3u8
+#EXTINF:-1 tvg-id="ALLTimeMOVIES.in" tvg-name="ALL Time MOVIES" tvg-logo="https://ik.imagekit.io/settopboxfta/ALL_Time_MOVIES.png" tvg-country="IN" tvg-language="Hindi" group-title="Movies",All Time Movies
+https://samitaorigin.tangotv.in/ALLTIMEMOVIES/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="AnmolCinema.in" tvg-name="Anmol Cinema" tvg-logo="https://ik.imagekit.io/settopboxfta/Anmol_Cinema.png" tvg-country="IN" tvg-language="Hindi" group-title="Movies",Anmol Cinema
 http://103.175.73.12:8080/live/271/271_0.m3u8
 #EXTINF:-1 tvg-id="DangalTV.in" tvg-name="Dangal TV" tvg-logo="https://ik.imagekit.io/settopboxfta/Dangal_TV.png" tvg-country="IN" tvg-language="Hindi"  group-title="Entertainment",Dangal TV
