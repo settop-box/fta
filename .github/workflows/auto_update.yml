@@ -1,0 +1,33 @@
+name: Auto Update Logos & TVG
+
+on:
+  schedule:
+    - cron: '0 0 * * *' # हर रात 12:00 UTC पर अपने आप चलेगा
+  workflow_dispatch: # मैन्युअल रूप से तुरंत चलाने के लिए बटन
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+
+      - name: Install dependencies
+        run: pip install requests
+
+      - name: Run update script
+        run: python update_logos.py
+
+      - name: Commit and push changes
+        run: |
+          git config --global user.name "AutoUpdater"
+          git config --global user.email "updater@github.com"
+          git add updated_playlist.m3u
+          git commit -m "Auto-update logos and tvg-names" || exit 0
+          git push
+          
