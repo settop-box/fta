@@ -1,0 +1,3 @@
+#EXTM3U x-tvg-url="https://settop-box.github.io/fta/epg.xml"
+#EXTINF:-1 tvg-id="DarshanaTV.in" tvg-name="Darshana TV" tvg-logo="https://ik.imagekit.io/settopboxfta/Darshana_TV.png" tvg-country="IN" tvg-language="Malayalam" group-title="Entertainment",Darshana TV
+https://cdn.pishow.tv/ott/live/1453/master.m3u8

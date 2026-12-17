@@ -3,6 +3,12 @@
 https://3f56f997.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9BbmRUVl9ITFM/playlist.m3u8
 #EXTINF:-1 tvg-id="AakashAath.in" tvg-name="Aakash Aath" tvg-logo="https://ik.imagekit.io/settopboxfta/Aakash_Aath.png" tvg-country="IN" tvg-language="Bengali" group-title="Entertainment",Aakaash Aath
 https://cdn.pishow.tv/ott/live/969/master.m3u8
+#EXTINF:-1 tvg-id="DangalTV.in" tvg-name="Dangal TV" tvg-logo="https://ik.imagekit.io/settopboxfta/Dangal_TV.png" tvg-country="IN" tvg-language="Hindi"  group-title="Entertainment",Dangal TV
+https://live-dangal.akamaized.net/liveabr/playlist.m3u8
+#EXTINF:-1 tvg-id="Dangal2.in" tvg-name="Dangal 2" tvg-logo="https://ik.imagekit.io/settopboxfta/Dangal_2.png" tvg-country="IN" tvg-language="Hindi" group-title="Entertainment",Dangal 2
+https://live-dangal2.akamaized.net/liveabr/playlist.m3u8
+#EXTINF:-1 tvg-id="DarshanaTV.in" tvg-name="Darshana TV" tvg-logo="https://ik.imagekit.io/settopboxfta/Darshana_TV.png" tvg-country="IN" tvg-language="Malayalam" group-title="Entertainment",Darshana TV
+https://cdn.pishow.tv/ott/live/1453/master.m3u8
 #EXTINF:-1 tvg-id="PearTV.in" tvg-name="Pear TV" tvg-logo="https://ik.imagekit.io/settopboxfta/Pear_TV.png" tvg-country="IN" tvg-language="Assamese" group-title="Entertainment",Pear TV
 https://fta.ektv.in/live/695/master.m3u8
 #EXTINF:-1 tvg-id="Rang.in" tvg-name="Rang" tvg-logo="https://ik.imagekit.io/settopboxfta/Rang.png" tvg-country="IN" tvg-language="Assamese" group-title="Entertainment",Rang
@@ -15,6 +21,8 @@ https://wurlsonypicturestv.global.transmit.live/hls/68deeb1c0238cda82df543dd/v1/
 https://indianews-yupptv.vgcdn.net/vglive-sk-926943/index.m3u8
 #EXTINF:-1 tvg-id="Zee.TV.us2" tvg-name="Zee TV HD UK" tvg-logo="https://ik.imagekit.io/settopboxfta/Zee_TV_HD.png" tvg-country="UK" tvg-language="Hindi" group-title="Entertainment",Zee TV HD UK
 https://d47ddb99.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1kZV9aZWVUVkhEVUtHZXJtYW55X0hMUw/playlist.m3u8
+#EXTINF:-1 tvg-id="DDArunPrabha.in" tvg-name="DD Arun Prabha" tvg-logo="https://ik.imagekit.io/settopboxfta/DD_Arun_Prabha.png" group-title="General",DD Arun Prabha
+https://cdn.pishow.tv/ott/live/32/master.m3u8
 #EXTINF:-1 tvg-id="DDAssam.in" tvg-name="DD Assam" tvg-logo="https://ik.imagekit.io/settopboxfta/DD_Assam.png" tvg-country="IN" tvg-language="Assamese"  group-title="General",DD Assam
 https://d2lk5u59tns74c.cloudfront.net/out/v1/d380bf5c167b4319a46cdd8204bc26b2/index.m3u8
 #EXTINF:-1 tvg-id="JonackTV.in" tvg-name="Jonack TV" tvg-logo="https://ik.imagekit.io/settopboxfta/Jonack.png" tvg-country="IN" tvg-language="Assamese" group-title="General",Jonack TV
@@ -85,3 +93,5 @@ https://aasthaott.akamaized.net/110923/smil:aasthatv.smil/index.m3u8
 https://aasthaott.akamaized.net/110923/smil:aasthauk.smil/index.m3u8
 #EXTINF:-1 tvg-id="AasthaUSACanada.in" tvg-name="Aastha USA Canada" tvg-logo="https://ik.imagekit.io/settopboxfta/Aastha_USA_Canada.png" tvg-country="IN" tvg-language="Hindi" group-title="Religious",Aastha USA Canada
 https://aasthaott.akamaized.net/110923/smil:aasthausa.smil/index.m3u8
+#EXTINF:-1 tvg-id="Darshan24.in" tvg-name="Darshan 24" tvg-logo="https://ik.imagekit.io/settopboxfta/Darshan_24.png" tvg-country="IN" tvg-language="Hindi" group-title="Religious",Darshan 24
+https://mumt05.tangotv.in/87NeALx2DARSHAN24/index.m3u8

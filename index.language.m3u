@@ -65,6 +65,12 @@ https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/ganga-livetv/master.m3u8
 https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/abpnews-livetv/master.m3u8
 #EXTINF:-1 tvg-id="ALLTimeMOVIES.in" tvg-name="ALL Time MOVIES" tvg-logo="https://ik.imagekit.io/settopboxfta/ALL_Time_MOVIES.png" tvg-country="IN" tvg-language="Hindi" group-title="Hindi",ALL Time MOVIES
 https://tvsen6.aynaott.com/a2cKGQtB/index.m3u8
+#EXTINF:-1 tvg-id="DangalTV.in" tvg-name="Dangal TV" tvg-logo="https://ik.imagekit.io/settopboxfta/Dangal_TV.png" tvg-country="IN" tvg-language="Hindi"  group-title="Hindi",Dangal TV
+https://live-dangal.akamaized.net/liveabr/playlist.m3u8
+#EXTINF:-1 tvg-id="Dangal2.in" tvg-name="Dangal 2" tvg-logo="https://ik.imagekit.io/settopboxfta/Dangal_2.png" tvg-country="IN" tvg-language="Hindi" group-title="Hindi",Dangal 2
+https://live-dangal2.akamaized.net/liveabr/playlist.m3u8
+#EXTINF:-1 tvg-id="Darshan24.in" tvg-name="Darshan 24" tvg-logo="https://ik.imagekit.io/settopboxfta/Darshan_24.png" tvg-country="IN" tvg-language="Hindi" group-title="Hindi",Darshan 24
+https://mumt05.tangotv.in/87NeALx2DARSHAN24/index.m3u8
 #EXTINF:-1 tvg-id="GoodNewsToday.in" tvg-name="Good News Today" tvg-logo="https://ik.imagekit.io/settopboxfta/Good_News_Today.png" tvg-country="IN" tvg-language="Hindi" group-title="Hindi",Good News Today
 https://feeds.intoday.in/gnt/api/master.m3u8
 #EXTINF:-1 tvg-id="Sony.Kal.us2" tvg-name="Sony Kal" tvg-logo="https://ik.imagekit.io/settopboxfta/Sony_Kal.png" tvg-country="US" tvg-language="Hindi" group-title="Hindi",Sony Kal
@@ -73,6 +79,8 @@ https://wurlsonypicturestv.global.transmit.live/hls/68deeb1c0238cda82df543dd/v1/
 https://d47ddb99.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1kZV9aZWVUVkhEVUtHZXJtYW55X0hMUw/playlist.m3u8
 #EXTINF:-1 tvg-id="AasthaKannada.in" tvg-name="Aastha Kannada" tvg-logo="https://ik.imagekit.io/settopboxfta/Aastha_Kannada.png" tvg-country="IN" tvg-language="Kannada" group-title="Kannada",Aastha Kannada
 https://d2lk5u59tns74c.cloudfront.net/out/v1/6938ef4f35324389bf08c16b7e8cd1f7/index.m3u8
+#EXTINF:-1 tvg-id="DarshanaTV.in" tvg-name="Darshana TV" tvg-logo="https://ik.imagekit.io/settopboxfta/Darshana_TV.png" tvg-country="IN" tvg-language="Malayalam" group-title="Malayalam",Darshana TV
+https://cdn.pishow.tv/ott/live/1453/master.m3u8
 #EXTINF:-1 tvg-id="9XJhakaas.in" tvg-name="9X Jhakaas" tvg-logo="https://ik.imagekit.io/settopboxfta/9X_Jhakaas.png" tvg-country="IN" tvg-language="Marathi" group-title="Marathi",9X Jhakaas
 https://amg01281-9xmediapvtltd-9xjhakaas-samsungin-ci2cs.amagi.tv/playlist/amg01281-9xmediapvtltd-9xjhakaas-samsungin/playlist.m3u8
 #EXTINF:-1 tvg-id="ABPMajha.in" tvg-name="ABP Majha" tvg-logo="https://ik.imagekit.io/settopboxfta/ABP_Majha.png" tvg-country="IN" tvg-language="Marathi" group-title="Marathi",ABP Majha
@@ -85,3 +93,5 @@ https://aasthaott.akamaized.net/110923/smil:aasthatamil.smil/index.m3u8
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/a3e6a5fec4354ec4ae0ca5ed539ff641/index.m3u8
 #EXTINF:-1 tvg-id="ABNAndhraJyoti.in" tvg-name="ABN Andhra Jyoti" tvg-logo="https://ik.imagekit.io/settopboxfta/ABN_Andhra_Jyoti.png" tvg-country="IN" tvg-language="Telugu" group-title="Telugu",ABN Andhra Jyoti
 https://stream.ottlive.co.in/abnandhrajyothycdn/index.m3u8
+#EXTINF:-1 tvg-id="DDArunPrabha.in" tvg-name="DD Arun Prabha" tvg-logo="https://ik.imagekit.io/settopboxfta/DD_Arun_Prabha.png" group-title="Undefined",DD Arun Prabha
+https://cdn.pishow.tv/ott/live/32/master.m3u8
