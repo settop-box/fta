@@ -173,7 +173,7 @@ https://mumt01.tangotv.in/O5aw8Zn3RAMDHENU/index.m3u8
 https://cdn.pishow.tv/ott/live/10017/master.m3u8
 #EXTINF:-1 tvg-id="Rengoni.in" tvg-name="Rengoni" tvg-logo="https://ik.imagekit.io/settopboxfta/Rengoni.png" tvg-country="IN" tvg-language="Assamese" group-title="Entertainment",Rengoni
 https://fta.ektv.in/live/709/master.m3u8
-#EXTINF:-1 tvg-id="Sony.Kal.us2" tvg-name="Sony Kal" tvg-logo="https://ik.imagekit.io/settopboxfta/Sony_Kal.png" tvg-country="US" tvg-language="Hindi" group-title="Entertainment",Sony Kal
+#EXTINF:-1 tvg-id="Sony.KAL.us2" tvg-name="Sony KAL" tvg-logo="https://ik.imagekit.io/settopboxfta/Sony_Kal.png" tvg-country="US" tvg-language="Hindi" group-title="Entertainment",Sony Kal
 https://wurlsonypicturestv.global.transmit.live/hls/68deeb1c0238cda82df543dd/v1/spt_sonykal_1/lg_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 tvg-id="Spondon.in" tvg-name="Spondon" tvg-logo="https://ik.imagekit.io/settopboxfta/Spondon.png" tvg-country="IN" tvg-language="Assamese" group-title="Entertainment",Spondon
 https://indianews-yupptv.vgcdn.net/vglive-sk-926943/index.m3u8
