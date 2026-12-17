@@ -1,52 +1,87 @@
-import csv
-import json
 import re
 import requests
 
-SOURCE_URL = "https://iptv-org.github.io/iptv/countries/in.m3u"
+M3U_URL = ""https://iptv-org.github.io/iptv/countries/in.m3u"
+CHANNELS_API_URL = ""https://iptv-org.github.io/iptv/countries/in.m3u"
 
-response = requests.get(SOURCE_URL)
-response.encoding = "utf-8"
-lines = response.text.splitlines()
+# 1. IPTV-Org API से चैनलों की भाषा (Language) और देश (Country) का डेटा लाना
+api_response = requests.get(CHANNELS_API_URL)
+channels_meta = {}
+if api_response.status_code == 200:
+  for ch in api_response.json():
+    ch_id = ch.get("id", "")
+    langs = ",".join(ch.get("languages", []))
+    country = ch.get("country", "IN")
+    channels_meta[ch_id] = {"language": langs, "country": country}
 
-dtil_channels = []
+# 2. भारतीय M3U फाइल पढ़ना
+m3u_response = requests.get(M3U_URL)
+m3u_response.encoding = "utf-8"
+lines = m3u_response.text.splitlines()
 
-for line in lines:
-  # केवल उन्हीं लाइनों को चुनना जिनमें dtil.tmsimg.com का लिंक है
-  if line.startswith("#EXTINF:") and "dtil.tmsimg.com/assets/" in line:
-    # tvg-id निकालना
+m3u_output = ['#EXTM3U x-tvg-url=""https://iptv-org.github.io/iptv/epg.xml.gz"']
+
+i = 0
+while i < len(lines):
+  line = lines[i]
+  if line.startswith("#EXTINF:") and "https://tmsimg.com" in line:
+    # 1. tvg-id
     tvg_id_match = re.search(r'tvg-id="([^"]*)"', line)
     tvg_id = tvg_id_match.group(1) if tvg_id_match else ""
 
-    # tvg-logo निकालना और ?lock=720x540 हटाकर ओरिजिनल URL बनाना
+    # 3. tvg-logo (बिना ?lock=... वाला ओरिजिनल URL)
     logo_match = re.search(r'tvg-logo="([^"]*)"', line)
     raw_logo = logo_match.group(1) if logo_match else ""
     original_logo = re.sub(r"\?lock=[0-9x]+", "", raw_logo)
 
-    # चैनल का साफ नाम (tvg-name) निकालना
+    # 6. group-title
+    group_match = re.search(r'group-title="([^"]*)"', line)
+    group_title = group_match.group(1) if group_match else "General"
+
+    # 2. tvg-name (चैनल का साफ नाम)
     name_match = re.search(r",(.*)$", line)
     full_name = name_match.group(1).strip() if name_match else ""
     clean_name = re.sub(
         r"\s*\([0-9]+[pi]\)|\s*\[.*?\]", "", full_name
     ).strip()
 
-    dtil_channels.append({
-        "tvg_name": clean_name,
-        "tvg_id": tvg_id,
-        "original_logo_url": original_logo,
-    })
+    # API से country और language मैच करना (tvg-id से @SD/@HD हटाकर)
+    base_id = tvg_id.split("@")[0]
+    meta = channels_meta.get(base_id, {"country": "IN", "language": ""})
+    tvg_country = meta["country"]
+    tvg_language = meta["language"]
 
-# 1. Excel / CSV फाइल में सेव करना
-with open("india_dtil_logos.csv", "w", newline="", encoding="utf-8") as f:
-  writer = csv.DictWriter(
-      f, fieldnames=["tvg_name", "tvg_id", "original_logo_url"]
-  )
-  writer.writeheader()
-  writer.writerows(dtil_channels)
+    # स्ट्रीम URL और एक्स्ट्रा VLC टैग्स (यदि हों) निकालना
+    extra_lines = []
+    stream_url = ""
+    j = i + 1
+    while j < len(lines) and not lines[j].startswith("#EXTINF:"):
+      if lines[j].startswith("#EXTVLCOPT:"):
+        extra_lines.append(lines[j])
+      elif lines[j].startswith("http"):
+        stream_url = lines[j].strip()
+        break
+      j += 1
 
-# 2. JSON फाइल में सेव करना
-with open("india_dtil_logos.json", "w", encoding="utf-8") as f:
-  json.dump(dtil_channels, f, indent=2, ensure_ascii=False)
+    # आपके बताए गए क्रम में नई #EXTINF लाइन बनाना:
+    # 1. tvg-id | 2. tvg-name | 3. tvg-logo | 4. tvg-country | 5. tvg-language | 6. group-title
+    extinf_line = (
+        f'#EXTINF:-1 tvg-id="{tvg_id}" tvg-name="{clean_name}" '
+        f'tvg-logo="{original_logo}" tvg-country="{tvg_country}" '
+        f'tvg-language="{tvg_language}" group-title="{group_title}",{full_name}'
+    )
 
-print(f"Total {len(dtil_channels)} dtil.tmsimg.com Indian logos extracted!")
+    m3u_output.append(extinf_line)
+    m3u_output.extend(extra_lines)
+    if stream_url:
+      m3u_output.append(stream_url)
+
+    i = j
+  i += 1
+
+# नई M3U फाइल सेव करना
+with open("india_dtil.m3u", "w", encoding="utf-8") as f:
+  f.write("\n".join(m3u_output) + "\n")
+
+print("india_dtil.m3u generated successfully!")
 
