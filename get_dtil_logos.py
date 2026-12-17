@@ -3,17 +3,17 @@ import json
 import re
 import requests
 
-# आपका भारतीय चैनलों का लाइव लिंक
 SOURCE_URL = "https://iptv-org.github.io/iptv/countries/in.m3u"
 
 response = requests.get(SOURCE_URL)
 response.encoding = "utf-8"
 lines = response.text.splitlines()
 
-channels = []
+dtil_channels = []
 
 for line in lines:
-  if line.startswith("#EXTINF:") and "https://tmsimg.com" in line:
+  # केवल उन्हीं लाइनों को चुनना जिनमें dtil.tmsimg.com का लिंक है
+  if line.startswith("#EXTINF:") and "dtil.tmsimg.com/assets/" in line:
     # tvg-id निकालना
     tvg_id_match = re.search(r'tvg-id="([^"]*)"', line)
     tvg_id = tvg_id_match.group(1) if tvg_id_match else ""
@@ -23,30 +23,30 @@ for line in lines:
     raw_logo = logo_match.group(1) if logo_match else ""
     original_logo = re.sub(r"\?lock=[0-9x]+", "", raw_logo)
 
-    # चैनल का नाम निकालना (जैसे "DD Bangla (576p)" से "DD Bangla")
+    # चैनल का साफ नाम (tvg-name) निकालना
     name_match = re.search(r",(.*)$", line)
     full_name = name_match.group(1).strip() if name_match else ""
     clean_name = re.sub(
-        r"\s*\([0-9]+p\)|\s*\[.*?\]", "", full_name
+        r"\s*\([0-9]+[pi]\)|\s*\[.*?\]", "", full_name
     ).strip()
 
-    channels.append({
-        "tvg_id": tvg_id,
+    dtil_channels.append({
         "tvg_name": clean_name,
-        "full_title": full_name,
+        "tvg_id": tvg_id,
         "original_logo_url": original_logo,
     })
 
-# 1. CSV (Excel) फाइल में सेव करना
-with open("india_tms_logos.csv", "w", newline="", encoding="utf-8") as f:
+# 1. Excel / CSV फाइल में सेव करना
+with open("india_dtil_logos.csv", "w", newline="", encoding="utf-8") as f:
   writer = csv.DictWriter(
-      f, fieldnames=["tvg_id", "tvg_name", "full_title", "original_logo_url"]
+      f, fieldnames=["tvg_name", "tvg_id", "original_logo_url"]
   )
   writer.writeheader()
-  writer.writerows(channels)
+  writer.writerows(dtil_channels)
 
 # 2. JSON फाइल में सेव करना
-with open("india_tms_logos.json", "w", encoding="utf-8") as f:
-  json.dump(channels, f, indent=2, ensure_ascii=False)
+with open("india_dtil_logos.json", "w", encoding="utf-8") as f:
+  json.dump(dtil_channels, f, indent=2, ensure_ascii=False)
 
-print(f"Total {len(channels)} Indian TMS logos extracted successfully!")
+print(f"Total {len(dtil_channels)} dtil.tmsimg.com Indian logos extracted!")
+
