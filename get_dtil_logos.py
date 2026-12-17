@@ -3,7 +3,7 @@ import json
 import re
 import requests
 
-SOURCE_URL = "https://iptv-org.github.io/iptv/index.countries.m3u"
+SOURCE_URL = "https://iptv-org.github.io/iptv/countries/in.m3u"
 
 response = requests.get(SOURCE_URL)
 response.encoding = "utf-8"
