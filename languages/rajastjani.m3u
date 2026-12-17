@@ -1,0 +1,3 @@
+#EXTM3U x-tvg-url="https://settop-box.github.io/fta/epg.xml"
+#EXTINF:-1 tvg-id="DDRajasthan.in@SD" tvg-tvg-name="DD Rajastjan" tvg-logo="https://ik.imagekit.io/settopboxfta/DD_Rajasthan.png" tvg-country="IN" tvg-language="Rajastjani" group-title="General",DD Rajasthan
+https://d2lk5u59tns74c.cloudfront.net/out/v1/5b6bbbf682b741ecbe279f75a4a9a3e6/index.m3u8

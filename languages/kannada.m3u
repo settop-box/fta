@@ -1,3 +1,7 @@
 #EXTM3U x-tvg-url="https://settop-box.github.io/fta/epg.xml"
 #EXTINF:-1 tvg-id="AasthaKannada.in" tvg-name="Aastha Kannada" tvg-logo="https://ik.imagekit.io/settopboxfta/Aastha_Kannada.png" tvg-country="IN" tvg-language="Kannada" group-title="Religious",Aastha Kannada
 https://d2lk5u59tns74c.cloudfront.net/out/v1/6938ef4f35324389bf08c16b7e8cd1f7/index.m3u8
+#EXTINF:-1 tvg-id="AsianetSuvarnaNews.in@HD" tvg-name="Asianet Suvarna News" tvg-logo="https://ik.imagekit.io/settopboxfta/Asianet_Suvarna_News.png" tvg-country="IN" tvg-language="Kannada" group-title="News",Asianet Suvarna News
+https://asianet-prasarbharati.vgcdn.net/out/v1/bd05c931d9d94d288bbe455cc0f7e229/playlist.m3u8
+#EXTINF:-1 tvg-id="DDChandana.in@SD" tvg-name="DD Chandana" tvg-logo="https://ik.imagekit.io/settopboxfta/DD_Chandana.png" tvg-country="IN" tvg-language="Kannada" group-title="General",DD Chandana
+https://d2lk5u59tns74c.cloudfront.net/out/v1/0c980455d2fb4b69bcc6235745ee6039/index.m3u8
