@@ -1,0 +1,3 @@
+#EXTM3U x-tvg-url="https://settop-box.github.io/fta/epg.xml"
+#EXTINF:-1 tvg-id="ABPSanjha.in" tvg-name="ABP Sanjha" tvg-logo="https://ik.imagekit.io/settopboxfta/ABP_Sanjha.png" tvg-country="IN" tvg-language="Punjabi" group-title="News",ABP Sanjha
+https://fta.ektv.in/live/641/master.m3u8
