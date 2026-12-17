@@ -19,7 +19,7 @@ m3u_response = requests.get(M3U_URL)
 m3u_response.encoding = "utf-8"
 lines = m3u_response.text.splitlines()
 
-m3u_output = ['#EXTM3U x-tvg-url=""https://iptv-org.github.io/iptv/epg.xml.gz"']
+m3u_output = ['#EXTM3U x-tvg-url=""https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz"']
 
 i = 0
 while i < len(lines):
