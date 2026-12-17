@@ -320,30 +320,36 @@ CHANNELS = [
 ]
 
 # ==========================================
-# 2. EPGSHARE01 (US2) CHANNELS
 # ==========================================
-EPGSHARE_URL = "https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz"
-EPGSHARE_CHANNELS = {
-    "Sony.KAL.us2",
-    "and.TV.us2",
-    "Zee.TV.us2"
-}
+# 2 & 3. EPGSHARE01 SOURCES (US2 + HK1)
+# ==========================================
+EPGSHARE_SOURCES = [
+    {
+        "name": "US2",
+        "url": "https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz",
+        "channels": {
+            "Sony.KAL.us2",
+            "and.TV.us2",
+            "Zee.TV.us2"
+        }
+    },
+    {
+        "name": "HK1",
+        "url": "https://epgshare01.online/epgshare01/epg_ripper_HK1.xml.gz",
+        "channels": {
+            "COLORS.hk",
+            "Sony.MAX.hk",
+            "Sony.SAB.hk",
+            "Sony.TV.(India).hk",
+            "Star.Bharat.hk",
+            "Star.Gold.hk",
+            "STAR.PLUS.hk",
+            "Zee.Cinema.International.hk",
+            "Zee.TV.hk"
+        }
+    }
+]
 
-# ==========================================
-# 3. EPGSHARE01 (HK1) CHANNELS
-# ==========================================
-EPGSHARE_URL = "https://epgshare01.online/epgshare01/epg_ripper_HK1.xml.gz"
-EPGSHARE_CHANNELS = {
-    "COLORS.hk",
-    "Sony.MAX.hk",
-    "Sony.SAB.hk",
-    "Sony.TV.(India).hk",
-    "Star.Bharat.hk",
-    "Star.Gold.hk",
-    "STAR.PLUS.hk",
-    "Zee.Cinema.International.hk",
-    "Zee.TV.hk"
-}
     
 
 
@@ -464,35 +470,38 @@ for ch in CHANNELS:
     except Exception as e:
         print(f"Error fetching {ch['name']}: {e}")
 
-# 3. EPGShare01 (US2) Channels Filter Karke Merge Karna
-try:
-    print(f"Downloading US2 EPG from {EPGSHARE_URL}...")
-    res_us2 = requests.get(EPGSHARE_URL, headers=headers, stream=True, timeout=60)
-    res_us2.raise_for_status()
-    gz_file = gzip.GzipFile(fileobj=io.BytesIO(res_us2.content))
+# 3. EPGShare01 (US2 + HK1) Channels Filter Karke Merge Karna
+for source in EPGSHARE_SOURCES:
+    try:
+        print(f"Downloading {source['name']} EPG from {source['url']}...")
+        res = requests.get(source["url"], headers=headers, stream=True, timeout=60)
+        res.raise_for_status()
+        gz_file = gzip.GzipFile(fileobj=io.BytesIO(res.content))
 
-    us2_counts = {ch: 0 for ch in EPGSHARE_CHANNELS}
-    context = ET.iterparse(gz_file, events=("end",))
+        target_channels = source["channels"]
+        counts = {ch: 0 for ch in target_channels}
+        context = ET.iterparse(gz_file, events=("end",))
 
-    for event, elem in context:
-        if elem.tag == "channel":
-            ch_id = elem.get("id")
-            if ch_id in EPGSHARE_CHANNELS:
-                ET.indent(elem, space="  ", level=1)
-                channel_tags.append("  " + ET.tostring(elem, encoding="unicode").strip())
-            elem.clear()
-        elif elem.tag == "programme":
-            ch_id = elem.get("channel")
-            if ch_id in EPGSHARE_CHANNELS:
-                ET.indent(elem, space="  ", level=1)
-                programme_tags.append("  " + ET.tostring(elem, encoding="unicode").strip())
-                us2_counts[ch_id] += 1
-            elem.clear()
+        for event, elem in context:
+            if elem.tag == "channel":
+                ch_id = elem.get("id")
+                if ch_id in target_channels:
+                    ET.indent(elem, space="  ", level=1)
+                    channel_tags.append("  " + ET.tostring(elem, encoding="unicode").strip())
+                elem.clear()
+            elif elem.tag == "programme":
+                ch_id = elem.get("channel")
+                if ch_id in target_channels:
+                    ET.indent(elem, space="  ", level=1)
+                    programme_tags.append("  " + ET.tostring(elem, encoding="unicode").strip())
+                    counts[ch_id] += 1
+                elem.clear()
 
-    for ch_id, cnt in us2_counts.items():
-        print(f"Total {cnt} programs added for {ch_id}")
-except Exception as e:
-    print(f"Error fetching US2 EPG: {e}")
+        for ch_id, cnt in counts.items():
+            print(f"Total {cnt} programs added for {ch_id}")
+    except Exception as e:
+        print(f"Error fetching {source['name']} EPG: {e}")
+
 
 # 4. Final XML Combine Karna (XMLTV standard)
 final_xml = "\n".join(
