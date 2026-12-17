@@ -9,7 +9,7 @@ https://fta.ektv.in/live/695/master.m3u8
 https://cdn.pishow.tv/ott/live/10017/master.m3u8
 #EXTINF:-1 tvg-id="Rengoni.in" tvg-name="Rengoni" tvg-logo="https://ik.imagekit.io/settopboxfta/Rengoni.png" tvg-country="IN" tvg-language="Assamese" group-title="Entertainment",Rengoni
 https://fta.ektv.in/live/709/master.m3u8
-#EXTINF:-1 tvg-id="Sony.KAL.us2" tvg-name="Sony KAL" tvg-logo="https://ik.imagekit.io/settopboxfta/Sony_Kal.png" tvg-country="US" tvg-language="Hindi" group-title="Entertainment",Sony Kal
+#EXTINF:-1 tvg-id="Sony.Kal.us2" tvg-name="Sony Kal" tvg-logo="https://ik.imagekit.io/settopboxfta/Sony_Kal.png" tvg-country="US" tvg-language="Hindi" group-title="Entertainment",Sony Kal
 https://wurlsonypicturestv.global.transmit.live/hls/68deeb1c0238cda82df543dd/v1/spt_sonykal_1/lg_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 tvg-id="Spondon.in" tvg-name="Spondon" tvg-logo="https://ik.imagekit.io/settopboxfta/Spondon.png" tvg-country="IN" tvg-language="Assamese" group-title="Entertainment",Spondon
 https://indianews-yupptv.vgcdn.net/vglive-sk-926943/index.m3u8
@@ -21,12 +21,16 @@ https://d2lk5u59tns74c.cloudfront.net/out/v1/d380bf5c167b4319a46cdd8204bc26b2/in
 https://cdn.pishow.tv/ott/live/10006/master.m3u8
 #EXTINF:-1 tvg-id="ALLTimeMOVIES.in" tvg-name="ALL Time MOVIES" tvg-logo="https://ik.imagekit.io/settopboxfta/ALL_Time_MOVIES.png" tvg-country="IN" tvg-language="Hindi" group-title="Movies",ALL Time MOVIES
 https://tvsen6.aynaott.com/a2cKGQtB/index.m3u8
+#EXTINF:-1 tvg-id="9XJhakaas.in" tvg-name="9X Jhakaas" tvg-logo="https://ik.imagekit.io/settopboxfta/9X_Jhakaas.png" tvg-country="IN" tvg-language="Marathi" group-title="Music",9X Jhakaas
+https://amg01281-9xmediapvtltd-9xjhakaas-samsungin-ci2cs.amagi.tv/playlist/amg01281-9xmediapvtltd-9xjhakaas-samsungin/playlist.m3u8
 #EXTINF:-1 tvg-id="Ramdhenu.in" tvg-name="Ramdhenu" tvg-logo="https://ik.imagekit.io/settopboxfta/Ramdhenu.png" tvg-country="IN" tvg-language="Assamese" group-title="Music",Ramdhenu
 https://mumt01.tangotv.in/O5aw8Zn3RAMDHENU/index.m3u8
 #EXTINF:-1 tvg-id="AajTakHD.in" tvg-name="Aaj Tak HD" tvg-logo="https://ik.imagekit.io/settopboxfta/Aaj_Tak_HD.png" tvg-country="IN" tvg-language="Hindi" group-title="News",Aaj Tak HD
 https://feeds.intoday.in/aajtak/api/aajtakhd/master.m3u8
 #EXTINF:-1 tvg-id="AajTak.in" tvg-name="Aaj Tak" tvg-logo="https://ik.imagekit.io/settopboxfta/Aaj_Tak.png" tvg-country="IN" tvg-language="Hindi" group-title="News",Aaj Tak
 https://feeds.intoday.in/aajtak/api/master.m3u8
+#EXTINF:-1 tvg-id="ABNAndhraJyoti.in" tvg-name="ABN Andhra Jyoti" tvg-logo="https://ik.imagekit.io/settopboxfta/ABN_Andhra_Jyoti.png" tvg-country="IN" tvg-language="Telugu" group-title="News",ABN Andhra Jyoti
+https://stream.ottlive.co.in/abnandhrajyothycdn/index.m3u8
 #EXTINF:-1 tvg-id="ABPAnanda.in" tvg-name="ABP Ananda" tvg-logo="https://ik.imagekit.io/settopboxfta/ABP_Ananda.png" tvg-country="IN" tvg-language="Bengali" group-title="News",ABP Ananda
 https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/ananda-livetv/master.m3u8
 #EXTINF:-1 tvg-id="ABPAsmita.in" tvg-name="ABP Asmita" tvg-logo="https://ik.imagekit.io/settopboxfta/ABP_Asmita.png" tvg-country="IN" tvg-language="Gujarati" group-title="News",ABP Asmita
@@ -63,3 +67,21 @@ https://d1msejlow1t3l4.cloudfront.net/fta/pragnews/playlist.m3u8
 https://livelegitpro.in/hls2/newstime/index.m3u8
 #EXTINF:-1 tvg-id="PratidinTime.in" tvg-name="Pratidin Time" tvg-logo="https://ik.imagekit.io/settopboxfta/Pratidin_Time.png" tvg-country="IN" tvg-language="Assamese" group-title="News",Pratidin Time
 https://cdn.pishow.tv/ott/live/1437/master.m3u8
+#EXTINF:-1 tvg-id="AasthaBhajan.in" tvg-name="Aastha Bhajan" tvg-logo="https://ik.imagekit.io/settopboxfta/Aastha_Bhajan.png" tvg-country="IN" tvg-language="Hindi" group-title="Religious",Aastha Bhajan
+https://d2lk5u59tns74c.cloudfront.net/out/v1/218f9e64bdce42369500e93cff50572f/index.m3u8
+#EXTINF:-1 tvg-id="AasthaGujarati.in" tvg-name="Aastha Gujarati" tvg-logo="https://ik.imagekit.io/settopboxfta/Aastha_Gujarati.png" tvg-country="IN" tvg-language="Gujarati" group-title="Religious",Aastha Gujarati
+https://aasthaott.akamaized.net/110923/smil:aasthagujrati.smil/index.m3u8
+#EXTINF:-1 tvg-id="AasthaKannada.in" tvg-name="Aastha Kannada" tvg-logo="https://ik.imagekit.io/settopboxfta/Aastha_Kannada.png" tvg-country="IN" tvg-language="Kannada" group-title="Religious",Aastha Kannada
+https://d2lk5u59tns74c.cloudfront.net/out/v1/6938ef4f35324389bf08c16b7e8cd1f7/index.m3u8
+#EXTINF:-1 tvg-id="AasthaPrime1.in" tvg-name="Aastha Prime 1" tvg-logo="https://ik.imagekit.io/settopboxfta/Aastha_Prime1.png" tvg-country="IN" tvg-language="Hindi" group-title="Religious",Aastha Prime 1
+https://aasthaott.akamaized.net/110923/smil:aasthaprime1.smil/index.m3u8
+#EXTINF:-1 tvg-id="AasthaTamil.in" tvg-name="Aastha Tamil" tvg-logo="https://ik.imagekit.io/settopboxfta/Aastha_Tamil.png" tvg-country="IN" tvg-language="Tamil" group-title="Religious",Aastha Tamil
+https://aasthaott.akamaized.net/110923/smil:aasthatamil.smil/index.m3u8
+#EXTINF:-1 tvg-id="AasthaTelugu.in" tvg-name="Aastha Telugu" tvg-logo="https://ik.imagekit.io/settopboxfta/Aastha_Telugu.png" tvg-country="IN" tvg-language="Telugu" group-title="Religious",Aastha Telugu
+https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/a3e6a5fec4354ec4ae0ca5ed539ff641/index.m3u8
+#EXTINF:-1 tvg-id="AasthaTVHD.in" tvg-name="Aastha TV HD" tvg-logo="https://ik.imagekit.io/settopboxfta/Aastha_TV_HD.png" tvg-country="IN" tvg-language="Hindi" group-title="Religious",Aastha TV HD
+https://aasthaott.akamaized.net/110923/smil:aasthatv.smil/index.m3u8
+#EXTINF:-1 tvg-id="AasthaUKEurope.in" tvg-name="Aastha UK Europe" tvg-logo="https://ik.imagekit.io/settopboxfta/Aastha_UK_Europe.png" tvg-country="IN" tvg-language="Hindi" group-title="Religious",Aastha UK Europe
+https://aasthaott.akamaized.net/110923/smil:aasthauk.smil/index.m3u8
+#EXTINF:-1 tvg-id="AasthaUSACanada.in" tvg-name="Aastha USA Canada" tvg-logo="https://ik.imagekit.io/settopboxfta/Aastha_USA_Canada.png" tvg-country="IN" tvg-language="Hindi" group-title="Religious",Aastha USA Canada
+https://aasthaott.akamaized.net/110923/smil:aasthausa.smil/index.m3u8

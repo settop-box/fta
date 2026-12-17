@@ -1,0 +1,3 @@
+#EXTM3U x-tvg-url="https://settop-box.github.io/fta/epg.xml"
+#EXTINF:-1 tvg-id="AasthaTamil.in" tvg-name="Aastha Tamil" tvg-logo="https://ik.imagekit.io/settopboxfta/Aastha_Tamil.png" tvg-country="IN" tvg-language="Tamil" group-title="Religious",Aastha Tamil
+https://aasthaott.akamaized.net/110923/smil:aasthatamil.smil/index.m3u8

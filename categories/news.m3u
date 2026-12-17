@@ -3,6 +3,8 @@
 https://feeds.intoday.in/aajtak/api/aajtakhd/master.m3u8
 #EXTINF:-1 tvg-id="AajTak.in" tvg-name="Aaj Tak" tvg-logo="https://ik.imagekit.io/settopboxfta/Aaj_Tak.png" tvg-country="IN" tvg-language="Hindi" group-title="News",Aaj Tak
 https://feeds.intoday.in/aajtak/api/master.m3u8
+#EXTINF:-1 tvg-id="ABNAndhraJyoti.in" tvg-name="ABN Andhra Jyoti" tvg-logo="https://ik.imagekit.io/settopboxfta/ABN_Andhra_Jyoti.png" tvg-country="IN" tvg-language="Telugu" group-title="News",ABN Andhra Jyoti
+https://stream.ottlive.co.in/abnandhrajyothycdn/index.m3u8
 #EXTINF:-1 tvg-id="ABPAnanda.in" tvg-name="ABP Ananda" tvg-logo="https://ik.imagekit.io/settopboxfta/ABP_Ananda.png" tvg-country="IN" tvg-language="Bengali" group-title="News",ABP Ananda
 https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/ananda-livetv/master.m3u8
 #EXTINF:-1 tvg-id="ABPAsmita.in" tvg-name="ABP Asmita" tvg-logo="https://ik.imagekit.io/settopboxfta/ABP_Asmita.png" tvg-country="IN" tvg-language="Gujarati" group-title="News",ABP Asmita

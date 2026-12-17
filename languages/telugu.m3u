@@ -1,0 +1,5 @@
+#EXTM3U x-tvg-url="https://settop-box.github.io/fta/epg.xml"
+#EXTINF:-1 tvg-id="AasthaTelugu.in" tvg-name="Aastha Telugu" tvg-logo="https://ik.imagekit.io/settopboxfta/Aastha_Telugu.png" tvg-country="IN" tvg-language="Telugu" group-title="Religious",Aastha Telugu
+https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/a3e6a5fec4354ec4ae0ca5ed539ff641/index.m3u8
+#EXTINF:-1 tvg-id="ABNAndhraJyoti.in" tvg-name="ABN Andhra Jyoti" tvg-logo="https://ik.imagekit.io/settopboxfta/ABN_Andhra_Jyoti.png" tvg-country="IN" tvg-language="Telugu" group-title="News",ABN Andhra Jyoti
+https://stream.ottlive.co.in/abnandhrajyothycdn/index.m3u8
