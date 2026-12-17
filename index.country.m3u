@@ -45,7 +45,7 @@ https://fta.ektv.in/live/641/master.m3u8
 https://live.legitpro.co.in/cnnnews/index.m3u8
 #EXTINF:-1 tvg-id="ALLTimeMOVIES.in@SD" tvg-name="ALL Time MOVIES" tvg-logo="https://ik.imagekit.io/settopboxfta/ALL_Time_MOVIES.png" tvg-country="IN" tvg-language="Hindi" group-title="IN",ALL Time MOVIES
 https://tvsen6.aynaott.com/a2cKGQtB/index.m3u8
-#EXTINF:-1 tvg-id="AnmolCinema.in@SD" tvg-name="Anmol Cinema" group-title="IN",Anmol Cinema" tvg-logo="https://ik.imagekit.io/settopboxfta/Anmol_Cinema.png" tvg-country="IN" tvg-language="Hindi" group-title="IN",Anmol Cinema
+#EXTINF:-1 tvg-id="AnmolCinema.in@SD" tvg-name="Anmol Cinema" tvg-logo="https://ik.imagekit.io/settopboxfta/Anmol_Cinema.png" tvg-country="IN" tvg-language="Hindi" group-title="IN",Anmol Cinema
 http://103.175.73.12:8080/live/271/271_0.m3u8
 #EXTINF:-1 tvg-id="AsianetSuvarnaNews.in@HD" tvg-name="Asianet Suvarna News" tvg-logo="https://ik.imagekit.io/settopboxfta/Asianet_Suvarna_News.png" tvg-country="IN" tvg-language="Kannada" group-title="IN",Asianet Suvarna News
 https://asianet-prasarbharati.vgcdn.net/out/v1/bd05c931d9d94d288bbe455cc0f7e229/playlist.m3u8
