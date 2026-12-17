@@ -1,12 +1,12 @@
-name: Auto Update Logos & TVG
+name: Auto Update India TMS Logos
 
 on:
   schedule:
-    - cron: '0 0 * * *' # हर रात 12:00 UTC पर अपने आप चलेगा
-  workflow_dispatch: # मैन्युअल रूप से तुरंत चलाने के लिए बटन
+    - cron: '0 3 * * *' # हर दिन सुबह 3:00 UTC (8:30 AM IST) पर अपने आप चलेगा
+  workflow_dispatch: # जब चाहें तब मैन्युअल रूप से चलाने के लिए
 
 jobs:
-  build:
+  update:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -17,17 +17,17 @@ jobs:
         with:
           python-version: '3.x'
 
-      - name: Install dependencies
+      - name: Install requests
         run: pip install requests
 
-      - name: Run update script
-        run: python update_logos.py
+      - name: Run script
+        run: python extract_india_tms.py
 
-      - name: Commit and push changes
+      - name: Save updated files
         run: |
           git config --global user.name "AutoUpdater"
           git config --global user.email "updater@github.com"
-          git add updated_playlist.m3u
-          git commit -m "Auto-update logos and tvg-names" || exit 0
+          git add india_tms_logos.csv india_tms_logos.json
+          git commit -m "Auto-update India TMS logos" || exit 0
           git push
-          
+
