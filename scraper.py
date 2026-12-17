@@ -427,7 +427,7 @@ EPGSHARE_SOURCES = [
             "UTV.uk",
             "WildEarth.uk",
             "Zee.Cinema.uk",
-            "Zee.TV.HD.aasthauk"
+            "Zee.TV.HD.uk"
         }
     },
     {
