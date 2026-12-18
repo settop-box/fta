@@ -1,0 +1,35 @@
+name: Update FTA Playlist
+
+on:
+  schedule:
+    - cron: '0 */6 * * *' # Har 6 ghante mein automatic chalega
+  push:
+    branches: [ main ]     # Jab bhi aap naya channel add karein
+  workflow_dispatch:       # Manual run button ke liye
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install requests m3u8
+
+      - name: Check streams and build playlist
+        run: python scripts/check_streams.py
+
+      - name: Commit and push updated playlist
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "GitHub Action"
+          git add index.m3u
+          git commit -m "Auto-update active FTA channels" || exit 0
+          git push
+          
