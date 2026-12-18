@@ -1,5 +1,5 @@
 {
-  "name": "settop-box.github.io",
+  "name": "https://settop-box.github.io",
   "type": "module",
   "private": true,
   "scripts": {
@@ -11,7 +11,7 @@
     "preview": "npm run build && vite preview --host",
     "prepare": "svelte-kit sync",
     "postinstall": "npm run api:load",
-    "postbuild": "npx svelte-sitemap -d settop-box.github.io -o docs",
+    "postbuild": "npx svelte-sitemap -d https://settop-box.github.io -o docs",
     "test": "vitest run",
     "lint": "eslint"
   },
