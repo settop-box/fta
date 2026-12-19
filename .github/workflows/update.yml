@@ -17,9 +17,15 @@ jobs:
       - name: Build EPG from scraper.py
         run: |
           python scraper.py
+          ls -lh epg.xml epg.xml.gz
+          mkdir -p .gh-pages
+          # Agar epg.xml nahi bana to gz se bana lo
+          if [ ! -f epg.xml ]; then
+            gunzip -k epg.xml.gz
+          fi
           cp epg.xml .gh-pages/epg.xml
           cp epg.xml.gz .gh-pages/epg.xml.gz
-          ls -R .gh-pages | head -n 100
+          ls -lh .gh-pages/epg.xml .gh-pages/epg.xml.gz
       - name: Deploy to gh-pages
         uses: JamesIves/github-pages-deploy-action@4.1.1
         with:
