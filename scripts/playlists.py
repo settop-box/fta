@@ -1,37 +1,55 @@
-import os, re, glob
+import os, re, glob, json
 
 os.makedirs('.gh-pages/categories', exist_ok=True)
 os.makedirs('.gh-pages/languages', exist_ok=True)
 os.makedirs('.gh-pages/countries', exist_ok=True)
+
+# database/api/ se data - YML isko download karega
+channels = {c['id']: c for c in json.load(open('channels.json'))}
+feeds = {(f['channel'], f['feed']): f for f in json.load(open('feeds.json'))}
+logos = {(l['channel'], l['feed']): l['url'] for l in json.load(open('logos.json'))}
+cats = {c['id']: c['name'] for c in json.load(open('categories.json'))}
+ctrs = {c['code']: c['name'] for c in json.load(open('countries.json'))}
+langs = {l['code']: l['name'] for l in json.load(open('languages.json'))}
 
 all_lines = []
 by_cat = {}
 by_lang = {}
 by_country = {}
 
-# main branch ke streams/*.m3u se padhega - iptv-org jaisa
 for path in glob.glob('streams/*.m3u'):
     lines = open(path, encoding='utf-8', errors='ignore').read().splitlines()
     for i in range(len(lines)):
         if lines[i].startswith('#EXTINF'):
-            extinf = lines[i]
             url = lines[i+1] if i+1 < len(lines) else ''
             if not url.startswith('http'):
                 continue
+            m = re.search(r'tvg-id="([^"]+)"', lines[i])
+            if not m:
+                continue
+            # tvg-id = AajTak.in@SD
+            parts = m.group(1).split('@')
+            ch_id = parts[0]
+            feed_id = parts[1] if len(parts) > 1 else ''
+            ch = channels.get(ch_id, {})
+            fd = feeds.get((ch_id, feed_id), {})
+            logo = logos.get((ch_id, feed_id), '')
+
+            cat_id = ch.get('categories', '').split(';')[0].strip()
+            cat = cats.get(cat_id, cat_id or 'General')
+            lang_code = fd.get('languages', '').split(';')[0].strip()
+            lang = langs.get(lang_code, lang_code or 'Hindi')
+            country_code = ch.get('country', 'IN')
+            country = ctrs.get(country_code, country_code)
+            name = ch.get('name', ch_id)
+
+            # iptv-org jaisa sahi EXTINF dobara banega
+            extinf = f'#EXTINF:-1 tvg-id="{ch_id}@{feed_id}" tvg-name="{name}" tvg-logo="{logo}" tvg-language="{lang}" tvg-country="{country}" group-title="{cat}",{name}'
             item = extinf + '\n' + url + '\n'
             all_lines.append(item)
-
-            m = re.search(r'group-title="([^"]+)"', extinf)
-            if m:
-                by_cat.setdefault(m.group(1).lower(), []).append(item)
-
-            m = re.search(r'tvg-language="([^"]+)"', extinf)
-            if m:
-                by_lang.setdefault(m.group(1).lower(), []).append(item)
-
-            m = re.search(r'tvg-country="([^"]+)"', extinf)
-            if m:
-                by_country.setdefault(m.group(1).lower(), []).append(item)
+            by_cat.setdefault(cat.lower(), []).append(item)
+            by_lang.setdefault(lang.lower(), []).append(item)
+            by_country.setdefault(country.lower(), []).append(item)
 
 def write(path, lines):
     with open(path, 'w', encoding='utf-8') as f:
@@ -39,4 +57,18 @@ def write(path, lines):
         f.writelines(lines)
 
 write('.gh-pages/index.m3u', all_lines)
-write
+write('.gh-pages/index.category.m3u', all_lines)
+write('.gh-pages/index.language.m3u', all_lines)
+write('.gh-pages/index.country.m3u', all_lines)
+
+for k, v in by_cat.items():
+    write(f'.gh-pages/categories/{k}.m3u', v)
+for k, v in by_lang.items():
+    write(f'.gh-pages/languages/{k}.m3u', v)
+for k, v in by_country.items():
+    write(f'.gh-pages/countries/{k}.m3u', v)
+
+print('Done', len(all_lines))
+print('Categories:', list(by_cat.keys()))
+print('Languages:', list(by_lang.keys()))
+print('Countries:', list(by_country.keys()))
