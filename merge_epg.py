@@ -3,7 +3,7 @@ import gzip
 import xml.etree.ElementTree as ET
 
 urls = [
-    "https://settop-box.github.io/database/epg.xml"
+    "https://settop-box.github.io/database/epg.xml.gz"
 ]
 
 root = ET.Element("tv")
