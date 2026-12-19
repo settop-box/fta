@@ -1,3 +1,0 @@
-#EXTM3U x-tvg-url="https://settop-box.github.io/fta/epg.xml"
-#EXTINF:-1 tvg-id="DDUrdu.in" tvg-tvg-name="DD Urdu" tvg-logo="https://ik.imagekit.io/settopboxfta/DD_Urdu.png" tvg-country="IN" tvg-language="Urdu" group-title="General",DD Urdu
-https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/9b91e9007e754db39a8b32c6bfc5b24a/index.m3u8
