@@ -754,8 +754,32 @@
     <title>Fortuner</title>
     <icon src="https://imagekit.io" />
   </programme>
-  <programme start="20261219042100 +0530" stop="20261219060000 +0530" channel="StarGold.in">
+  <programme start="20261219042100 +0530" stop="20261219075100 +0530" channel="StarGold.in">
     <title>Swades</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219075100 +0530" stop="20261219101600 +0530" channel="StarGold.in">
+    <title>Jai Maa Vaishno Devi</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219101600 +0530" stop="20261219132800 +0530" channel="StarGold.in">
+    <title>Kis Kisko Pyaar Karoon 2</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219132800 +0530" stop="20261219170400 +0530" channel="StarGold.in">
+    <title>Chhaava</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219170400 +0530" stop="20261219195000 +0530" channel="StarGold.in">
+    <title>Kick</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219195000 +0530" stop="20261219233900 +0530" channel="StarGold.in">
+    <title>Sultan</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219233900 +0530" stop="20261220023000 +0530" channel="StarGold.in">
+    <title>Drishyam</title>
     <icon src="https://imagekit.io" />
   </programme>
   <programme start="20261219001100 +0530" stop="20261219021900 +0530" channel="StarGold2.in">
