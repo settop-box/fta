@@ -3,9 +3,7 @@ import gzip
 import xml.etree.ElementTree as ET
 
 urls = [
-    "https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz",
-    "https://epgshare01.online/epgshare01/epg_ripper_IN2.xml.gz",
-    "https://epgshare01.online/epgshare01/epg_ripper_IN3.xml.gz"
+    "https://settop-box.github.io/database/epg.xml"
 ]
 
 root = ET.Element("tv")
