@@ -1,102 +1,81 @@
-import os, re, glob, json
+import re, os, html
+from collections import defaultdict
 
-os.makedirs('.gh-pages/categories', exist_ok=True)
-os.makedirs('.gh-pages/languages', exist_ok=True)
-os.makedirs('.gh-pages/countries', exist_ok=True)
+SRC = "streams/index.m3u"
+OUT = ".gh-pages"
+os.makedirs(f"{OUT}/categories", exist_ok=True)
+os.makedirs(f"{OUT}/languages", exist_ok=True)
+os.makedirs(f"{OUT}/countries", exist_ok=True)
 
-channels = {c['id']: c for c in json.load(open('channels.json'))}
-feeds = {(f['channel'], f['feed']): f for f in json.load(open('feeds.json'))}
-logos = {(l['channel'], l['feed']): l['url'] for l in json.load(open('logos.json'))}
+with open(SRC, encoding="utf-8", errors="ignore") as f:
+    lines = f.read().splitlines()
 
-cats = {}
-for c in json.load(open('categories.json')):
-    cats[str(c['id']).lower()] = c['name']
-    cats[str(c['name']).lower()] = c['name']
-ctrs = {}
-for c in json.load(open('countries.json')):
-    ctrs[str(c['code']).lower()] = c['name']
-    ctrs[str(c['name']).lower()] = c['name']
-langs = {}
-for l in json.load(open('languages.json')):
-    langs[str(l['code']).lower()] = l['name']
-    langs[str(l['name']).lower()] = l['name']
+# #EXTINF + URL ka joda banao
+entries = []
+for i in range(len(lines)):
+    if lines[i].startswith("#EXTINF"):
+        if i + 1 < len(lines) and lines[i+1].startswith("http"):
+            entries.append((lines[i], lines[i+1]))
 
-def clean(s):
-    return re.sub(r'[^a-z0-9]+', '-', str(s).lower()).strip('-') or 'general'
+def get_attr(extinf, key):
+    m = re.search(rf'{key}="([^"]*)"', extinf)
+    return m.group(1) if m else ""
 
-def get_list(v):
-    if isinstance(v, list):
-        return [str(x).strip() for x in v if x]
-    if isinstance(v, str):
-        return [x.strip() for x in v.split(';') if x.strip()]
-    return []
+def slug(s):
+    return re.sub(r'[^A-Za-z0-9]+', '-', s.strip().lower()).strip('-') or "unknown"
 
-all_lines = []
-by_cat = {}
-by_lang = {}
-by_country = {}
+cats = defaultdict(list)
+langs = defaultdict(list)
+countrys = defaultdict(list)
 
-for path in glob.glob('streams/*.m3u'):
-    lines = open(path, encoding='utf-8', errors='ignore').read().splitlines()
-    for i in range(len(lines)):
-        if lines[i].startswith('#EXTINF'):
-            url = lines[i+1] if i+1 < len(lines) else ''
-            if not url.startswith('http'):
-                continue
-            m = re.search(r'tvg-id="([^"]+)"', lines[i])
-            if not m:
-                continue
-            parts = m.group(1).split('@')
-            ch_id = parts[0]
-            feed_id = parts[1] if len(parts) > 1 else ''
-            ch = channels.get(ch_id, {})
-            fd = feeds.get((ch_id, feed_id), {})
-            logo = logos.get((ch_id, feed_id), '')
+for extinf, url in entries:
+    cat = get_attr(extinf, "group-title") or "Other"
+    lang = get_attr(extinf, "tvg-language") or "Unknown"
+    country = get_attr(extinf, "tvg-country") or "Unknown"
+    cats[cat].append((extinf, url))
+    langs[lang].append((extinf, url))
+    countrys[country].append((extinf, url))
 
-            cat_list = get_list(ch.get('categories'))
-            cat_id = cat_list[0].lower() if cat_list else ''
-            cat = cats.get(cat_id, '')
-            if not cat:
-                cat = 'General'
+def write_m3u(path, items, x_tvg="https://settop-box.github.io/fta/epg.xml"):
+    with open(path, "w", encoding="utf-8") as f:
+        f.write(f'#EXTM3U x-tvg-url="{x_tvg}"\n')
+        for extinf, url in items:
+            f.write(extinf + "\n" + url + "\n")
 
-            lang_list = get_list(fd.get('languages'))
-            lang_code = lang_list[0].lower() if lang_list else ''
-            lang = langs.get(lang_code, '')
-            if not lang:
-                lang = 'Hindi'
+# Main files
+write_m3u(f"{OUT}/index.m3u", entries)
 
-            country_code = str(ch.get('country', 'IN')).lower().strip()
-            country = ctrs.get(country_code, '')
-            if not country:
-                country = 'India'
+# Category index + alag-alag
+with open(f"{OUT}/index.category.m3u", "w", encoding="utf-8") as f:
+    f.write('#EXTM3U x-tvg-url="https://settop-box.github.io/fta/epg.xml"\n')
+    for cat, items in sorted(cats.items()):
+        fn = f"categories/{slug(cat)}.m3u"
+        write_m3u(f"{OUT}/{fn}", items)
+        f.write(f'#EXTINF:-1 group-title="{cat}",{cat}\nhttps://settop-box.github.io/fta/{fn}\n')
 
-            name = ch.get('name', ch_id) or ch_id
+with open(f"{OUT}/index.language.m3u", "w", encoding="utf-8") as f:
+    f.write('#EXTM3U x-tvg-url="https://settop-box.github.io/fta/epg.xml"\n')
+    for lang, items in sorted(langs.items()):
+        fn = f"languages/{slug(lang)}.m3u"
+        write_m3u(f"{OUT}/{fn}", items)
+        f.write(f'#EXTINF:-1 group-title="{lang}",{lang}\nhttps://settop-box.github.io/fta/{fn}\n')
 
-            extinf = f'#EXTINF:-1 tvg-id="{ch_id}@{feed_id}" tvg-name="{name}" tvg-logo="{logo}" tvg-language="{lang}" tvg-country="{country}" group-title="{cat}",{name}'
-            item = extinf + '\n' + url + '\n'
-            all_lines.append(item)
-            by_cat.setdefault(clean(cat), []).append(item)
-            by_lang.setdefault(clean(lang), []).append(item)
-            by_country.setdefault(clean(country), []).append(item)
+with open(f"{OUT}/index.country.m3u", "w", encoding="utf-8") as f:
+    f.write('#EXTM3U x-tvg-url="https://settop-box.github.io/fta/epg.xml"\n')
+    for country, items in sorted(countrys.items()):
+        fn = f"countries/{slug(country)}.m3u"
+        write_m3u(f"{OUT}/{fn}", items)
+        f.write(f'#EXTINF:-1 group-title="{country}",{country}\nhttps://settop-box.github.io/fta/{fn}\n')
 
-def write(path, lines):
-    with open(path, 'w', encoding='utf-8') as f:
-        f.write('#EXTM3U x-tvg-url="https://settop-box.github.io/epg.xml"\n')
-        f.writelines(lines)
+# index.html - chota sa
+with open(f"{OUT}/index.html", "w", encoding="utf-8") as f:
+    f.write("""<h1>FTA Playlist</h1><ul>
+<li><a href="index.m3u">index.m3u</a></li>
+<li><a href="index.category.m3u">index.category.m3u</a></li>
+<li><a href="index.language.m3u">index.language.m3u</a></li>
+<li><a href="index.country.m3u">index.country.m3u</a></li>
+<li><a href="epg.xml">epg.xml</a></li>
+<li><a href="epg.xml.gz">epg.xml.gz</a></li>
+</ul>""")
 
-write('.gh-pages/index.m3u', all_lines)
-write('.gh-pages/index.category.m3u', all_lines)
-write('.gh-pages/index.language.m3u', all_lines)
-write('.gh-pages/index.country.m3u', all_lines)
-
-for k, v in by_cat.items():
-    write(f'.gh-pages/categories/{k}.m3u', v)
-for k, v in by_lang.items():
-    write(f'.gh-pages/languages/{k}.m3u', v)
-for k, v in by_country.items():
-    write(f'.gh-pages/countries/{k}.m3u', v)
-
-print('Done', len(all_lines))
-print('Categories:', sorted(by_cat.keys()))
-print('Languages:', sorted(by_lang.keys()))
-print('Countries:', sorted(by_country.keys()))
+print(f"Ho gaya: {len(entries)} channels, {len(cats)} categories, {len(langs)} languages, {len(countrys)} countries")
