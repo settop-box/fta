@@ -28,12 +28,9 @@ langs = defaultdict(list)
 countrys = defaultdict(list)
 
 for extinf, url in entries:
-    cat = get_attr(extinf, "group-title") or "Other"
-    lang = get_attr(extinf, "tvg-language") or "Unknown"
-    country = get_attr(extinf, "tvg-country") or "Unknown"
-    cats[cat].append((extinf, url))
-    langs[lang].append((extinf, url))
-    countrys[country].append((extinf, url))
+    cats[get_attr(extinf, "group-title") or "Other"].append((extinf, url))
+    langs[get_attr(extinf, "tvg-language") or "Unknown"].append((extinf, url))
+    countrys[get_attr(extinf, "tvg-country") or "Unknown"].append((extinf, url))
 
 def write_m3u(path, items):
     with open(path, "w", encoding="utf-8") as f:
