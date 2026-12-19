@@ -25,9 +25,12 @@ jobs:
         run: |
           curl -L -o epg.xml.gz https://raw.githubusercontent.com/settop-box/database/main/epg.xml.gz
           gunzip -kf epg.xml.gz
+          mkdir -p .gh-pages .gh-pages/fta
           cp epg.xml .gh-pages/epg.xml
           cp epg.xml.gz .gh-pages/epg.xml.gz
-          ls -lh .gh-pages/epg.xml .gh-pages/epg.xml.gz .gh-pages/index.m3u
+          cp epg.xml .gh-pages/fta/epg.xml
+          cp epg.xml.gz .gh-pages/fta/epg.xml.gz
+          ls -lh .gh-pages/epg.xml .gh-pages/fta/epg.xml .gh-pages/index.m3u
       - name: Deploy to gh-pages
         uses: JamesIves/github-pages-deploy-action@4.1.1
         with:
