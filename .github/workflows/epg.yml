@@ -1,4 +1,4 @@
-name: Build EPG
+name: Channels EPG
 on:
   workflow_dispatch:
 permissions:
@@ -12,7 +12,7 @@ jobs:
       - name: Install Python deps
         run: pip install requests beautifulsoup4
 
-      - name: Build EPG from scraper.py
+      - name: Channels EPG from scraper.py
         run: |
           python scraper.py
           mkdir -p dist
