@@ -1,0 +1,28 @@
+name: Build EPG
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Python deps
+        run: pip install requests beautifulsoup4
+
+      - name: Build EPG from scraper.py
+        run: |
+          python scraper.py
+          mkdir -p dist
+          cp epg.xml dist/epg.xml
+          cp epg.xml.gz dist/epg.xml.gz
+          ls -lh dist/
+
+      - name: Deploy to gh-pages
+        uses: JamesIves/github-pages-deploy-action@4.1.1
+        with:
+          branch: gh-pages
+          folder: dist
+          clean: true
