@@ -19,3 +19,9 @@ jobs:
           curl -o languages.json https://raw.githubusercontent.com/settop-box/database/main/api/languages.json
       - name: Build M3U
         run: python scripts/playlists.py
+      - name: Deploy to gh-pages
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./
+          publish_branch: gh-pages
