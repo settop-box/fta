@@ -4,13 +4,22 @@ os.makedirs('.gh-pages/categories', exist_ok=True)
 os.makedirs('.gh-pages/languages', exist_ok=True)
 os.makedirs('.gh-pages/countries', exist_ok=True)
 
-# database/api/ se data - YML isko download karega
 channels = {c['id']: c for c in json.load(open('channels.json'))}
 feeds = {(f['channel'], f['feed']): f for f in json.load(open('feeds.json'))}
 logos = {(l['channel'], l['feed']): l['url'] for l in json.load(open('logos.json'))}
 cats = {c['id']: c['name'] for c in json.load(open('categories.json'))}
 ctrs = {c['code']: c['name'] for c in json.load(open('countries.json'))}
 langs = {l['code']: l['name'] for l in json.load(open('languages.json'))}
+
+def clean(s):
+    return re.sub(r'[^a-z0-9]+', '-', str(s).lower()).strip('-') or 'general'
+
+def get_list(v):
+    if isinstance(v, list):
+        return [str(x).strip() for x in v if x]
+    if isinstance(v, str):
+        return [x.strip() for x in v.split(';') if x.strip()]
+    return []
 
 all_lines = []
 by_cat = {}
@@ -27,7 +36,6 @@ for path in glob.glob('streams/*.m3u'):
             m = re.search(r'tvg-id="([^"]+)"', lines[i])
             if not m:
                 continue
-            # tvg-id = AajTak.in@SD
             parts = m.group(1).split('@')
             ch_id = parts[0]
             feed_id = parts[1] if len(parts) > 1 else ''
@@ -35,21 +43,34 @@ for path in glob.glob('streams/*.m3u'):
             fd = feeds.get((ch_id, feed_id), {})
             logo = logos.get((ch_id, feed_id), '')
 
-            cat_id = ch.get('categories', '').split(';')[0].strip()
-            cat = cats.get(cat_id, cat_id or 'General')
-            lang_code = fd.get('languages', '').split(';')[0].strip()
-            lang = langs.get(lang_code, lang_code or 'Hindi')
-            country_code = ch.get('country', 'IN')
-            country = ctrs.get(country_code, country_code)
-            name = ch.get('name', ch_id)
+            # CATEGORY - sirf categories.json se, khaali ho to General
+            cat_list = get_list(ch.get('categories'))
+            cat_id = cat_list[0] if cat_list else ''
+            cat = cats.get(cat_id, '')
+            if not cat:
+                cat = 'General'
 
-            # iptv-org jaisa sahi EXTINF dobara banega
+            # LANGUAGE - sirf languages.json se
+            lang_list = get_list(fd.get('languages'))
+            lang_code = lang_list[0] if lang_list else ''
+            lang = langs.get(lang_code, '')
+            if not lang:
+                lang = 'Hindi'
+
+            # COUNTRY - sirf countries.json se, category kabhi nahi
+            country_code = str(ch.get('country', 'IN')).strip()
+            country = ctrs.get(country_code, '')
+            if not country:
+                country = 'India'
+
+            name = ch.get('name', ch_id) or ch_id
+
             extinf = f'#EXTINF:-1 tvg-id="{ch_id}@{feed_id}" tvg-name="{name}" tvg-logo="{logo}" tvg-language="{lang}" tvg-country="{country}" group-title="{cat}",{name}'
             item = extinf + '\n' + url + '\n'
             all_lines.append(item)
-            by_cat.setdefault(cat.lower(), []).append(item)
-            by_lang.setdefault(lang.lower(), []).append(item)
-            by_country.setdefault(country.lower(), []).append(item)
+            by_cat.setdefault(clean(cat), []).append(item)
+            by_lang.setdefault(clean(lang), []).append(item)
+            by_country.setdefault(clean(country), []).append(item)
 
 def write(path, lines):
     with open(path, 'w', encoding='utf-8') as f:
@@ -69,6 +90,6 @@ for k, v in by_country.items():
     write(f'.gh-pages/countries/{k}.m3u', v)
 
 print('Done', len(all_lines))
-print('Categories:', list(by_cat.keys()))
-print('Languages:', list(by_lang.keys()))
-print('Countries:', list(by_country.keys()))
+print('Categories:', sorted(by_cat.keys()))
+print('Languages:', sorted(by_lang.keys()))
+print('Countries:', sorted(by_country.keys()))
