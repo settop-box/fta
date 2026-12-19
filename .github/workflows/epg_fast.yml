@@ -1,4 +1,4 @@
-name: Build EPG
+name: Build 2 EPG
 on:
   workflow_dispatch:
 permissions:
