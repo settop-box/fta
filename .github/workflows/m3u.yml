@@ -1,4 +1,4 @@
-name: Build M3U + EPG
+name: Build FAST M3U + EPG
 on:
   workflow_dispatch:
   schedule:
