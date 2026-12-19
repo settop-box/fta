@@ -39,15 +39,4 @@ def write(path, lines):
         f.writelines(lines)
 
 write('.gh-pages/index.m3u', all_lines)
-write('.gh-pages/index.category.m3u', all_lines)
-write('.gh-pages/index.language.m3u', all_lines)
-write('.gh-pages/index.country.m3u', all_lines)
-
-for k, v in by_cat.items():
-    write(f'.gh-pages/categories/{k}.m3u', v)
-for k, v in by_lang.items():
-    write(f'.gh-pages/languages/{k}.m3u', v)
-for k, v in by_country.items():
-    write(f'.gh-pages/countries/{k}.m3u', v)
-
-print('Done', len(all_lines))
+write
