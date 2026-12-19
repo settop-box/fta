@@ -1,5 +1,0 @@
-#EXTM3U x-tvg-url="https://settop-box.github.io/epg.xml"
-#EXTINF:-1 tvg-id="Aastha.gb@UKEurope" tvg-name="Aastha UK Europe" tvg-logo="https://ik.imagekit.io/settopboxfta/Aastha_UK_Canada.png" tvg-language="Hindi" tvg-country="United Kingdom" group-title="Religious",Aastha UK Europe
-https://aasthaott.akamaized.net/110923/smil:aasthauk.smil/index.m3u8
-#EXTINF:-1 tvg-id="ZeeTV.gb@HD" tvg-name="Zee TV" tvg-logo="https://ik.imagekit.io/settopboxfta/Zee_TV_HD.png" tvg-language="Hindi" tvg-country="United Kingdom" group-title="Entertainment",Zee TV
-https://d47ddb99.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1kZV9aZWVUVkhEVUtHZXJtYW55X0hMUw/playlist.m3u8

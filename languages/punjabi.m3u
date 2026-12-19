@@ -1,5 +1,0 @@
-#EXTM3U x-tvg-url="https://settop-box.github.io/epg.xml"
-#EXTINF:-1 tvg-id="ABPSanjha.in@SD" tvg-name="ABP Sanjha" tvg-logo="https://ik.imagekit.io/settopboxfta/ABP_Sanjha.png" tvg-language="Punjabi" tvg-country="India" group-title="News",ABP Sanjha
-https://fta.ektv.in/live/641/master.m3u8
-#EXTINF:-1 tvg-id="DDPunjabi.in@SD" tvg-name="DD Punjabi" tvg-logo="https://ik.imagekit.io/settopboxfta/DD_Punjabi.png" tvg-language="Punjabi" tvg-country="India" group-title="General",DD Punjabi
-https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/da821c24a59d4e57960497aeaca8fb33/index.m3u8

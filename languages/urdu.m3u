@@ -1,5 +1,0 @@
-#EXTM3U x-tvg-url="https://settop-box.github.io/epg.xml"
-#EXTINF:-1 tvg-id="DDKashir.in@SD" tvg-name="DD Kashir" tvg-logo="https://ik.imagekit.io/settopboxfta/DD_Kashir.png" tvg-language="Urdu" tvg-country="India" group-title="General",DD Kashir
-https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/8a59a828e80c49d0958925950cec0204/index.m3u8
-#EXTINF:-1 tvg-id="DDUrdu.in@SD" tvg-name="DD Urdu" tvg-logo="https://ik.imagekit.io/settopboxfta/DD_Urdu.png" tvg-language="Urdu" tvg-country="India" group-title="General",DD Urdu
-https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/9b91e9007e754db39a8b32c6bfc5b24a/index.m3u8
