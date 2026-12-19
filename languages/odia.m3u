@@ -1,0 +1,3 @@
+#EXTM3U x-tvg-url="https://settop-box.github.io/fta/epg.xml"
+#EXTINF:-1 tvg-id="DDOdia.in" tvg-tvg-name="DD Odia" tvg-logo="https://ik.imagekit.io/settopboxfta/DD_Odia.png" tvg-country="IN" tvg-language="Odia" group-title="General",DD Odia
+https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/ef4ea632b77a480ebd77106968aa99a9/index.m3u8

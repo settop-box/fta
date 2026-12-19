@@ -1,0 +1,31 @@
+#EXTM3U x-tvg-url="https://settop-box.github.io/fta/epg.xml"
+#EXTINF:-1 group-title="Assamese",Assamese
+https://settop-box.github.io/fta/languages/assamese.m3u
+#EXTINF:-1 group-title="Bengali",Bengali
+https://settop-box.github.io/fta/languages/bengali.m3u
+#EXTINF:-1 group-title="English",English
+https://settop-box.github.io/fta/languages/english.m3u
+#EXTINF:-1 group-title="Gujarati",Gujarati
+https://settop-box.github.io/fta/languages/gujarati.m3u
+#EXTINF:-1 group-title="Hindi",Hindi
+https://settop-box.github.io/fta/languages/hindi.m3u
+#EXTINF:-1 group-title="Kannada",Kannada
+https://settop-box.github.io/fta/languages/kannada.m3u
+#EXTINF:-1 group-title="Malayalam",Malayalam
+https://settop-box.github.io/fta/languages/malayalam.m3u
+#EXTINF:-1 group-title="Marathi",Marathi
+https://settop-box.github.io/fta/languages/marathi.m3u
+#EXTINF:-1 group-title="Odia",Odia
+https://settop-box.github.io/fta/languages/odia.m3u
+#EXTINF:-1 group-title="Punjabi",Punjabi
+https://settop-box.github.io/fta/languages/punjabi.m3u
+#EXTINF:-1 group-title="Rajastjani",Rajastjani
+https://settop-box.github.io/fta/languages/rajastjani.m3u
+#EXTINF:-1 group-title="Tamil",Tamil
+https://settop-box.github.io/fta/languages/tamil.m3u
+#EXTINF:-1 group-title="Telugu",Telugu
+https://settop-box.github.io/fta/languages/telugu.m3u
+#EXTINF:-1 group-title="Unknown",Unknown
+https://settop-box.github.io/fta/languages/unknown.m3u
+#EXTINF:-1 group-title="Urdu",Urdu
+https://settop-box.github.io/fta/languages/urdu.m3u

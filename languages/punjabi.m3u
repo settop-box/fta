@@ -1,0 +1,7 @@
+#EXTM3U x-tvg-url="https://settop-box.github.io/fta/epg.xml"
+#EXTINF:-1 tvg-id="ABPSanjha.in" tvg-name="ABP Sanjha" tvg-logo="https://ik.imagekit.io/settopboxfta/ABP_Sanjha.png" tvg-country="IN" tvg-language="Punjabi" group-title="News",ABP Sanjha
+https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/sanjha-livetv/master.m3u8
+#EXTINF:-1 tvg-id="DDHaryana.in" tvg-name="DD Goa" tvg-logo="https://ik.imagekit.io/settopboxfta/DD_Haryana.png" tvg-country="IN" tvg-language="Punjabi" group-title="General",DD Haryana
+https://d2lk5u59tns74c.cloudfront.net/out/v1/950fc69666474351bde0a32b9600c804/index.m3u8
+#EXTINF:-1 tvg-id="DDPunjabi.in" tvg-tvg-name="DD Punjabi" tvg-logo="https://ik.imagekit.io/settopboxfta/DD_Punjabi.png" tvg-country="IN" tvg-language="Punjabi" group-title="General",DD Punjabi
+https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/da821c24a59d4e57960497aeaca8fb33/index.m3u8
