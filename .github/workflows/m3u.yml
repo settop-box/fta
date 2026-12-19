@@ -8,9 +8,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Build M3U from streams/index.m3u
+      - name: Build M3U
         run: python scripts/playlists.py
-      - name: Copy index.html + EPG from main to gh-pages
+      - name: Copy main se gh-pages me
         run: |
           cp index.html .gh-pages/index.html
           cp epg.xml .gh-pages/epg.xml
