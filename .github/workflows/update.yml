@@ -10,6 +10,14 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Download API JSONs from database
+        run: |
+          curl -o channels.json https://raw.githubusercontent.com/settop-box/database/main/api/channels.json
+          curl -o feeds.json https://raw.githubusercontent.com/settop-box/database/main/api/feeds.json
+          curl -o logos.json https://raw.githubusercontent.com/settop-box/database/main/api/logos.json
+          curl -o categories.json https://raw.githubusercontent.com/settop-box/database/main/api/categories.json
+          curl -o countries.json https://raw.githubusercontent.com/settop-box/database/main/api/countries.json
+          curl -o languages.json https://raw.githubusercontent.com/settop-box/database/main/api/languages.json
       - name: Build M3U - iptv-org jaisa
         run: python scripts/playlists.py
       - name: Deploy to gh-pages
