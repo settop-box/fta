@@ -1,6 +1,8 @@
 name: Build M3U
 on:
   workflow_dispatch:
+  schedule:
+    - cron: '0 0 * * *'
 permissions:
   contents: write
 jobs:
@@ -8,24 +10,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Download API JSONs from database
-        run: |
-          curl -o channels.json https://raw.githubusercontent.com/settop-box/database/main/api/channels.json
-          curl -o feeds.json https://raw.githubusercontent.com/settop-box/database/main/api/feeds.json
-          curl -o streams.json https://raw.githubusercontent.com/settop-box/database/main/api/streams.json
-          curl -o logos.json https://raw.githubusercontent.com/settop-box/database/main/api/logos.json
-          curl -o categories.json https://raw.githubusercontent.com/settop-box/database/main/api/categories.json
-          curl -o countries.json https://raw.githubusercontent.com/settop-box/database/main/api/countries.json
-          curl -o languages.json https://raw.githubusercontent.com/settop-box/database/main/api/languages.json
-      - name: Build M3U
+      - name: Build M3U - iptv-org jaisa
         run: python scripts/playlists.py
-      - name: Clean for gh-pages - iptv-org jaisa
-        run: |
-          rm -rf .github scripts
-          rm -f *.json *.py
       - name: Deploy to gh-pages
-        uses: peaceiris/actions-gh-pages@v4
+        uses: JamesIves/github-pages-deploy-action@4.1.1
         with:
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          publish_dir: ./
-          publish_branch: gh-pages
+          branch: gh-pages
+          folder: .gh-pages
+          clean: true
