@@ -6,9 +6,6 @@ import gzip
 import html
 import xml.etree.ElementTree as ET
 import io
-import csv
-import json
-import os
 
 # ==========================================
 # 1. TVGENIE + INTV CHANNELS
@@ -208,7 +205,7 @@ for source in EPGSHARE_SOURCES:
     except Exception as e:
         print(f"Error fetching {source['name']} EPG: {e}")
 
-# 4. Final XML Combine
+# 4. Final XML Combine - SIRF epg.xml / epg.xml.gz
 final_xml = "\n".join(
     ['<?xml version="1.0" encoding="UTF-8"?>', '<tv generator-info-name="MergedEPG">']
     + channel_tags
@@ -223,30 +220,3 @@ with gzip.open("epg.xml.gz", "wb") as f_gz:
     f_gz.write(final_xml.encode("utf-8"))
 
 print("Successfully saved merged epg.xml and epg.xml.gz!")
-
-# 5. guides.csv + guides.json AUTO BANANA
-os.makedirs("data", exist_ok=True)
-os.makedirs("api", exist_ok=True)
-rows = []
-for ch in CHANNELS:
-    if "tvgenie.in" in ch["url"]:
-        site = "tvgenie.in"
-        site_id = ch["url"].split("/")[-1].replace("-schedule", "")
-    else:
-        site = "intvschedule.com"
-        site_id = ch["url"].rstrip("/").split("/")[-1]
-    rows.append({"site": site, "lang": "en", "channel": ch["id"], "feed": "", "site_id": site_id, "site_name": ch["name"]})
-
-for source in EPGSHARE_SOURCES:
-    for cid in sorted(source["channels"]):
-        rows.append({"site": "epgshare01.online", "lang": "en", "channel": cid, "feed": "", "site_id": cid, "site_name": cid})
-
-with open("data/guides.csv", "w", encoding="utf-8", newline="") as f:
-    w = csv.DictWriter(f, fieldnames=["site", "lang", "channel", "feed", "site_id", "site_name"])
-    w.writeheader()
-    w.writerows(rows)
-
-with open("api/guides.json", "w", encoding="utf-8") as f:
-    json.dump(rows, f, indent=2, ensure_ascii=False)
-
-print(f"Guides ban gaye: {len(rows)} channels")
