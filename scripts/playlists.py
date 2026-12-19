@@ -1,4 +1,4 @@
-import re, os, html
+import re, os
 from collections import defaultdict
 
 SRC = "streams/index.m3u"
@@ -10,7 +10,6 @@ os.makedirs(f"{OUT}/countries", exist_ok=True)
 with open(SRC, encoding="utf-8", errors="ignore") as f:
     lines = f.read().splitlines()
 
-# #EXTINF + URL ka joda banao
 entries = []
 for i in range(len(lines)):
     if lines[i].startswith("#EXTINF"):
@@ -36,16 +35,14 @@ for extinf, url in entries:
     langs[lang].append((extinf, url))
     countrys[country].append((extinf, url))
 
-def write_m3u(path, items, x_tvg="https://settop-box.github.io/fta/epg.xml"):
+def write_m3u(path, items):
     with open(path, "w", encoding="utf-8") as f:
-        f.write(f'#EXTM3U x-tvg-url="{x_tvg}"\n')
+        f.write('#EXTM3U x-tvg-url="https://settop-box.github.io/fta/epg.xml"\n')
         for extinf, url in items:
             f.write(extinf + "\n" + url + "\n")
 
-# Main files
 write_m3u(f"{OUT}/index.m3u", entries)
 
-# Category index + alag-alag
 with open(f"{OUT}/index.category.m3u", "w", encoding="utf-8") as f:
     f.write('#EXTM3U x-tvg-url="https://settop-box.github.io/fta/epg.xml"\n')
     for cat, items in sorted(cats.items()):
@@ -67,4 +64,4 @@ with open(f"{OUT}/index.country.m3u", "w", encoding="utf-8") as f:
         write_m3u(f"{OUT}/{fn}", items)
         f.write(f'#EXTINF:-1 group-title="{country}",{country}\nhttps://settop-box.github.io/fta/{fn}\n')
 
-print(f"Ho gaya: {len(entries)} channels, {len(cats)} categories, {len(langs)} languages, {len(countrys)} countries")
+print(f"Ho gaya: {len(entries)} channels")
