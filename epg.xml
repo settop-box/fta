@@ -546,9 +546,89 @@
     <title>Khatarnak Policewala</title>
     <icon src="https://b-cdn.net" />
   </programme>
-  <programme start="20261219022200 +0530" stop="20261219060000 +0530" channel="RishteyCineplex.in">
+  <programme start="20261219022200 +0530" stop="20261219044100 +0530" channel="RishteyCineplex.in">
     <title>Target Killing</title>
     <icon src="https://b-cdn.net" />
+  </programme>
+  <programme start="20261219044100 +0530" stop="20261219070800 +0530" channel="RishteyCineplex.in">
+    <title>Arjun Reddy</title>
+    <icon src="https://b-cdn.net" />
+  </programme>
+  <programme start="20261219070800 +0530" stop="20261219101000 +0530" channel="RishteyCineplex.in">
+    <title>Time Machine</title>
+    <icon src="https://b-cdn.net" />
+  </programme>
+  <programme start="20261219101000 +0530" stop="20261219123800 +0530" channel="RishteyCineplex.in">
+    <title>DNA</title>
+    <icon src="https://b-cdn.net" />
+  </programme>
+  <programme start="20261219123800 +0530" stop="20261219151000 +0530" channel="RishteyCineplex.in">
+    <title>Fidaa</title>
+    <icon src="https://b-cdn.net" />
+  </programme>
+  <programme start="20261219151000 +0530" stop="20261219185000 +0530" channel="RishteyCineplex.in">
+    <title>The Return of Abhimanyu</title>
+    <icon src="https://b-cdn.net" />
+  </programme>
+  <programme start="20261219185000 +0530" stop="20261219215100 +0530" channel="RishteyCineplex.in">
+    <title>Vivegam</title>
+    <icon src="https://b-cdn.net" />
+  </programme>
+  <programme start="20261219215100 +0530" stop="20261220000000 +0530" channel="RishteyCineplex.in">
+    <title>Jaguar</title>
+    <icon src="https://b-cdn.net" />
+  </programme>
+  <programme start="20261219001800 +0530" stop="20261219020600 +0530" channel="RishteyCineplex.in">
+    <title>Meter</title>
+    <icon src="https://b-cdn.net" />
+  </programme>
+  <programme start="20261219020600 +0530" stop="20261219034900 +0530" channel="RishteyCineplex.in">
+    <title>Qaidi No 420</title>
+    <icon src="https://b-cdn.net" />
+  </programme>
+  <programme start="20261219034900 +0530" stop="20261219060000 +0530" channel="RishteyCineplex.in">
+    <title>Paataragitthi</title>
+    <icon src="https://b-cdn.net" />
+  </programme>
+  <programme start="20261219014300 +0530" stop="20261219034900 +0530" channel="SonyMax.in">
+    <title>Khel Khel Mein</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219034900 +0530" stop="20261219040000 +0530" channel="SonyMax.in">
+    <title>Extraaa Storiez</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219040000 +0530" stop="20261219040800 +0530" channel="SonyMax.in">
+    <title>Extraaa Storiez</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219040800 +0530" stop="20261219064000 +0530" channel="SonyMax.in">
+    <title>Tu Jhoothi Main Makkaar</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219064000 +0530" stop="20261219093700 +0530" channel="SonyMax.in">
+    <title>Bade Miyan Chote Miyan</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219093700 +0530" stop="20261219132300 +0530" channel="SonyMax.in">
+    <title>Adipurush</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219132300 +0530" stop="20261219165100 +0530" channel="SonyMax.in">
+    <title>Kantara</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219165100 +0530" stop="20261219194800 +0530" channel="SonyMax.in">
+    <title>Rama Banam</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219194800 +0530" stop="20261219232800 +0530" channel="SonyMax.in">
+    <title>Baahubali 2: The Conclusion</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219232800 +0530" stop="20261220020900 +0530" channel="SonyMax.in">
+    <title>Article 370</title>
+    <icon src="https://imagekit.io" />
   </programme>
   <programme start="20261219001500 +0530" stop="20261219015500 +0530" channel="ZeeCinema.in">
     <title>Mili</title>
@@ -566,63 +646,67 @@
     <title>The Faith Show</title>
     <icon src="https://imagekit.io" />
   </programme>
-  <programme start="20261219070000 +0530" stop="20261219090000 +0530" channel="ZeeCinema.in">
-    <title>Gunjan Saxena: The Kargil Girl</title>
+  <programme start="20261219070000 +0530" stop="20261219085900 +0530" channel="ZeeCinema.in">
+    <title>Velaiilla Pattadhari</title>
     <icon src="https://imagekit.io" />
   </programme>
-  <programme start="20261219090000 +0530" stop="20261219114000 +0530" channel="ZeeCinema.in">
-    <title>Apna Sapna Money Money</title>
+  <programme start="20261219085900 +0530" stop="20261219112800 +0530" channel="ZeeCinema.in">
+    <title>Chandu Champion</title>
     <icon src="https://imagekit.io" />
   </programme>
-  <programme start="20261219114000 +0530" stop="20261219141800 +0530" channel="ZeeCinema.in">
-    <title>Entertainment</title>
+  <programme start="20261219112800 +0530" stop="20261219140500 +0530" channel="ZeeCinema.in">
+    <title>Extra Ordinary Man</title>
     <icon src="https://imagekit.io" />
   </programme>
-  <programme start="20261219141800 +0530" stop="20261219170300 +0530" channel="ZeeCinema.in">
+  <programme start="20261219140500 +0530" stop="20261219170600 +0530" channel="ZeeCinema.in">
     <title>Baaghi 4</title>
     <icon src="https://imagekit.io" />
   </programme>
-  <programme start="20261219170300 +0530" stop="20261219195600 +0530" channel="ZeeCinema.in">
-    <title>Real Tevar</title>
+  <programme start="20261219170600 +0530" stop="20261219195500 +0530" channel="ZeeCinema.in">
+    <title>Saamy 2</title>
     <icon src="https://imagekit.io" />
   </programme>
-  <programme start="20261219195600 +0530" stop="20261219223200 +0530" channel="ZeeCinema.in">
-    <title>Geetha Govindam</title>
+  <programme start="20261219195500 +0530" stop="20261219222300 +0530" channel="ZeeCinema.in">
+    <title>Bharat Bhhagya Viddhaata</title>
     <icon src="https://imagekit.io" />
   </programme>
-  <programme start="20261219223200 +0530" stop="20261220005400 +0530" channel="ZeeCinema.in">
-    <title>Encounter Shankar</title>
+  <programme start="20261219222300 +0530" stop="20261220010500 +0530" channel="ZeeCinema.in">
+    <title>Pralay the Destroyer</title>
     <icon src="https://imagekit.io" />
   </programme>
-  <programme start="20261219020000 +0530" stop="20261219045400 +0530" channel="ZeeBollywood.in">
+  <programme start="20261219011700 +0530" stop="20261219030900 +0530" channel="ZeeBollywood.in">
+    <title>Sahebzaade</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219030900 +0530" stop="20261219054000 +0530" channel="ZeeBollywood.in">
     <title>Armaan</title>
     <icon src="https://imagekit.io" />
   </programme>
-  <programme start="20261219045400 +0530" stop="20261219080400 +0530" channel="ZeeBollywood.in">
-    <title>Saaz</title>
+  <programme start="20261219054000 +0530" stop="20261219072500 +0530" channel="ZeeBollywood.in">
+    <title>Sankat City</title>
     <icon src="https://imagekit.io" />
   </programme>
-  <programme start="20261219080400 +0530" stop="20261219105200 +0530" channel="ZeeBollywood.in">
+  <programme start="20261219072500 +0530" stop="20261219100800 +0530" channel="ZeeBollywood.in">
     <title>Kundan</title>
     <icon src="https://imagekit.io" />
   </programme>
-  <programme start="20261219105200 +0530" stop="20261219140700 +0530" channel="ZeeBollywood.in">
+  <programme start="20261219100800 +0530" stop="20261219133600 +0530" channel="ZeeBollywood.in">
     <title>Baazigar</title>
     <icon src="https://imagekit.io" />
   </programme>
-  <programme start="20261219140700 +0530" stop="20261219171900 +0530" channel="ZeeBollywood.in">
+  <programme start="20261219133600 +0530" stop="20261219170600 +0530" channel="ZeeBollywood.in">
     <title>Aarzoo</title>
     <icon src="https://imagekit.io" />
   </programme>
-  <programme start="20261219171900 +0530" stop="20261219200000 +0530" channel="ZeeBollywood.in">
+  <programme start="20261219170600 +0530" stop="20261219195800 +0530" channel="ZeeBollywood.in">
     <title>Chor Machaaye Shor</title>
     <icon src="https://imagekit.io" />
   </programme>
-  <programme start="20261219200000 +0530" stop="20261219231300 +0530" channel="ZeeBollywood.in">
+  <programme start="20261219195800 +0530" stop="20261219232300 +0530" channel="ZeeBollywood.in">
     <title>Mela</title>
     <icon src="https://imagekit.io" />
   </programme>
-  <programme start="20261219231300 +0530" stop="20261220020000 +0530" channel="ZeeBollywood.in">
+  <programme start="20261219232300 +0530" stop="20261220011500 +0530" channel="ZeeBollywood.in">
     <title>Gangster</title>
     <icon src="https://imagekit.io" />
   </programme>
@@ -664,6 +748,18 @@
   </programme>
   <programme start="20261219224000 +0530" stop="20261220003000 +0530" channel="ZeeAnmolCinema.in">
     <title>Muqadama</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219000200 +0530" stop="20261219021100 +0530" channel="StarGold.in">
+    <title>Power Unlimited 2</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219021100 +0530" stop="20261219042100 +0530" channel="StarGold.in">
+    <title>Fortuner</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219042100 +0530" stop="20261219060000 +0530" channel="StarGold.in">
+    <title>Swades</title>
     <icon src="https://imagekit.io" />
   </programme>
   <programme start="20261219001100 +0530" stop="20261219021900 +0530" channel="StarGold2.in">
