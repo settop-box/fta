@@ -1,0 +1,30 @@
+name: Build M3U + EPG
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 0 * * *'
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install deps
+        run: pip install requests beautifulsoup4
+      - name: Build M3U from streams/index.m3u
+        run: python scripts/playlists.py
+      - name: Build EPG from scraper.py
+        run: |
+          python scraper.py
+          ls -lh epg.xml epg.xml.gz
+          mkdir -p .gh-pages
+          cp -v epg.xml .gh-pages/epg.xml
+          cp -v epg.xml.gz .gh-pages/epg.xml.gz
+          ls -lh .gh-pages/epg.xml .gh-pages/epg.xml.gz
+      - name: Deploy to gh-pages
+        uses: JamesIves/github-pages-deploy-action@4.1.1
+        with:
+          branch: gh-pages
+          folder: .gh-pages
+          clean: true
