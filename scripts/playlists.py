@@ -7,9 +7,20 @@ os.makedirs('.gh-pages/countries', exist_ok=True)
 channels = {c['id']: c for c in json.load(open('channels.json'))}
 feeds = {(f['channel'], f['feed']): f for f in json.load(open('feeds.json'))}
 logos = {(l['channel'], l['feed']): l['url'] for l in json.load(open('logos.json'))}
-cats = {c['id']: c['name'] for c in json.load(open('categories.json'))}
-ctrs = {c['code']: c['name'] for c in json.load(open('countries.json'))}
-langs = {l['code']: l['name'] for l in json.load(open('languages.json'))}
+
+# id aur name dono se pehchanega - business-news / Business News dono chalega
+cats = {}
+for c in json.load(open('categories.json')):
+    cats[str(c['id']).lower()] = c['name']
+    cats[str(c['name']).lower()] = c['name']
+ctrs = {}
+for c in json.load(open('countries.json')):
+    ctrs[str(c['code']).lower()] = c['name']
+    ctrs[str(c['name']).lower()] = c['name']
+langs = {}
+for l in json.load(open('languages.json')):
+    langs[str(l['code']).lower()] = l['name']
+    langs[str(l['name']).lower()] = l['name']
 
 def clean(s):
     return re.sub(r'[^a-z0-9]+', '-', str(s).lower()).strip('-') or 'general'
@@ -43,22 +54,19 @@ for path in glob.glob('streams/*.m3u'):
             fd = feeds.get((ch_id, feed_id), {})
             logo = logos.get((ch_id, feed_id), '')
 
-            # CATEGORY - sirf categories.json se, khaali ho to General
             cat_list = get_list(ch.get('categories'))
-            cat_id = cat_list[0] if cat_list else ''
+            cat_id = cat_list[0].lower() if cat_list else ''
             cat = cats.get(cat_id, '')
             if not cat:
                 cat = 'General'
 
-            # LANGUAGE - sirf languages.json se
             lang_list = get_list(fd.get('languages'))
-            lang_code = lang_list[0] if lang_list else ''
+            lang_code = lang_list[0].lower() if lang_list else ''
             lang = langs.get(lang_code, '')
             if not lang:
                 lang = 'Hindi'
 
-            # COUNTRY - sirf countries.json se, category kabhi nahi
-            country_code = str(ch.get('country', 'IN')).strip()
+            country_code = str(ch.get('country', 'IN')).lower().strip()
             country = ctrs.get(country_code, '')
             if not country:
                 country = 'India'
