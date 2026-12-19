@@ -1,8 +1,6 @@
-name: FAST EPG
+name: Build EPG
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '0 0 * * *'
 permissions:
   contents: write
 jobs:
@@ -10,36 +8,26 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-
       - name: Install Python deps
         run: pip install requests beautifulsoup4
-
-      - name: FAST M3U from streams/index.m3u
-        run: |
-          python scripts/playlists.py
-          echo "--- playlists ke baad .gh-pages me kya bana ---"
-          ls -R .gh-pages || true
-          echo "--- streams folder check ---"
-          ls -lh streams/ stream/ 2>/dev/null || true
-          mkdir -p .gh-pages
-          # Agar playlists ne index.m3u nahi banaya to seedha streams se copy kar do
-          if [ ! -f .gh-pages/index.m3u ]; then
-            cp streams/index.m3u .gh-pages/index.m3u 2>/dev/null || cp stream/index.m3u .gh-pages/index.m3u
-            echo "streams se copy kar diya"
-          fi
-          ls -lh .gh-pages/index.m3u
-
-      - name: FAST EPG from scraper.py
+      - name: Build EPG from scraper.py
         run: |
           python scraper.py
-          mkdir -p .gh-pages
-          cp epg.xml .gh-pages/epg.xml
-          cp epg.xml.gz .gh-pages/epg.xml.gz
-          ls -lh .gh-pages/
-
+          mkdir -p dist
+          cp epg.xml dist/epg.xml
+          cp epg.xml.gz dist/epg.xml.gz
       - name: Deploy to gh-pages
         uses: JamesIves/github-pages-deploy-action@4.1.1
         with:
           branch: gh-pages
-          folder: .gh-pages
+          folder: dist
           clean: true
+          clean-exclude: |
+            index.html
+            index.m3u
+            index.category.m3u
+            index.language.m3u
+            index.country.m3u
+            categories/
+            languages/
+            countries/
