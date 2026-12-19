@@ -1,0 +1,24 @@
+name: Build M3U
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build M3U from streams/index.m3u
+        run: python scripts/playlists.py
+      - name: Copy index.html + EPG from main to gh-pages
+        run: |
+          cp index.html .gh-pages/index.html
+          cp epg.xml .gh-pages/epg.xml
+          cp epg.xml.gz .gh-pages/epg.xml.gz
+          ls -R .gh-pages
+      - name: Deploy to gh-pages
+        uses: JamesIves/github-pages-deploy-action@4.1.1
+        with:
+          branch: gh-pages
+          folder: .gh-pages
+          clean: true
