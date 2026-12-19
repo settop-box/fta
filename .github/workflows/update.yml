@@ -19,6 +19,10 @@ jobs:
           curl -o languages.json https://raw.githubusercontent.com/settop-box/database/main/api/languages.json
       - name: Build M3U
         run: python scripts/playlists.py
+      - name: Clean for gh-pages - iptv-org jaisa
+        run: |
+          rm -rf .github scripts
+          rm -f *.json *.py
       - name: Deploy to gh-pages
         uses: peaceiris/actions-gh-pages@v4
         with:
