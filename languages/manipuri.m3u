@@ -1,0 +1,3 @@
+#EXTM3U x-tvg-url="https://settop-box.github.io/epg.xml"
+#EXTINF:-1 tvg-id="DDManipur.in@SD" tvg-name="DD Manipur" tvg-logo="https://ik.imagekit.io/settopboxfta/DD_Manipur.png" tvg-language="Manipuri" tvg-country="India" group-title="General",DD Manipur
+https://d2lk5u59tns74c.cloudfront.net/out/v1/8b75afc6576f450e8f554b6c877681d2/index.m3u8
