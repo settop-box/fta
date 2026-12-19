@@ -1,4 +1,4 @@
-name: Build M3U
+name: Build M3U + EPG
 on:
   workflow_dispatch:
   schedule:
@@ -10,27 +10,16 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Download API JSONs from database
-        run: |
-          curl -o channels.json https://raw.githubusercontent.com/settop-box/database/main/api/channels.json
-          curl -o feeds.json https://raw.githubusercontent.com/settop-box/database/main/api/feeds.json
-          curl -o logos.json https://raw.githubusercontent.com/settop-box/database/main/api/logos.json
-          curl -o categories.json https://raw.githubusercontent.com/settop-box/database/main/api/categories.json
-          curl -o countries.json https://raw.githubusercontent.com/settop-box/database/main/api/countries.json
-          curl -o languages.json https://raw.githubusercontent.com/settop-box/database/main/api/languages.json
-          curl -o guides.json https://raw.githubusercontent.com/settop-box/database/main/api/guides.json
-      - name: Build M3U - iptv-org jaisa
+      - name: Install deps
+        run: pip install requests beautifulsoup4
+      - name: Build M3U from streams/index.m3u
         run: python scripts/playlists.py
-      - name: EPG lao database se - github.io ke liye
+      - name: Build EPG from scraper.py
         run: |
-          curl -L -o epg.xml.gz https://raw.githubusercontent.com/settop-box/database/main/epg.xml.gz
-          gunzip -kf epg.xml.gz
-          mkdir -p .gh-pages .gh-pages/fta
+          python scraper.py
           cp epg.xml .gh-pages/epg.xml
           cp epg.xml.gz .gh-pages/epg.xml.gz
-          cp epg.xml .gh-pages/fta/epg.xml
-          cp epg.xml.gz .gh-pages/fta/epg.xml.gz
-          ls -lh .gh-pages/epg.xml .gh-pages/fta/epg.xml .gh-pages/index.m3u
+          ls -R .gh-pages | head -n 100
       - name: Deploy to gh-pages
         uses: JamesIves/github-pages-deploy-action@4.1.1
         with:
