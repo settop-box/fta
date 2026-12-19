@@ -8,11 +8,14 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Download API JSONs
+      - name: Download API JSONs from database
         run: |
-          curl -o channels.json https://raw.githubusercontent.com/settop-box/api/main/channels.json
-          curl -o feeds.json https://raw.githubusercontent.com/settop-box/api/main/feeds.json
-          curl -o streams.json https://raw.githubusercontent.com/settop-box/api/main/streams.json
-          curl -o logos.json https://raw.githubusercontent.com/settop-box/api/main/logos.json
+          curl -o channels.json https://raw.githubusercontent.com/settop-box/database/main/api/channels.json
+          curl -o feeds.json https://raw.githubusercontent.com/settop-box/database/main/api/feeds.json
+          curl -o streams.json https://raw.githubusercontent.com/settop-box/database/main/api/streams.json
+          curl -o logos.json https://raw.githubusercontent.com/settop-box/database/main/api/logos.json
+          curl -o categories.json https://raw.githubusercontent.com/settop-box/database/main/api/categories.json
+          curl -o countries.json https://raw.githubusercontent.com/settop-box/database/main/api/countries.json
+          curl -o languages.json https://raw.githubusercontent.com/settop-box/database/main/api/languages.json
       - name: Build M3U
         run: python scripts/playlists.py
