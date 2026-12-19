@@ -20,10 +20,10 @@ jobs:
       - name: FAST EPG from scraper.py
         run: |
           python scraper.py
-          mkdir -p gh-pages
-          cp epg.xml gh-pages/epg.xml
-          cp epg.xml.gz gh-pages/epg.xml.gz
-          ls -lh gh-pages/
+          mkdir -p .gh-pages
+          cp epg.xml .gh-pages/epg.xml
+          cp epg.xml.gz .gh-pages/epg.xml.gz
+          ls -lh .gh-pages/epg.xml .gh-pages/epg.xml.gz
 
       - name: Deploy to gh-pages
         uses: JamesIves/github-pages-deploy-action@4.1.1
@@ -31,4 +31,3 @@ jobs:
           branch: gh-pages
           folder: .gh-pages
           clean: true
-
