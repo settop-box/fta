@@ -596,3 +596,41 @@ with gzip.open("epg.xml.gz", "wb") as f_gz:
     f_gz.write(final_xml.encode("utf-8"))
 
 print("Successfully saved merged epg.xml and epg.xml.gz!")
+
+# 5. guides.csv + guides.json AUTO BANANA
+import csv
+import json
+import os
+
+os.makedirs("data", exist_ok=True)
+os.makedirs("api", exist_ok=True)
+
+rows = []
+for ch in CHANNELS:
+    # tvgenie walo ke liye
+    if "tvgenie.in" in ch["url"]:
+        site = "tvgenie.in"
+        site_id = ch["url"].split("/")[-1].replace("-schedule", "")
+    else:
+        site = "intvschedule.com"
+        site_id = ch["url"].rstrip("/").split("/")[-1]
+    rows.append({
+        "site": site,
+        "lang": "en",
+        "channel": ch["id"],
+        "feed": "",
+        "site_id": site_id,
+        "site_name": ch["name"]
+    })
+
+# data/guides.csv
+with open("data/guides.csv", "w", encoding="utf-8", newline="") as f:
+    w = csv.DictWriter(f, fieldnames=["site","lang","channel","feed","site_id","site_name"])
+    w.writeheader()
+    w.writerows(rows)
+
+# api/guides.json
+with open("api/guides.json", "w", encoding="utf-8") as f:
+    json.dump(rows, f, indent=2, ensure_ascii=False)
+
+print(f"Guides ban gaye: {len(rows)} channels")
