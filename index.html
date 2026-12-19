@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SET TOP BOX FTA</title>
+<script src="https://cdn.jsdelivr.net/npm/hls.js@latest"></script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#000;color:#fff}
+header{text-align:center;padding:14px;background:#0a0a0a;border-bottom:2px solid #ffcc00}
+header h1 span{color:#ffcc00}
+header p{color:#00e5ff;font-size:13px}
+.video-wrap{position:relative;max-width:1000px;margin:10px auto;padding:0 10px}
+video{width:100%;max-width:1000px;display:block;margin:10px auto;height:auto;aspect-ratio:auto;object-fit:contain;background:#000;border-radius:12px}
+#now{max-width:1000px;margin:auto;padding:0 10px}
+#now b{color:#ffcc00}
+#epg{color:#00e5ff;font-size:14px;margin-top:4px;line-height:1.6}
+.epg-box{display:flex;gap:10px;align-items:center;background:#111;border:1px solid #222;border-radius:10px;padding:8px;margin-top:6px}
+.epg-box img{width:90px;height:55px;object-fit:cover;border-radius:8px;background:#000;flex-shrink:0}
+.epg-box .epg-text{flex:1;min-width:0}
+.epg-box .epg-now{color:#fff;font-weight:bold}
+.epg-box .epg-next{color:#00e5ff;font-size:13px;margin-top:2px}
+.epg-box .epg-desc{color:#aaa;font-size:12px;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.controls-row{display:flex;gap:8px;justify-content:center;align-items:center;max-width:1000px;margin:12px auto;padding:0 10px}
+.controls-row select{flex:1;min-width:0;padding:12px 8px;border-radius:20px;border:none;font-weight:bold;cursor:pointer;background:#222;color:#fff;font-size:13px;text-align:center;appearance:none;-webkit-appearance:none}
+.controls-row select:focus{outline:2px solid #ffcc00}
+.controls-row select option{background:#222;color:#fff}
+#search{width:95%;max-width:900px;display:block;margin:10px auto;padding:12px;border-radius:20px;border:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;max-width:1000px;margin:10px auto;padding:0 10px 30px}
+.card{background:#141414;border:1px solid #333;border-radius:12px;padding:10px;cursor:pointer;text-align:center}
+.card:hover{border-color:#ffcc00}
+.logo-box{width:100%;height:90px;display:flex;align-items:center;justify-content:center;background:#000;border-radius:8px;overflow:hidden}
+.logo-box img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;display:block}
+.card b{display:block;margin-top:6px;font-size:13px}
+.card small{color:#aaa;font-size:11px}
+</style>
+</head>
+<body>
+<header><h1>SET TOP BOX <span>FTA</span></h1></p></header>
+
+<div class="video-wrap">
+  <video id="video" controls autoplay muted playsinline preload="auto"></video>
+</div>
+
+<div id="now">▶ Now: <b id="nowName">Koi Channel Select Karo</b> | Quality: <b id="curQuality">Auto (Original)</b> | Size: <b id="videoSize">-</b>
+<div id="epg">EPG: EPG URL se load ho raha hai...</div>
+</div>
+
+<div class="controls-row">
+  <select id="catSel" onchange="filterCat(this.value)">
+    <option value="All">All Categories ▼</option>
+  </select>
+  <select id="lang" onchange="render()">
+    <option value="All">All Languages ▼</option>
+  </select>
+  <select id="quality" onchange="setQuality(this.value)">
+    <option value="-1">Auto Quality ▼</option>
+  </select>
+</div>
+
+<input id="search" placeholder="🔍 Search Channel..." oninput="render()">
+<div class="grid" id="list"><p style="grid-column:1/-1;text-align:center;color:#888">Loading Channels...</p></div>
+
+<script>
+const video=document.getElementById('video');
+let hls=null, channels=[], epgData={}, curCat='All';
+let soundUnlocked=false;
+
+const DEFAULT_M3U = "https://settop-box.github.io/fta/index.m3u";
+const DEFAULT_EPG = "https://settop-box.github.io/fta/epg.xml";
+
+function unlockSound(){
+  if(soundUnlocked) return;
+  soundUnlocked = true;
+  video.muted = false;
+  video.volume = 1;
+  video.play().catch(()=>{});
+}
+['click','touchstart','pointerdown','keydown','scroll','wheel'].forEach(ev=>{
+  document.addEventListener(ev, unlockSound, {passive:true});
+});
+
+video.addEventListener('loadedmetadata', ()=>{
+  if(video.videoWidth && video.videoHeight){
+    document.getElementById('videoSize').innerText = video.videoWidth + "x" + video.videoHeight;
+    video.style.aspectRatio = video.videoWidth + " / " + video.videoHeight;
+  }
+});
+
+async function loadM3U(url){
+  if(!url || url.includes("PASTE")){ return; }
+  try{
+    const res=await fetch(url); const text=await res.text();
+    channels=parseM3U(text); buildFilters(); render();
+    if(channels.length) play(channels[0]);
+  }catch(e){ document.getElementById('list').innerHTML='<p style="grid-column:1/-1;text-align:center;color:#888">M3U Load nahi hua</p>'; }
+}
+function parseM3U(text){
+  const lines=text.split("\n"); let list=[], cur=null;
+  lines.forEach(l=>{
+    l=l.trim();
+    if(l.startsWith("#EXTINF")){
+      const name=l.split(",").pop()||"Channel";
+      const logo=(l.match(/tvg-logo="([^"]*)"/)||[])[1]||"https://i.ibb.co/p6gqcMHd/IMG-20261215-WA8582.jpg";
+      const grp=(l.match(/group-title="([^"]*)"/)||[])[1]||"Live TV";
+      const tvgId=(l.match(/tvg-id="([^"]*)"/)||[])[1]||name;
+      const tvgLang=(l.match(/tvg-language="([^"]*)"/)||[])[1]||"";
+      cur={name, logo, cat:grp, lang:detectLang(name, grp, tvgLang), tvgId};
+    } else if(l.startsWith("http") && cur){ cur.url=l; list.push(cur); cur=null; }
+  });
+  return list;
+}
+function detectLang(name, grp, tvgLang){
+  let s = (name+" "+grp+" "+tvgLang).toLowerCase();
+  let n = name.toLowerCase();
+  if(s.includes("hindi") || s.includes("hind")) return "Hindi";
+  if(s.includes("tamil")) return "Tamil";
+  if(s.includes("telugu")) return "Telugu";
+  if(s.includes("bengali") || s.includes("bangla")) return "Bengali";
+  if(s.includes("marathi")) return "Marathi";
+  if(s.includes("gujarati") || s.includes("guj")) return "Gujarati";
+  if(s.includes("punjabi")) return "Punjabi";
+  if(s.includes("malayalam")) return "Malayalam";
+  if(s.includes("kannada")) return "Kannada";
+  if(s.includes("urdu")) return "Urdu";
+  if(s.includes("odia") || s.includes("oriya")) return "Odia";
+  if(s.includes("assamese")) return "Assamese";
+  if(s.includes("bhojpuri")) return "Bhojpuri";
+  let langCode = tvgLang.toLowerCase().trim();
+  if(langCode==="hi" || langCode==="hin" || langCode==="hindi") return "Hindi";
+  if(langCode==="ta" || langCode==="tam") return "Tamil";
+  if(langCode==="te" || langCode==="tel") return "Telugu";
+  if(langCode==="bn" || langCode==="ben") return "Bengali";
+  if(langCode==="mr" || langCode==="mar") return "Marathi";
+  if(langCode==="gu" || langCode==="guj") return "Gujarati";
+  if(langCode==="pa" || langCode==="pan") return "Punjabi";
+  if(langCode==="ml" || langCode==="mal") return "Malayalam";
+  if(langCode==="kn" || langCode==="kan") return "Kannada";
+  if(langCode==="ur" || langCode==="urd") return "Urdu";
+  if(langCode==="en" || langCode==="eng" || langCode==="english") return "English";
+  const hindiChannels = ["gnt","good news today","good news","aaj tak","abp news","zee news","india tv","india today","ndtv india","news18 india","republic bharat","star plus","star gold","star utsav","colors","zee tv","zee cinema","sony sab","sab tv","sony tv","sony max","sony pal","dangal","big magic","star bharat","and tv","&tv","zee anmol","rishtey","set india","colors cineplex","zee bollywood","shemax","b4u","dd national","dd news","lok sabha","9xm","sony wah","filmy","utsav","ishara","dangal 2","shemaroo","zee ganga","star pravah"];
+  for(let h of hindiChannels){ if(n.includes(h)) return "Hindi"; }
+  const engChannels = ["star world","star movies","hbo","sony pix","movies now","mn+","romedy now","comedy central","colors infinity","zee cafe","axn","discovery english","nat geo","animal planet english","bbc","cnn","times now","ndtv 24x7","republic tv","mirror now"];
+  for(let e of engChannels){ if(n.includes(e)) return "English"; }
+  if(grp && grp!=="Live TV" && grp!=="Entertainment" && grp!=="Movies" && grp!=="News" && grp!=="Sports"){ return grp; }
+  return "Hindi";
+}
+
+function cleanId(s){ return (s||"").toLowerCase().replace(/[^a-z0-9]/g,""); }
+
+// ===== DUPLICATE HATANE WALA + PIC WALA EPG =====
+async function loadEPG(url){
+  if(!url || url.includes("PASTE")){ return; }
+  try{
+    const res=await fetch(url);
+    const text=await res.text();
+    const xml=new DOMParser().parseFromString(text,"text/xml");
+    if(xml.querySelector("parsererror")){
+      document.getElementById('epg').innerText="EPG: File kharab hai - XML Error";
+      return;
+    }
+    xml.querySelectorAll("programme").forEach(p=>{
+      const ch=p.getAttribute("channel");
+      const key=cleanId(ch);
+      if(!epgData[key]) epgData[key]=[];
+      const title=(p.querySelector("title")?.textContent||"").trim();
+      const start=p.getAttribute("start");
+      const stop=p.getAttribute("stop");
+      // 1. SAME START + SAME TITLE = DUPLICATE, MAT LO
+      const isDup = epgData[key].some(x => x.start===start && x.title===title);
+      if(isDup) return;
+      const icon = p.querySelector("icon")?.getAttribute("src") || "";
+      epgData[key].push({
+        start, stop, title,
+        desc:p.querySelector("desc")?.textContent||"",
+        icon:icon
+      });
+    });
+    xml.querySelectorAll("channel").forEach(c=>{
+      const id=cleanId(c.getAttribute("id"));
+      const dname=c.querySelector("display-name")?.textContent||"";
+      if(dname && epgData[id] && !epgData[cleanId(dname)]) epgData[cleanId(dname)]=epgData[id];
+    });
+    // Har channel ka list sort + duplicate saaf karke rakho
+    for(let k in epgData){
+      epgData[k].sort((a,b)=>parseEPGTime(a.start)-parseEPGTime(b.start));
+      // Lagatar same title ko merge karo - jaise Super 8 8:00-8:30 + 8:30-9:00 = 8:00-9:00 Super 8
+      let cleaned=[];
+      epgData[k].forEach(p=>{
+        let last = cleaned[cleaned.length-1];
+        if(last && last.title===p.title && last.stop===p.start){
+          last.stop = p.stop; // time bada do, duplicate hat jayega
+          if(!last.icon && p.icon) last.icon = p.icon;
+          if(!last.desc && p.desc) last.desc = p.desc;
+        } else {
+          cleaned.push({...p});
+        }
+      });
+      epgData[k]=cleaned;
+    }
+    updateEPG();
+  }catch(e){
+    document.getElementById('epg').innerText="EPG: Load nahi hua - "+e.message;
+  }
+}
+
+function updateEPG(){
+  const cur=document.getElementById('nowName').textContent;
+  const ch=channels.find(c=>c.name===cur);
+  if(!ch) return;
+  const list = epgData[cleanId(ch.tvgId)] || epgData[cleanId(ch.name)] || epgData[ch.tvgId] || epgData[ch.name] || [];
+  if(!list.length){
+    document.getElementById('epg').innerText="EPG: Is channel ka EPG nahi mila";
+    return;
+  }
+  const now=new Date();
+  let curIdx = list.findIndex(p=>{
+    const s=parseEPGTime(p.start), e=parseEPGTime(p.stop);
+    return now>=s && now<=e;
+  });
+  if(curIdx===-1){
+    // Abhi ka program nahi mila to aane wala pehla program dikhao
+    curIdx = list.findIndex(p=>parseEPGTime(p.start)>now);
+    if(curIdx===-1) curIdx=0;
+    // Agar aane wala hai to usko Now me mat dikhao, Next me dikhao
+    const prog = list[curIdx];
+    document.getElementById('epg').innerHTML = `
+      <div class="epg-box">
+        ${prog.icon ? `<img src="${prog.icon}" onerror="this.style.display='none'">` : `<img src="${ch.logo}" onerror="this.style.display='none'">`}
+        <div class="epg-text">
+          <div class="epg-now">📺 Next: ${formatTime(prog.start)} - ${formatTime(prog.stop)} ${prog.title}</div>
+          ${prog.desc ? `<div class="epg-desc">${prog.desc}</div>` : ``}
+        </div>
+      </div>`;
+    return;
+  }
+  const prog=list[curIdx];
+  // Next wala alag program hona chahiye, same title wala nahi
+  let next=null;
+  for(let i=curIdx+1; i<list.length; i++){
+    if(list[i].title !== prog.title){ next=list[i]; break; }
+  }
+  const pic = prog.icon || ch.logo || "";
+  document.getElementById('epg').innerHTML = `
+    <div class="epg-box">
+      ${pic ? `<img src="${pic}" onerror="this.style.display='none'">` : ``}
+      <div class="epg-text">
+        <div class="epg-now">📺 Now: ${formatTime(prog.start)} - ${formatTime(prog.stop)} ${prog.title}</div>
+        ${next ? `<div class="epg-next">⏭️ Next: ${formatTime(next.start)} - ${formatTime(next.stop)} ${next.title}</div>` : ``}
+        ${prog.desc ? `<div class="epg-desc">${prog.desc}</div>` : ``}
+      </div>
+    </div>`;
+}
+
+// ===== TIME 12 GHANTE WALA - 20 NAHI 8 PM =====
+function formatTime(t){
+  let d=parseEPGTime(t);
+  let h=d.getHours();
+  let m=d.getMinutes().toString().padStart(2,'0');
+  let ampm = h>=12 ? "PM" : "AM";
+  let h12 = h%12;
+  if(h12===0) h12=12;
+  return h12+":"+m+" "+ampm;
+}
+function parseEPGTime(t){
+  if(!t) return new Date();
+  t=t.trim();
+  let m = t.match(/(\d{4})(\d{2})(\d{2})(\d{2})(\d{2})(\d{2})?\s*([+-]\d{4})?/);
+  if(!m) return new Date();
+  let y=m[1], mo=m[2], d=m[3], h=m[4], mi=m[5], s=m[6]||"00";
+  let tz=m[7]||"+0000";
+  let tzStr = tz.slice(0,3)+":"+tz.slice(3);
+  return new Date(`${y}-${mo}-${d}T${h}:${mi}:${s}${tzStr}`);
+}
+function play(ch){
+  document.getElementById('nowName').innerText=ch.name;
+  document.getElementById('curQuality').innerText="Auto (Original)";
+  document.getElementById('videoSize').innerText="-";
+  updateEPG();
+  if(hls){hls.destroy();hls=null;}
+  if(!soundUnlocked){ video.muted = true; } else { video.muted = false; video.volume = 1; }
+  if(Hls.isSupported()){
+    hls=new Hls({ autoStartLoad:true, startLevel:-1, maxMaxBufferLength:30 });
+    hls.loadSource(ch.url); hls.attachMedia(video);
+    hls.on(Hls.Events.MANIFEST_PARSED,()=>{
+      video.play().catch(()=>{ video.muted = true; video.play().catch(()=>{}); });
+      buildQualityMenu();
+      hls.currentLevel=-1;
+    });
+    hls.on(Hls.Events.LEVEL_SWITCHED,(e,data)=>{
+      const lvl=hls.levels[data.level];
+      if(lvl) document.getElementById('curQuality').innerText = lvl.height+"p ("+Math.round(lvl.bitrate/1000)+" kbps)";
+    });
+  } else if(video.canPlayType('application/vnd.apple.mpegurl')){
+    video.src=ch.url;
+    video.play().catch(()=>{ video.muted=true; video.play().catch(()=>{}); });
+  }
+}
+function buildQualityMenu(){
+  const sel=document.getElementById('quality');
+  if(!hls || !hls.levels.length){ sel.innerHTML='<option value="-1">Auto Quality ▼</option>'; return; }
+  let levels=hls.levels.map((l,i)=>({i, h:l.height||0, b:l.bitrate||0}));
+  levels.sort((a,b)=>b.h-a.h);
+  let seen=new Set();
+  levels=levels.filter(l=>{ if(seen.has(l.h)) return false; seen.add(l.h); return true; });
+  sel.innerHTML='<option value="-1">Auto Quality ▼</option>';
+  levels.forEach(l=>{
+    const o=document.createElement('option');
+    o.value=l.i;
+    o.innerText = l.h+"p" + (l.h>=1080 ? " - Full HD" : l.h>=720 ? " - HD" : "");
+    sel.appendChild(o);
+  });
+}
+function setQuality(v){
+  if(!hls) return;
+  v=parseInt(v);
+  hls.currentLevel=v;
+  if(v===-1) document.getElementById('curQuality').innerText="Auto (Original)";
+  else { const lvl=hls.levels[v]; if(lvl) document.getElementById('curQuality').innerText=lvl.height+"p"; }
+}
+function buildFilters(){
+  const cats=[...new Set(channels.map(c=>c.cat))];
+  const langs=[...new Set(channels.map(c=>c.lang))];
+  langs.sort();
+  const catSel=document.getElementById('catSel');
+  catSel.innerHTML='<option value="All">All Categories ▼</option>';
+  cats.forEach(c=>{ const o=document.createElement('option'); o.value=c; o.innerText=c; catSel.appendChild(o); });
+  const langSel=document.getElementById('lang');
+  langSel.innerHTML='<option value="All">All Languages ▼</option>';
+  langs.forEach(l=>{ const o=document.createElement('option'); o.value=l; o.innerText=l; langSel.appendChild(o); });
+}
+function filterCat(c){ curCat=c; render(); }
+function render(){
+  const lang=document.getElementById('lang').value;
+  const q=document.getElementById('search').value.toLowerCase();
+  const box=document.getElementById('list'); box.innerHTML='';
+  channels.filter(c=>(curCat==='All'||c.cat===curCat)&&(lang==='All'||c.lang===lang)&&c.name.toLowerCase().includes(q)).forEach(c=>{
+    const d=document.createElement('div'); d.className='card';
+    d.innerHTML=`<div class="logo-box"><img src="${c.logo}" onerror="this.src='https://i.ibb.co/p6gqcMHd/IMG-20261215-WA8582.jpg'"></div><b>${c.name}</b><small>${c.cat} • ${c.lang} • Auto</small>`;
+    d.onclick=()=>play(c); box.appendChild(d);
+  });
+  if(!box.innerHTML) box.innerHTML='<p style="grid-column:1/-1;text-align:center;color:#888">Koi channel nahi mila</p>';
+}
+if(!DEFAULT_M3U.includes("PASTE")) loadM3U(DEFAULT_M3U);
+if(!DEFAULT_EPG.includes("PASTE")) loadEPG(DEFAULT_EPG);
+</script>
+</body>
+</html>
+
