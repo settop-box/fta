@@ -1,39 +1,60 @@
-import gzip
+import json
+import urllib.request
 import xml.etree.ElementTree as ET
+import gzip
+import io
 
-TARGET_CHANNELS = {
-    "AAJ.TAK.in",
-    "INDIA.TODAY.in",
-}
+def fetch_json(url):
+    req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'})
+    with urllib.request.urlopen(req, timeout=30) as res:
+        return json.loads(res.read().decode('utf-8'))
 
-def main():
-    master_tv = ET.Element("tv", {"generator-info-name": "settop-box-epg"})
-    added_channels = set()
-    prog_count = 0
+print("EPG ban raha hai...")
 
-    with gzip.open("raw_in4.xml.gz", "rb") as gz:
-        tree = ET.parse(gz)
-        root = tree.getroot()
+guides = fetch_json("https://settop-box.github.io/api/guides.json")
 
-        for ch in root.findall("channel"):
-            ch_id = ch.get("id")
-            if ch_id in TARGET_CHANNELS and ch_id not in added_channels:
-                master_tv.append(ch)
-                added_channels.add(ch_id)
+# Sirf wo guides jinke paas url hai
+guide_urls = []
+for g in guides:
+    sources = g.get('sources', [])
+    for s in sources:
+        url = s.get('url', '')
+        if url and url not in guide_urls:
+            guide_urls.append(url)
 
-        for prog in root.findall("programme"):
-            if prog.get("channel") in TARGET_CHANNELS:
-                master_tv.append(prog)
-                prog_count += 1
+print(f"Total guides: {len(guide_urls)}")
 
-    print(f"Done! {len(added_channels)} channels aur {prog_count} programmes save hue.")
+root = ET.Element('tv')
+seen_channels = set()
+total_prog = 0
 
-    output_tree = ET.ElementTree(master_tv)
-    ET.indent(output_tree, space="  ", level=0)
+for idx, url in enumerate(guide_urls):
+    try:
+        print(f"{idx+1}/{len(guide_urls)} : {url[:80]}")
+        req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'})
+        with urllib.request.urlopen(req, timeout=60) as res:
+            data = res.read()
+        # gzip ho to unzip karo
+        if data[:2] == b'\x1f\x8b':
+            data = gzip.decompress(data)
+        if not data.strip():
+            continue
+        tv = ET.fromstring(data)
+        for ch in tv.findall('channel'):
+            cid = ch.get('id', '')
+            if cid in seen_channels:
+                continue
+            seen_channels.add(cid)
+            root.append(ch)
+        for prog in tv.findall('programme'):
+            root.append(prog)
+            total_prog += 1
+    except Exception as e:
+        print(f"Skip: {e}")
+        continue
 
-    output_tree.write("epg.xml", encoding="utf-8", xml_declaration=True)
-    with gzip.open("epg.xml.gz", "wb") as f_gz:
-        output_tree.write(f_gz, encoding="utf-8", xml_declaration=True)
+tree = ET.ElementTree(root)
+ET.indent(tree, space="  ")
+tree.write('dist/epg.xml', encoding='utf-8', xml_declaration=True)
 
-if __name__ == "__main__":
-    main()
+print(f"Done! Channels: {len(seen_channels)}, Programmes: {total_prog}")
