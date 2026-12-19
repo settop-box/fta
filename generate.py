@@ -10,10 +10,10 @@ def fetch_json(url):
         return json.loads(res.read().decode('utf-8'))
 
 print("iptv-org API डेटा लोड हो रहा है...")
-channels_data = fetch_json("https://github.io")
-logos_data = fetch_json("https://github.io")
-feeds_data = fetch_json("https://github.io")
-guides_data = fetch_json("https://github.io")
+channels_data = fetch_json("https://settop-box.github.io/api/channels.json")
+logos_data = fetch_json("https://settop-box.github.io/api/logos.json")
+feeds_data = fetch_json("https://settop-box.github.io/api/feeds.json")
+guides_data = fetch_json("https://settop-box.github.io/api/guides.json")
 
 # तेज़ सर्च के लिए मैपिंग तैयार करें
 channel_map = {ch['id']: ch for ch in channels_data}
