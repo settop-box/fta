@@ -1,0 +1,17 @@
+#EXTM3U x-tvg-url="https://settop-box.github.io/fta/epg.xml"
+#EXTINF:-1 group-title="Entertainment",Entertainment
+https://settop-box.github.io/fta/categories/entertainment.m3u
+#EXTINF:-1 group-title="General",General
+https://settop-box.github.io/fta/categories/general.m3u
+#EXTINF:-1 group-title="Lifestyle",Lifestyle
+https://settop-box.github.io/fta/categories/lifestyle.m3u
+#EXTINF:-1 group-title="Movies",Movies
+https://settop-box.github.io/fta/categories/movies.m3u
+#EXTINF:-1 group-title="Music",Music
+https://settop-box.github.io/fta/categories/music.m3u
+#EXTINF:-1 group-title="News",News
+https://settop-box.github.io/fta/categories/news.m3u
+#EXTINF:-1 group-title="Religious",Religious
+https://settop-box.github.io/fta/categories/religious.m3u
+#EXTINF:-1 group-title="Sports",Sports
+https://settop-box.github.io/fta/categories/sports.m3u

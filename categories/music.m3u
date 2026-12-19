@@ -1,0 +1,5 @@
+#EXTM3U x-tvg-url="https://settop-box.github.io/fta/epg.xml"
+#EXTINF:-1 tvg-id="9XJhakaas.in" tvg-name="9X Jhakaas" tvg-logo="https://ik.imagekit.io/settopboxfta/9X_Jhakaas.png" tvg-country="IN" tvg-language="Marathi" group-title="Music",9X Jhakaas
+https://amg01281-9xmediapvtltd-9xjhakaas-samsungin-ci2cs.amagi.tv/playlist/amg01281-9xmediapvtltd-9xjhakaas-samsungin/playlist.m3u8
+#EXTINF:-1 tvg-id="Ramdhenu.in" tvg-name="Ramdhenu" tvg-logo="https://ik.imagekit.io/settopboxfta/Ramdhenu.png" tvg-country="IN" tvg-language="Assamese" group-title="Music",Ramdhenu
+https://mumt01.tangotv.in/O5aw8Zn3RAMDHENU/index.m3u8

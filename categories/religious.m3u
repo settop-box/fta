@@ -1,0 +1,21 @@
+#EXTM3U x-tvg-url="https://settop-box.github.io/fta/epg.xml"
+#EXTINF:-1 tvg-id="AasthaBhajan.in" tvg-name="Aastha Bhajan" tvg-logo="https://ik.imagekit.io/settopboxfta/Aastha_Bhajan.png" tvg-country="IN" tvg-language="Hindi" group-title="Religious",Aastha Bhajan
+https://d2lk5u59tns74c.cloudfront.net/out/v1/218f9e64bdce42369500e93cff50572f/index.m3u8
+#EXTINF:-1 tvg-id="AasthaGujarati.in" tvg-name="Aastha Gujarati" tvg-logo="https://ik.imagekit.io/settopboxfta/Aastha_Gujarati.png" tvg-country="IN" tvg-language="Gujarati" group-title="Religious",Aastha Gujarati
+https://aasthaott.akamaized.net/110923/smil:aasthagujrati.smil/index.m3u8
+#EXTINF:-1 tvg-id="AasthaKannada.in" tvg-name="Aastha Kannada" tvg-logo="https://ik.imagekit.io/settopboxfta/Aastha_Kannada.png" tvg-country="IN" tvg-language="Kannada" group-title="Religious",Aastha Kannada
+https://d2lk5u59tns74c.cloudfront.net/out/v1/6938ef4f35324389bf08c16b7e8cd1f7/index.m3u8
+#EXTINF:-1 tvg-id="AasthaPrime1.in" tvg-name="Aastha Prime 1" tvg-logo="https://ik.imagekit.io/settopboxfta/Aastha_Prime1.png" tvg-country="IN" tvg-language="Hindi" group-title="Religious",Aastha Prime 1
+https://aasthaott.akamaized.net/110923/smil:aasthaprime1.smil/index.m3u8
+#EXTINF:-1 tvg-id="AasthaTamil.in" tvg-name="Aastha Tamil" tvg-logo="https://ik.imagekit.io/settopboxfta/Aastha_Tamil.png" tvg-country="IN" tvg-language="Tamil" group-title="Religious",Aastha Tamil
+https://aasthaott.akamaized.net/110923/smil:aasthatamil.smil/index.m3u8
+#EXTINF:-1 tvg-id="AasthaTelugu.in" tvg-name="Aastha Telugu" tvg-logo="https://ik.imagekit.io/settopboxfta/Aastha_Telugu.png" tvg-country="IN" tvg-language="Telugu" group-title="Religious",Aastha Telugu
+https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/a3e6a5fec4354ec4ae0ca5ed539ff641/index.m3u8
+#EXTINF:-1 tvg-id="AasthaTVHD.in" tvg-name="Aastha TV HD" tvg-logo="https://ik.imagekit.io/settopboxfta/Aastha_TV_HD.png" tvg-country="IN" tvg-language="Hindi" group-title="Religious",Aastha TV HD
+https://aasthaott.akamaized.net/110923/smil:aasthatv.smil/index.m3u8
+#EXTINF:-1 tvg-id="Aastha.uk" tvg-name="Aastha UK Europe" tvg-logo="https://ik.imagekit.io/settopboxfta/Aastha_UK_Europe.png" tvg-country="IN" tvg-language="Hindi" group-title="Religious",Aastha UK Europe
+https://aasthaott.akamaized.net/110923/smil:aasthauk.smil/index.m3u8
+#EXTINF:-1 tvg-id="AasthaUSACanada.in" tvg-name="Aastha USA Canada" tvg-logo="https://ik.imagekit.io/settopboxfta/Aastha_USA_Canada.png" tvg-country="IN" tvg-language="Hindi" group-title="Religious",Aastha USA Canada
+https://aasthaott.akamaized.net/110923/smil:aasthausa.smil/index.m3u8
+#EXTINF:-1 tvg-id="Darshan24.in" tvg-name="Darshan 24" tvg-logo="https://ik.imagekit.io/settopboxfta/Darshan_24.png" tvg-country="IN" tvg-language="Hindi" group-title="Religious",Darshan 24
+https://mumt05.tangotv.in/87NeALx2DARSHAN24/index.m3u8
